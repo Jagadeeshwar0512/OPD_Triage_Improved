@@ -11,8 +11,11 @@ from ml.h1_data import SUB
 def main():
     validate()
     project = SUB.parent.parent
+    members = [".gitignore", "README.md", "submission", "FULL_CODE"]
+    if (project / "LICENSE").is_file():
+        members.append("LICENSE")
     if subprocess.check_output(
-        ["git", "status", "--porcelain", "--untracked-files=no"], cwd=project
+        ["git", "status", "--porcelain", "--", *members], cwd=project
     ).strip():
         raise SystemExit(
             "Commit the intended tracked changes before packaging the fresh clone."
@@ -33,7 +36,16 @@ def main():
             check=True,
         )
         subprocess.run(
-            ["git", "archive", "--format=zip", "--output", str(temporary), "HEAD"],
+            [
+                "git",
+                "archive",
+                "--format=zip",
+                "--output",
+                str(temporary),
+                "HEAD",
+                "--",
+                *members,
+            ],
             cwd=directory,
             check=True,
         )
