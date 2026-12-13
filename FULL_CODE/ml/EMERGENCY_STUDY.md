@@ -1,5 +1,15 @@
 # H1 emergency classifier study
 
+## December 13 joint threshold evaluation
+
+The follow-up run completed at 13:42 IST. It retrained the shared heads and all six candidate heads, then scored 630 combinations on August 21–24. The search varied calibrated emergency thresholds, learned red-flag thresholds, weight on the incumbent emergency score and whether the five-level model could independently escalate. Deterministic rules and abstention behavior stayed in force.
+
+CatBoost had the highest primary score among configurations that improved both precision and primary score without lowering either recall measure on development. The selected policy was frozen before scoring August 27–29. On those 2,285 visits it scored 0.818831, compared with 0.812799 for the incumbent architecture refitted on the same early training data. Precision increased from 60.19% to 61.11%, official recall from 82.35% to 83.53%, and false alerts fell from 43 to 42. The deployed release had already scored 0.866704 with 66.06% precision and 90.59% official recall on those visits after training its holdout model through August 26. The development comparison controls for training dates. The release comparison determines whether to replace the actual model.
+
+The candidate failed the release comparison. The authenticated backend smoke test loaded the incumbent and returned Level 1 on the critical oxygen test. A byte-identical incumbent backup was verified by SHA-256. The official submission still validates for 8,872 visits.
+
+The timestamped follow-up is in [emergency_joint_results.json](emergency_joint_results.json) and the `latest_emergency_evaluation` section of [h1_results.json](h1_results.json). The rest of this document records the earlier single-threshold experiment.
+
 The incumbent remains the release model. Enhanced Logistic Regression had the best development score among candidates that preserved both strict emergency recall and official recall. It recovered four additional true emergencies on verification and increased the official score by 0.022941. It also generated 15 additional false alerts. That trade-off fails the precision objective.
 
 ## Data and selection

@@ -417,5 +417,181 @@
     "2026-08-27",
     "2026-08-29"
   ],
-  "source": "TalentAP H1 synthetic labelled visits"
+  "source": "TalentAP H1 synthetic labelled visits",
+  "latest_emergency_evaluation": {
+    "evaluated_at": "2026-12-13T08:12:12.406900+00:00",
+    "candidate": "catboost",
+    "candidate_accepted": false,
+    "active_artifact": "h1.joblib",
+    "candidate_verification": {
+      "primary_score": 0.818831,
+      "primary_score_range": "[-0.6, 1.0], higher is better",
+      "emergency_recall": 0.835294,
+      "n_true_emergencies": 85,
+      "n_missed_emergencies": 14,
+      "normalised_safety_score": 0.82092,
+      "team_cost": 591.5,
+      "reference_cost_all_level4": 3303.0,
+      "mean_cost_per_case": 0.258862,
+      "department_accuracy": 0.954167,
+      "red_flag_micro_f1": 0.638037,
+      "red_flag_precision": 0.8125,
+      "red_flag_recall": 0.525253,
+      "exact_level_accuracy_non_abstained": 0.940741,
+      "n_scored": 2285,
+      "n_missing_predictions": 0,
+      "n_abstain": 125,
+      "n_abstain_on_unassessable": 43,
+      "n_unassessable_in_truth": 43,
+      "n_under_triage_non_emergency": 33,
+      "n_over_triage": 78,
+      "cost_breakdown": {
+        "missed_emergencies": 280.0,
+        "under_triage_non_emergency": 74.0,
+        "over_triage": 119.0,
+        "abstain": 118.5
+      },
+      "confusion_true_by_pred": {
+        "1": {
+          "1": 6,
+          "2": 3,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "ABSTAIN": 0
+        },
+        "2": {
+          "1": 0,
+          "2": 57,
+          "3": 5,
+          "4": 3,
+          "5": 6,
+          "ABSTAIN": 5
+        },
+        "3": {
+          "1": 1,
+          "2": 16,
+          "3": 377,
+          "4": 18,
+          "5": 4,
+          "ABSTAIN": 23
+        },
+        "4": {
+          "1": 4,
+          "2": 13,
+          "3": 22,
+          "4": 933,
+          "5": 11,
+          "ABSTAIN": 53
+        },
+        "5": {
+          "1": 1,
+          "2": 7,
+          "3": 2,
+          "4": 12,
+          "5": 659,
+          "ABSTAIN": 44
+        }
+      },
+      "weights": {
+        "safety": 0.6,
+        "emergency_recall": 0.2,
+        "department_accuracy": 0.1,
+        "red_flag_f1": 0.1
+      },
+      "emergency_precision": 0.6111111111111112,
+      "abstention_rate": 0.05470459518599562,
+      "exact_accuracy_all": 0.8892778993435448,
+      "false_positives": 42,
+      "binary_false_negatives": 19,
+      "strict_recall": 0.7764705882352941,
+      "emergency_f1": 0.6839378238341969,
+      "additional_batch_ms_per_visit": 0.6231324726570993
+    },
+    "matched_incumbent_verification": {
+      "primary_score": 0.812799,
+      "primary_score_range": "[-0.6, 1.0], higher is better",
+      "emergency_recall": 0.823529,
+      "n_true_emergencies": 85,
+      "n_missed_emergencies": 15,
+      "normalised_safety_score": 0.814865,
+      "team_cost": 611.5,
+      "reference_cost_all_level4": 3303.0,
+      "mean_cost_per_case": 0.267615,
+      "department_accuracy": 0.953704,
+      "red_flag_micro_f1": 0.638037,
+      "red_flag_precision": 0.8125,
+      "red_flag_recall": 0.525253,
+      "exact_level_accuracy_non_abstained": 0.939352,
+      "n_scored": 2285,
+      "n_missing_predictions": 0,
+      "n_abstain": 125,
+      "n_abstain_on_unassessable": 43,
+      "n_unassessable_in_truth": 43,
+      "n_under_triage_non_emergency": 33,
+      "n_over_triage": 80,
+      "cost_breakdown": {
+        "missed_emergencies": 300.0,
+        "under_triage_non_emergency": 74.0,
+        "over_triage": 119.0,
+        "abstain": 118.5
+      },
+      "confusion_true_by_pred": {
+        "1": {
+          "1": 6,
+          "2": 3,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "ABSTAIN": 0
+        },
+        "2": {
+          "1": 0,
+          "2": 56,
+          "3": 5,
+          "4": 3,
+          "5": 7,
+          "ABSTAIN": 5
+        },
+        "3": {
+          "1": 1,
+          "2": 20,
+          "3": 373,
+          "4": 18,
+          "5": 4,
+          "ABSTAIN": 23
+        },
+        "4": {
+          "1": 4,
+          "2": 9,
+          "3": 22,
+          "4": 937,
+          "5": 11,
+          "ABSTAIN": 53
+        },
+        "5": {
+          "1": 1,
+          "2": 8,
+          "3": 2,
+          "4": 13,
+          "5": 657,
+          "ABSTAIN": 44
+        }
+      },
+      "weights": {
+        "safety": 0.6,
+        "emergency_recall": 0.2,
+        "department_accuracy": 0.1,
+        "red_flag_f1": 0.1
+      },
+      "emergency_precision": 0.6018518518518519,
+      "abstention_rate": 0.05470459518599562,
+      "exact_accuracy_all": 0.887964989059081,
+      "false_positives": 43,
+      "binary_false_negatives": 20,
+      "strict_recall": 0.7647058823529411,
+      "emergency_f1": 0.6735751295336787
+    },
+    "comparison_file": "emergency_joint_results.json"
+  }
 }

@@ -1,10 +1,13 @@
 """Chronological emergency-head experiment with independent calibration."""
 
 import json
+from datetime import datetime, timezone
+from itertools import product
 import re
 from collections import Counter
 from time import perf_counter
 
+import joblib
 import numpy as np
 import pandas as pd
 from scipy.sparse import hstack
@@ -17,7 +20,7 @@ from sklearn.svm import LinearSVC
 from threadpoolctl import threadpool_limits
 
 from .h1 import score
-from .h1_data import WORK, labelled, read
+from .h1_data import ROOT, WORK, labelled, read
 from .h1_model import Predictor, decide
 from .h1_rules import PATTERNS, clean, normal, present
 
@@ -191,12 +194,18 @@ def prepare_rows(frame):
     return rows, [clean(row) for row in rows]
 
 
-def enhanced_predictions(rows, scores, threshold, incumbent):
+def enhanced_predictions(
+    rows, scores, threshold, incumbent, flag_threshold, level_override
+):
     result = incumbent.copy()
     pending = np.flatnonzero(np.isfinite(scores))
     baseline_levels = np.array([rows[i]["model_priority"] for i in pending])
     floors = np.array([rows[i]["floor"] for i in pending])
-    red_flags = np.array([bool(rows[i]["red_flags"]) for i in pending])
+    codes = [
+        rows[i]["flag_codes"][rows[i]["flag_scores"] >= flag_threshold] for i in pending
+    ]
+    red_flags = np.array([bool(len(flags)) for flags in codes])
+    result.loc[pending, "red_flags"] = [";".join(flags) for flags in codes]
     levels = np.minimum(np.maximum(baseline_levels, 3), floors)
     levels = np.minimum(
         levels, np.where(red_flags | (scores[pending] >= threshold), 2, 5)
@@ -206,6 +215,11 @@ def enhanced_predictions(rows, scores, threshold, incumbent):
         "Emergency/Casualty" if level <= 2 else rows[i]["routine_department"]
         for i, level in zip(pending, levels)
     ]
+    if level_override:
+        result.loc[pending, "triage_level"] = np.minimum(
+            levels, baseline_levels
+        ).astype(object)
+        result.loc[pending[baseline_levels <= 2], "department"] = "Emergency/Casualty"
     return result
 
 
@@ -220,6 +234,7 @@ def components(frame, model):
     x = model.matrix([rows[i] for i in pending], [audits[i] for i in pending])
     departments = model.department.predict_proba(x)
     probabilities = model.emergency.predict_proba(x)[:, 1]
+    flag_scores = model.flags.predict_proba(x)
     sources = Counter()
     reasons = Counter()
     for j, i in enumerate(pending):
@@ -237,6 +252,11 @@ def components(frame, model):
         item.update(
             floor=min((e["level"] for e in item["evidence"]), default=5),
             routine_department=department,
+        )
+        item.update(
+            flag_codes=np.array(model.codes),
+            flag_scores=flag_scores[j],
+            legacy_risk=probabilities[j],
         )
         item["signals"] = "+".join(
             name
@@ -296,13 +316,27 @@ def metrics(frame, predictions, name):
     return report
 
 
+def preserves_recall(candidate, baseline):
+    return candidate["n_missed_emergencies"] <= baseline[
+        "n_missed_emergencies"
+    ] and candidate["strict_recall"] >= baseline.get("strict_recall", 72 / 85)
+
+
+def passes(candidate, baseline):
+    return (
+        preserves_recall(candidate, baseline)
+        and candidate["emergency_precision"] > baseline["emergency_precision"]
+        and candidate["primary_score"] > baseline["primary_score"]
+    )
+
+
 def run():
     WORK.mkdir(parents=True, exist_ok=True)
     frame = labelled()
     fit = partition(frame, end="2026-08-18")
     calibration = partition(frame, "2026-08-18", "2026-08-21")
     tune = partition(frame, "2026-08-21", "2026-08-25")
-    verification = partition(frame, "2026-08-25", "2026-08-27")
+    verification = partition(frame, "2026-08-27")
     start = perf_counter()
     model = Predictor(read("red_flag_codes").code).fit(fit)
     model.emergency_threshold, model.flag_threshold = 0.12, 0.40
@@ -348,37 +382,56 @@ def run():
     model.emergency.predict_proba(reference_matrix)
     incumbent_head_ms = (perf_counter() - start) * 1000 / len(tune)
     comparison = {}
+    legacy_risk = np.array([row.get("legacy_risk", np.nan) for row in details])
     for name, candidate in runners.items():
         start = perf_counter()
         scores = candidate.on_matrix(matrices[2])
         latency = (perf_counter() - start) * 1000 / len(scores)
         scores[np.setdiff1d(np.arange(len(tune)), pending)] = np.nan
         trials = []
-        for threshold in (0.03, 0.06, 0.09, 0.12, 0.16, 0.21, 0.28, 0.36, 0.48, 0.62):
+        for threshold, flag_threshold, weight, level_override in product(
+            (0.10, 0.18, 0.28, 0.42, 0.52),
+            (0.40, 0.55, 0.70),
+            (0.0, 0.5, 1.0),
+            (False, True),
+        ):
+            policy = dict(
+                threshold=threshold,
+                flag_threshold=flag_threshold,
+                weight=weight,
+                level_override=level_override,
+            )
+            combined = weight * legacy_risk + (1 - weight) * scores
             result = metrics(
                 tune,
-                enhanced_predictions(details, scores, threshold, development),
+                enhanced_predictions(
+                    details,
+                    combined,
+                    threshold,
+                    development,
+                    flag_threshold,
+                    level_override,
+                ),
                 "emergency-candidate-dev",
             )
-            trials.append((threshold, result))
-        safe = [
-            trial
-            for trial in trials
-            if trial[1]["n_missed_emergencies"] <= baseline["n_missed_emergencies"]
-            and trial[1]["strict_recall"] >= baseline["strict_recall"]
+            trials.append((policy, result))
+        safe = [trial for trial in trials if passes(trial[1], baseline)]
+        recall_preserving = [
+            trial for trial in trials if preserves_recall(trial[1], baseline)
         ]
-        threshold, best = max(
-            safe or trials, key=lambda trial: trial[1]["primary_score"]
+        policy, best = max(
+            safe or recall_preserving or trials,
+            key=lambda trial: trial[1]["primary_score"],
         )
         comparison[name] = dict(
-            threshold=threshold,
+            **policy,
             safe=bool(safe),
             development=best,
             training_seconds=training[name],
             head_batch_ms_per_visit=latency,
             sweep=[
                 {
-                    "threshold": cut,
+                    **cut,
                     **{
                         key: summary[key]
                         for key in (
@@ -401,7 +454,7 @@ def run():
         )
     eligible = [name for name in comparison if comparison[name]["safe"]]
     winner = max(
-        eligible,
+        eligible or list(comparison),
         key=lambda name: comparison[name]["development"]["primary_score"],
         default=None,
     )
@@ -420,8 +473,16 @@ def run():
         scores[held_pending] = runners[winner].probability(
             pending_rows, pending_audits, sparse
         )
+        policy = comparison[winner]
+        legacy = np.array([row.get("legacy_risk", np.nan) for row in held_details])
+        combined = policy["weight"] * legacy + (1 - policy["weight"]) * scores
         predictions = enhanced_predictions(
-            held_details, scores, comparison[winner]["threshold"], reference
+            held_details,
+            combined,
+            policy["threshold"],
+            reference,
+            policy["flag_threshold"],
+            policy["level_override"],
         )
         extra_elapsed = perf_counter() - start
         selected_result = metrics(
@@ -431,6 +492,16 @@ def run():
             extra_elapsed * 1000 / len(verification)
         )
     report = dict(
+        evaluated_at=datetime.now(timezone.utc).isoformat(),
+        candidate_accepted=bool(
+            eligible
+            and selected_result
+            and passes(selected_result, hold_baseline)
+            and passes(
+                selected_result,
+                json.loads((ROOT / "ml/h1_results.json").read_text())["validation"],
+            )
+        ),
         partitions={
             "fit": len(fit),
             "calibration": len(calibration),
@@ -448,6 +519,12 @@ def run():
         incumbent_audit_batch_ms_per_visit=hold_elapsed * 1000 / len(verification),
         selected_verification=selected_result,
     )
+    if report["candidate_accepted"]:
+        joblib.dump(
+            {"shared": model, "head": runners[winner], "policy": comparison[winner]},
+            WORK / "accepted-emergency-candidate.joblib",
+            compress=3,
+        )
     (WORK / "emergency-study.json").write_text(json.dumps(report, indent=2))
     print(
         "Verification",
