@@ -1,14 +1,14 @@
 {
   "samples": 50,
-  "cold_model_load_ms": 829.9951999943005,
-  "first_inference_ms": 8.659700004500337,
+  "cold_model_load_ms": 581.3385000219569,
+  "first_inference_ms": 6.760799995390698,
   "warm_pipeline_ms": {
-    "p50": 5.701350004528649,
-    "p95": 8.324285000708187
+    "p50": 4.402999999001622,
+    "p95": 6.183109995617994
   },
   "authenticated_assessment_http_ms": {
-    "p50": 22.519099999044556,
-    "p95": 36.00178000633602
+    "p50": 16.776550008216873,
+    "p95": 20.082345003902446
   },
   "scope": "Local ASGI TestClient, SQLite, one synthetic routine visit per request. Excludes network transit."
 }

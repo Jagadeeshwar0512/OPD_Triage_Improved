@@ -1,5 +1,4 @@
 # OPD Triage Assistant
-
 Zenith 2K26 · Team M1887 · MLR Institute of Technology
 
 A nurse at a fictional district hospital has up to one minute to screen an arrival. Two first-contact doctors see about 800 visits a day. This research prototype recommends a priority, department and warning signs, or sends the visit directly to a nurse for review. Only a staff decision confirms a patient's priority. Use synthetic records only. The TalentAP H1 rubric is a teaching exercise and the system has no clinical validation.

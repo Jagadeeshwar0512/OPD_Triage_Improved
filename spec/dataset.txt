@@ -66,6 +66,7 @@ Before making implementation changes:
 3. Identify uncommitted changes and preserve them.
 4. Locate and safely extract the official ZIP into a Git-ignored local directory.
 5. Read every official document and inspect every CSV schema.
+
 6. Read the official evaluation program and baseline implementation.
 7. Compare the current project against the official requirements.
 8. Identify every incompatible component.
