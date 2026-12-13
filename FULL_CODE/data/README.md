@@ -1,8 +1,10 @@
-# OPD dataset guide
+# Legacy synthetic regression fixtures
+
+The competition pipeline uses the official visit schema and commands in the [project README](../../README.md). This directory documents the earlier development generator.
 
 The local generator populates `data/demo/patients.csv` with development-only synthetic records. It includes fictional vitals, complaints in English, Telugu and Hindi, and contextual fields. `python -m ml.generate --count 30000` creates a larger development dataset.
 
-## Canonical CSV fields
+## Development fixture fields
 
 | Fields | Meaning |
 | --- | --- |
@@ -18,4 +20,4 @@ The local generator populates `data/demo/patients.csv` with development-only syn
 
 CSV input uses UTF-8. A blank optional numerical value stays missing. Structured symptom categories are encoded as multihot features. Patient and visit identifiers, language labels, and outcome labels are excluded from prediction features. Exact duplicates are counted. Conflicting duplicate labels, patients assigned to multiple splits and invalid rows produce an actionable import error.
 
-Use [column_mapping.example.json](column_mapping.example.json) as a starting point for the organiser schema. Specify each canonical field’s source name in `columns`, and edit any exact value mappings in `values`. Canonical department names come from the [department catalogue](../backend/app/services/catalog.py). Verify the organiser’s label semantics before mapping. Keep the input CSV and run-specific mapping local.
+The example column mapping applies only to legacy fixture imports. The official pipeline reads the supplied CSV files directly.

@@ -39,5 +39,5 @@ Oryzo and Lusion informed the persistent object, changing viewpoints and chapter
 | Resource isolation | Direct patient and staff route tests checked that the landing scene and model were absent. The production scene chunk is about 147 kB gzipped, in addition to the GLB. |
 | Local timing | One local production Chrome sample recorded first contentful paint at 240 ms. This measures the first visible content, before the model is ready. |
 
-The project remains a local research and hackathon prototype. Official dataset evaluation and clinical validation remain pending. The application has no separate doctor portal. Consultations continue through the existing clinical workflow.
-The npm production dependency audit reported zero advisories. The full audit flagged the development-only Vitest toolchain (two critical, one moderate). npm proposes a major Vitest upgrade. That toolchain upgrade remains open.
+The project remains a local research and hackathon prototype. For the subsequent official dataset evaluation, see [the integration record](H1_PROGRESS.md). Clinical validation remains outside the scope of this synthetic prototype. The application has no separate doctor portal. Consultations continue through the existing clinical workflow.
+This document records the earlier UI phase. See the integration record for current dependency and test results.

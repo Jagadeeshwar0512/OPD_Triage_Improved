@@ -5,6 +5,7 @@ import importlib.util
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from time import perf_counter
 
 import joblib
@@ -144,20 +145,35 @@ def train():
     temp.replace(MODEL)
 
 
-def validate():
+def validate(path=SUB):
     scorer = module(PACK / "evaluate.py")
-    output = scorer.load_submission(SUB)
+    output = scorer.load_submission(path)
     ids = read("intake_test").visit_id
     require(
-        list(pd.read_csv(SUB, nrows=0)) == OUTPUT
+        list(pd.read_csv(path, nrows=0)) == OUTPUT
         and len(output) == len(ids) == 8872
         and set(output.visit_id) == set(ids),
         "Submission ID or column mismatch",
     )
     require(
-        all(len(v.split(";")) == len(set(v.split(";"))) for v in output.red_flags),
-        "Duplicate flags",
+        output.triage_level.isin(["1", "2", "3", "4", "5", "ABSTAIN"]).all(),
+        "Use canonical priority values",
     )
+    departments = set(read("departments").department)
+    require(
+        (
+            output.department.isin(departments)
+            | (output.department.eq("") & output.triage_level.eq("ABSTAIN"))
+        ).all(),
+        "Unknown department",
+    )
+    codes = set(read("red_flag_codes").code)
+    for raw in output.red_flags:
+        flags = raw.split(";") if raw else []
+        require(
+            set(flags) <= codes and len(set(flags)) == len(flags),
+            "Unknown, empty or duplicate red-flag code",
+        )
     require(
         output.loc[output.p_level.isin([1, 2]), "department"]
         .eq("Emergency/Casualty")
@@ -202,8 +218,15 @@ def main():
         if not MODEL.exists():
             raise SystemExit("Train the official models with train_models.bat first.")
         SUB.parent.mkdir(exist_ok=True)
-        predict(read("intake_test"), joblib.load(MODEL)).to_csv(SUB, index=False)
-        validate()
+        frame = predict(read("intake_test"), joblib.load(MODEL))
+        with NamedTemporaryFile(dir=SUB.parent, suffix=".tmp", delete=False) as temp:
+            path = Path(temp.name)
+        try:
+            frame.to_csv(path, index=False)
+            validate(path)
+            path.replace(SUB)
+        finally:
+            path.unlink(missing_ok=True)
     elif cmd == "simulate":
         from .h1_queue import simulate
 

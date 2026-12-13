@@ -190,22 +190,62 @@ def test_official_json_endpoint_accepts_csv_fields(client, app):
     assert response.json()["measurements"]["temp_c"]["status"] == "converted"
     assert client.get("/api/queue").json()["total"] == 0
 
-@pytest.mark.parametrize("fault",["duplicate","missing","unknown department","unknown flag"])
-def test_label_join_rejects_corrupt_inputs(monkeypatch,fault):
+
+@pytest.mark.parametrize(
+    "fault", ["duplicate", "missing", "unknown department", "unknown flag"]
+)
+def test_label_join_rejects_corrupt_inputs(monkeypatch, fault):
     from ml import h1_data
+
     original = h1_data.read
+
     def changed(name):
         rows = original(name)
         if name == "train_labels":
             if fault == "duplicate":
-                return pd.concat([rows,rows.iloc[[0]]])
+                return pd.concat([rows, rows.iloc[[0]]])
             if fault == "missing":
                 return rows.iloc[1:]
             if fault == "unknown department":
-                rows.loc[0,"department"] = "Unlisted"
+                rows.loc[0, "department"] = "Unlisted"
             if fault == "unknown flag":
-                rows.loc[0,"red_flags"] = "RF_UNLISTED"
+                rows.loc[0, "red_flags"] = "RF_UNLISTED"
         return rows
-    monkeypatch.setattr(h1_data,"read",changed)
+
+    monkeypatch.setattr(h1_data, "read", changed)
     with pytest.raises(ValueError):
         h1_data.labelled()
+
+
+@pytest.mark.parametrize(
+    "fault",
+    [
+        "extra column",
+        "missing visit",
+        "duplicate ID",
+        "noncanonical code",
+        "duplicate flags",
+        "invalid confidence",
+    ],
+)
+def test_submission_rejects_format_errors(tmp_path, fault):
+    from ml.h1 import validate
+    from ml.h1_data import SUB
+
+    df = pd.read_csv(SUB, dtype=str, keep_default_na=False)
+    if fault == "extra column":
+        df["extra"] = ""
+    elif fault == "missing visit":
+        df = df.iloc[1:]
+    elif fault == "duplicate ID":
+        df.loc[1, "visit_id"] = df.loc[0, "visit_id"]
+    elif fault == "noncanonical code":
+        df.loc[0, "red_flags"] = "rf_snakebite"
+    elif fault == "duplicate flags":
+        df.loc[0, "red_flags"] = "RF_SNAKEBITE;RF_SNAKEBITE"
+    else:
+        df.loc[0, "confidence"] = "1.01"
+    path = tmp_path / "invalid.csv"
+    df.to_csv(path, index=False)
+    with pytest.raises((ValueError, SystemExit)):
+        validate(path)

@@ -1,5 +1,4 @@
 # OPD Triage Assistant
-
 Zenith 2K26 · Team M1887 · MLR Institute of Technology
 
 A nurse at a fictional district hospital has up to one minute to screen an arrival. Two first-contact doctors see about 800 visits a day. This research prototype recommends a priority, department and warning signs, or sends the visit directly to a nurse for review. Only a staff decision confirms a patient's priority. Use synthetic records only. The TalentAP H1 rubric is a teaching exercise and the system has no clinical validation.
@@ -72,11 +71,17 @@ Earlier labelled visits through August 22 trained the candidate models. August 2
 | Non-emergency under-triage count | 274 | 24 |
 | Over-triage count | 523 | 74 |
 
-The assistant sent all 43 unassessable holdout visits and 82 additional visits to review. The full labelled baseline reproduction scored 0.4645. The official scoring treats emergency abstention as a catch. A missed emergency costs 20. The model still missed eight emergencies, and rare-code recall remains a limitation. Holdout batch prediction took 1.10 seconds compared with 1.39 seconds for the baseline. Hidden truth was unavailable. See the complete scorer components, confusion matrices, script cohorts, timings and development candidates in [the evaluation report](FULL_CODE/ml/h1_results.json).
+All eight missed emergencies were reference Level 2. Four received Level 3, one received Level 4 and three received Level 5. Five of the 77 catches were nurse referrals. The assistant sent all 43 unassessable holdout visits and 82 additional visits to review. The full labelled baseline reproduction scored 0.4645. The official scoring treats emergency abstention as a catch. A missed emergency costs 20. The model still missed eight emergencies, and rare-code recall remains a limitation. Holdout batch prediction took 1.10 seconds compared with 1.39 seconds for the baseline. Hidden truth was unavailable. See the complete scorer components, confusion matrices, script cohorts, timings and development candidates in [the evaluation report](FULL_CODE/ml/h1_results.json).
 
 ## Two-doctor simulation
 
 Each OPD day starts at 08:00 with two available doctors. The scheduler releases visits at their official arrival times, assigns the next available doctor and honours each recorded consultation duration without preemption. FCFS uses arrival time and token order. Priority scheduling uses the predicted level, then the same arrival order. Abstentions receive immediate nurse review and are simulated at priority 2. Nurse processing time is assumed zero. There is no cross-day backlog or ageing adjustment. Lower-priority patients can wait longer. The report includes the effect on non-emergency waits, tail waits, utilisation and waits by level. Ground truth is used only after scheduling to identify true emergencies on the holdout. The hidden cohort uses predicted emergency status. [Simulation results](FULL_CODE/ml/h1_simulation.json)
+
+On the 2,285-visit holdout, priority scheduling reduced mean true-emergency wait from 14.21 to 3.18 minutes (77.61%). Median wait fell from 2.93 to 0.27 minutes, and p95 fell from 50.91 to 0.88 minutes. The longest emergency wait **increased from 58.00 to 136.03 minutes**. Non-emergency mean wait increased from 16.98 to 17.48 minutes. These results describe simulated doctor availability and predicted priorities. They show a risk for individual patients when an emergency is missed.
+
+## Application latency
+
+In 50 local routine assessments, cold model loading took 830 ms. Warm shared inference took 5.70 ms at p50 and 8.32 ms at p95. Authenticated SQLite assessment requests through the ASGI test client took 22.52 ms at p50 and 36.00 ms at p95. These timings exclude network transit. A timed usability study with nurses remains outstanding. [Benchmark](FULL_CODE/ml/h1_latency.json)
 
 ## Judge walkthrough
 
