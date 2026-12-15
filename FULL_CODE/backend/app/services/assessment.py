@@ -1,6 +1,7 @@
 from pathlib import Path
 from threading import Lock
 import logging
+import os
 
 import joblib
 
@@ -18,6 +19,17 @@ class ModelStore:
 
     def get(self):
         with self.lock:
+            choice = os.getenv("OPD_TRIAGE_MODEL", "logistic")
+            if choice == "deep":
+                try:
+                    from ml.deep_learning.inference import candidate
+
+                    return candidate()
+                except Exception:
+                    logging.exception("Deep learning unavailable, requesting nurse review")
+                    return None
+            if choice != "logistic":
+                return None
             try:
                 stamp = self.path.stat().st_mtime_ns
                 if stamp != self.stamp:

@@ -1,0 +1,6228 @@
+{
+  "plan": {
+    "runs": [
+      {
+        "calibration": "platt",
+        "log_loss": {
+          "identity": 0.06554994836361092,
+          "temperature": 0.0620769765849758,
+          "platt": 0.042713105594126215
+        },
+        "best": {
+          "emergency": 0.05,
+          "flag": 0.8,
+          "primary": 0.76358,
+          "official": 0.907692,
+          "strict": 0.8615384615384616,
+          "precision": 0.37333333333333335,
+          "cost": 1179.5
+        },
+        "trials": [
+          {
+            "emergency": 0.01,
+            "flag": 0.2,
+            "primary": 0.672323,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.18138801261829654,
+            "cost": 1680.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.2,
+            "primary": 0.722352,
+            "official": 0.923077,
+            "strict": 0.8769230769230769,
+            "precision": 0.28287841191067,
+            "cost": 1313.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.2,
+            "primary": 0.7352,
+            "official": 0.907692,
+            "strict": 0.8615384615384616,
+            "precision": 0.35555555555555557,
+            "cost": 1202.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.2,
+            "primary": 0.73759,
+            "official": 0.892308,
+            "strict": 0.8461538461538461,
+            "precision": 0.4166666666666667,
+            "cost": 1166.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.2,
+            "primary": 0.732034,
+            "official": 0.876923,
+            "strict": 0.8307692307692308,
+            "precision": 0.42857142857142855,
+            "cost": 1188.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.2,
+            "primary": 0.732034,
+            "official": 0.876923,
+            "strict": 0.8307692307692308,
+            "precision": 0.42857142857142855,
+            "cost": 1188.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.4,
+            "primary": 0.681269,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.18138801261829654,
+            "cost": 1680.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.4,
+            "primary": 0.732011,
+            "official": 0.923077,
+            "strict": 0.8769230769230769,
+            "precision": 0.285,
+            "cost": 1308.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.4,
+            "primary": 0.747184,
+            "official": 0.907692,
+            "strict": 0.8615384615384616,
+            "precision": 0.37209302325581395,
+            "cost": 1181.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.4,
+            "primary": 0.749293,
+            "official": 0.884615,
+            "strict": 0.8384615384615385,
+            "precision": 0.47186147186147187,
+            "cost": 1139.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.4,
+            "primary": 0.748218,
+            "official": 0.869231,
+            "strict": 0.823076923076923,
+            "precision": 0.5297029702970297,
+            "cost": 1128.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.4,
+            "primary": 0.748807,
+            "official": 0.869231,
+            "strict": 0.823076923076923,
+            "precision": 0.5376884422110553,
+            "cost": 1124.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.6,
+            "primary": 0.689882,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.18138801261829654,
+            "cost": 1680.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.6,
+            "primary": 0.740624,
+            "official": 0.923077,
+            "strict": 0.8769230769230769,
+            "precision": 0.285,
+            "cost": 1308.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.6,
+            "primary": 0.756076,
+            "official": 0.907692,
+            "strict": 0.8615384615384616,
+            "precision": 0.37333333333333335,
+            "cost": 1179.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.6,
+            "primary": 0.755643,
+            "official": 0.876923,
+            "strict": 0.8307692307692308,
+            "precision": 0.48868778280542985,
+            "cost": 1147.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.6,
+            "primary": 0.755928,
+            "official": 0.861538,
+            "strict": 0.8153846153846154,
+            "precision": 0.5668449197860963,
+            "cost": 1126.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.6,
+            "primary": 0.756796,
+            "official": 0.861538,
+            "strict": 0.8153846153846154,
+            "precision": 0.5792349726775956,
+            "cost": 1120.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.8,
+            "primary": 0.697387,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.18138801261829654,
+            "cost": 1680.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.8,
+            "primary": 0.748128,
+            "official": 0.923077,
+            "strict": 0.8769230769230769,
+            "precision": 0.285,
+            "cost": 1308.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.8,
+            "primary": 0.76358,
+            "official": 0.907692,
+            "strict": 0.8615384615384616,
+            "precision": 0.37333333333333335,
+            "cost": 1179.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.8,
+            "primary": 0.763549,
+            "official": 0.876923,
+            "strict": 0.8307692307692308,
+            "precision": 0.4909090909090909,
+            "cost": 1144.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.8,
+            "primary": 0.763834,
+            "official": 0.861538,
+            "strict": 0.8153846153846154,
+            "precision": 0.5698924731182796,
+            "cost": 1123.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.8,
+            "primary": 0.764702,
+            "official": 0.861538,
+            "strict": 0.8153846153846154,
+            "precision": 0.5824175824175825,
+            "cost": 1117.5
+          }
+        ],
+        "name": "basic",
+        "policy": [
+          0.524482094883917,
+          -1.6550246420462822,
+          0.05,
+          0.8
+        ],
+        "epoch": 4,
+        "history": [
+          {
+            "epoch": 1,
+            "loss": 3.7200663209245994,
+            "gpu_peak": null,
+            "validation_loss": 1.3947383165359497,
+            "seconds": 19.426286799978698
+          },
+          {
+            "epoch": 2,
+            "loss": 1.4029607250678182,
+            "gpu_peak": null,
+            "validation_loss": 0.9481395483016968,
+            "seconds": 24.23862609997741
+          },
+          {
+            "epoch": 3,
+            "loss": 0.8075698153290702,
+            "gpu_peak": null,
+            "validation_loss": 0.838360607624054,
+            "seconds": 28.8399668999773
+          },
+          {
+            "epoch": 4,
+            "loss": 0.5412344077306991,
+            "gpu_peak": null,
+            "validation_loss": 0.827656626701355,
+            "seconds": 33.38471739998204
+          },
+          {
+            "epoch": 5,
+            "loss": 0.39605179511037786,
+            "gpu_peak": null,
+            "validation_loss": 0.8664765954017639,
+            "seconds": 37.98819189998903
+          },
+          {
+            "epoch": 6,
+            "loss": 0.314993779708087,
+            "gpu_peak": null,
+            "validation_loss": 0.8887670040130615,
+            "seconds": 42.461835599999176
+          },
+          {
+            "epoch": 7,
+            "loss": 0.25055806703969413,
+            "gpu_peak": null,
+            "validation_loss": 0.9468403458595276,
+            "seconds": 47.76140269997995
+          }
+        ],
+        "diagnostics": {
+          "n": 3248,
+          "emergencies": 130,
+          "tp": 112,
+          "fp": 188,
+          "fn": 18,
+          "tn": 2930,
+          "emergency_precision": 0.37333333333333335,
+          "strict_recall": 0.8615384615384616,
+          "official_recall": 0.9076923076923077,
+          "emergency_f1": 0.5209302325581395,
+          "precision_ci": [
+            0.32052375567605285,
+            0.4293459132567069
+          ],
+          "strict_ci": [
+            0.7917339909033763,
+            0.9105887547900404
+          ],
+          "official_ci": [
+            0.8455738628732411,
+            0.9464071056746542
+          ],
+          "subgroups": {
+            "under_2": {
+              "n": 144,
+              "emergencies": 11,
+              "tp": 11,
+              "fp": 14,
+              "fn": 0,
+              "tn": 119,
+              "emergency_precision": 0.44,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.6111111111111112,
+              "precision_ci": [
+                0.2666537494700256,
+                0.6293298298043557
+              ],
+              "strict_ci": [
+                0.7411599827511859,
+                1.0
+              ],
+              "official_ci": [
+                0.7411599827511859,
+                1.0
+              ]
+            },
+            "2_to_11": {
+              "n": 350,
+              "emergencies": 18,
+              "tp": 15,
+              "fp": 27,
+              "fn": 3,
+              "tn": 305,
+              "emergency_precision": 0.35714285714285715,
+              "strict_recall": 0.8333333333333334,
+              "official_recall": 0.8333333333333334,
+              "emergency_f1": 0.5,
+              "precision_ci": [
+                0.22988992501626865,
+                0.5083391071292063
+              ],
+              "strict_ci": [
+                0.6077750036164076,
+                0.9416352959953425
+              ],
+              "official_ci": [
+                0.6077750036164076,
+                0.9416352959953425
+              ]
+            },
+            "12_to_64": {
+              "n": 2370,
+              "emergencies": 75,
+              "tp": 63,
+              "fp": 117,
+              "fn": 12,
+              "tn": 2178,
+              "emergency_precision": 0.35,
+              "strict_recall": 0.84,
+              "official_recall": 0.9066666666666666,
+              "emergency_f1": 0.49411764705882355,
+              "precision_ci": [
+                0.2841147190492368,
+                0.4221541558952807
+              ],
+              "strict_ci": [
+                0.7408308420225468,
+                0.9060357867622572
+              ],
+              "official_ci": [
+                0.819651161993122,
+                0.9540520606710551
+              ]
+            },
+            "65_plus": {
+              "n": 384,
+              "emergencies": 26,
+              "tp": 23,
+              "fp": 30,
+              "fn": 3,
+              "tn": 328,
+              "emergency_precision": 0.4339622641509434,
+              "strict_recall": 0.8846153846153846,
+              "official_recall": 0.9230769230769231,
+              "emergency_f1": 0.5822784810126582,
+              "precision_ci": [
+                0.30950190698960345,
+                0.5673488502023123
+              ],
+              "strict_ci": [
+                0.7102370691310166,
+                0.959968281788505
+              ],
+              "official_ci": [
+                0.7585805251948495,
+                0.9786453608166245
+              ]
+            },
+            "pregnant_N": {
+              "n": 814,
+              "emergencies": 16,
+              "tp": 13,
+              "fp": 34,
+              "fn": 3,
+              "tn": 764,
+              "emergency_precision": 0.2765957446808511,
+              "strict_recall": 0.8125,
+              "official_recall": 0.8125,
+              "emergency_f1": 0.4126984126984127,
+              "precision_ci": [
+                0.16936405991152936,
+                0.41758835700689967
+              ],
+              "strict_ci": [
+                0.5699064013154177,
+                0.9340852122641324
+              ],
+              "official_ci": [
+                0.5699064013154177,
+                0.9340852122641324
+              ]
+            },
+            "pregnant_blank": {
+              "n": 2251,
+              "emergencies": 104,
+              "tp": 91,
+              "fp": 143,
+              "fn": 13,
+              "tn": 2004,
+              "emergency_precision": 0.3888888888888889,
+              "strict_recall": 0.875,
+              "official_recall": 0.9134615384615384,
+              "emergency_f1": 0.5384615384615384,
+              "precision_ci": [
+                0.3287013250612313,
+                0.452665769677452
+              ],
+              "strict_ci": [
+                0.797808355315222,
+                0.9254746820284376
+              ],
+              "official_ci": [
+                0.8436613378211323,
+                0.953804575147518
+              ]
+            },
+            "pregnant_unknown": {
+              "n": 87,
+              "emergencies": 4,
+              "tp": 3,
+              "fp": 4,
+              "fn": 1,
+              "tn": 79,
+              "emergency_precision": 0.42857142857142855,
+              "strict_recall": 0.75,
+              "official_recall": 1.0,
+              "emergency_f1": 0.5454545454545454,
+              "precision_ci": [
+                0.15821692226262685,
+                0.7495457695909742
+              ],
+              "strict_ci": [
+                0.3006360524426366,
+                0.9544139373553637
+              ],
+              "official_ci": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "pregnant_Y": {
+              "n": 96,
+              "emergencies": 6,
+              "tp": 5,
+              "fp": 7,
+              "fn": 1,
+              "tn": 83,
+              "emergency_precision": 0.4166666666666667,
+              "strict_recall": 0.8333333333333334,
+              "official_recall": 1.0,
+              "emergency_f1": 0.5555555555555556,
+              "precision_ci": [
+                0.19325746190524656,
+                0.6804926643446272
+              ],
+              "strict_ci": [
+                0.43649056343635395,
+                0.9699474141282697
+              ],
+              "official_ci": [
+                0.6096569663469354,
+                0.9999999999999999
+              ]
+            },
+            "devanagari": {
+              "n": 161,
+              "emergencies": 8,
+              "tp": 6,
+              "fp": 30,
+              "fn": 2,
+              "tn": 123,
+              "emergency_precision": 0.16666666666666666,
+              "strict_recall": 0.75,
+              "official_recall": 0.875,
+              "emergency_f1": 0.2727272727272727,
+              "precision_ci": [
+                0.07870340628564097,
+                0.3189111473467432
+              ],
+              "strict_ci": [
+                0.40926987910258916,
+                0.9285223111419724
+              ],
+              "official_ci": [
+                0.5291051942301386,
+                0.9775830911367038
+              ]
+            },
+            "latin": {
+              "n": 3047,
+              "emergencies": 122,
+              "tp": 106,
+              "fp": 156,
+              "fn": 16,
+              "tn": 2769,
+              "emergency_precision": 0.40458015267175573,
+              "strict_recall": 0.8688524590163934,
+              "official_recall": 0.9098360655737705,
+              "emergency_f1": 0.5520833333333334,
+              "precision_ci": [
+                0.3469420397922066,
+                0.4649760347303663
+              ],
+              "strict_ci": [
+                0.7975482045886586,
+                0.9176365991646311
+              ],
+              "official_ci": [
+                0.8457417985692873,
+                0.9489079833788124
+              ]
+            },
+            "negation": {
+              "n": 56,
+              "emergencies": 1,
+              "tp": 1,
+              "fp": 2,
+              "fn": 0,
+              "tn": 53,
+              "emergency_precision": 0.3333333333333333,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.5,
+              "precision_ci": [
+                0.0614903152761605,
+                0.7923450448735121
+              ],
+              "strict_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "official_ci": [
+                0.20654329147389294,
+                1.0
+              ]
+            },
+            "history": {
+              "n": 34,
+              "emergencies": 1,
+              "tp": 1,
+              "fp": 2,
+              "fn": 0,
+              "tn": 31,
+              "emergency_precision": 0.3333333333333333,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.5,
+              "precision_ci": [
+                0.0614903152761605,
+                0.7923450448735121
+              ],
+              "strict_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "official_ci": [
+                0.20654329147389294,
+                1.0
+              ]
+            },
+            "complaint_both_labels": {
+              "n": 8,
+              "emergencies": 2,
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "tn": 6,
+              "emergency_precision": null,
+              "strict_recall": 0.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.0,
+              "precision_ci": null,
+              "strict_ci": [
+                0.0,
+                0.6576280471103807
+              ],
+              "official_ci": [
+                0.34237195288961925,
+                1.0
+              ]
+            },
+            "missing": {
+              "n": 1431,
+              "emergencies": 72,
+              "tp": 61,
+              "fp": 90,
+              "fn": 11,
+              "tn": 1269,
+              "emergency_precision": 0.40397350993377484,
+              "strict_recall": 0.8472222222222222,
+              "official_recall": 0.8888888888888888,
+              "emergency_f1": 0.547085201793722,
+              "precision_ci": [
+                0.32902953213007213,
+                0.4836822972491127
+              ],
+              "strict_ci": [
+                0.7467749821453958,
+                0.9124938096522456
+              ],
+              "official_ci": [
+                0.795768557414096,
+                0.9426124893992622
+              ]
+            },
+            "invalid": {
+              "n": 79,
+              "emergencies": 4,
+              "tp": 1,
+              "fp": 0,
+              "fn": 3,
+              "tn": 75,
+              "emergency_precision": 1.0,
+              "strict_recall": 0.25,
+              "official_recall": 1.0,
+              "emergency_f1": 0.4,
+              "precision_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "strict_ci": [
+                0.045586062644636216,
+                0.6993639475573634
+              ],
+              "official_ci": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "suspicious": {
+              "n": 35,
+              "emergencies": 2,
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "tn": 33,
+              "emergency_precision": 1.0,
+              "strict_recall": 0.5,
+              "official_recall": 1.0,
+              "emergency_f1": 0.6666666666666666,
+              "precision_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "strict_ci": [
+                0.09452865480086614,
+                0.9054713451991339
+              ],
+              "official_ci": [
+                0.34237195288961925,
+                1.0
+              ]
+            },
+            "no_missing": {
+              "n": 1817,
+              "emergencies": 58,
+              "tp": 51,
+              "fp": 98,
+              "fn": 7,
+              "tn": 1661,
+              "emergency_precision": 0.3422818791946309,
+              "strict_recall": 0.8793103448275862,
+              "official_recall": 0.9310344827586207,
+              "emergency_f1": 0.4927536231884058,
+              "precision_ci": [
+                0.2709192738187184,
+                0.42157282257388673
+              ],
+              "strict_ci": [
+                0.7712040772176841,
+                0.9402910975514033
+              ],
+              "official_ci": [
+                0.8356610516539494,
+                0.9728561924018316
+              ]
+            }
+          },
+          "errors": {
+            "all": {
+              "fp": 188,
+              "fn": 18,
+              "missed": 12
+            },
+            "under_2": {
+              "fp": 14,
+              "fn": 0,
+              "missed": 0
+            },
+            "2_to_11": {
+              "fp": 27,
+              "fn": 3,
+              "missed": 3
+            },
+            "12_to_64": {
+              "fp": 117,
+              "fn": 12,
+              "missed": 7
+            },
+            "65_plus": {
+              "fp": 30,
+              "fn": 3,
+              "missed": 2
+            },
+            "pregnant_N": {
+              "fp": 34,
+              "fn": 3,
+              "missed": 3
+            },
+            "pregnant_blank": {
+              "fp": 143,
+              "fn": 13,
+              "missed": 9
+            },
+            "pregnant_unknown": {
+              "fp": 4,
+              "fn": 1,
+              "missed": 0
+            },
+            "pregnant_Y": {
+              "fp": 7,
+              "fn": 1,
+              "missed": 0
+            },
+            "devanagari": {
+              "fp": 30,
+              "fn": 2,
+              "missed": 1
+            },
+            "latin": {
+              "fp": 156,
+              "fn": 16,
+              "missed": 11
+            },
+            "negation": {
+              "fp": 2,
+              "fn": 0,
+              "missed": 0
+            },
+            "history": {
+              "fp": 2,
+              "fn": 0,
+              "missed": 0
+            },
+            "complaint_both_labels": {
+              "fp": 0,
+              "fn": 2,
+              "missed": 0
+            },
+            "missing": {
+              "fp": 90,
+              "fn": 11,
+              "missed": 8
+            },
+            "invalid": {
+              "fp": 0,
+              "fn": 3,
+              "missed": 0
+            },
+            "suspicious": {
+              "fp": 0,
+              "fn": 1,
+              "missed": 0
+            },
+            "no_missing": {
+              "fp": 98,
+              "fn": 7,
+              "missed": 4
+            },
+            "rule": {
+              "fp": 33,
+              "fn": 0,
+              "missed": 0
+            },
+            "model": {
+              "fp": 155,
+              "fn": 0,
+              "missed": 0
+            },
+            "review": {
+              "fp": 0,
+              "fn": 6,
+              "missed": 0
+            },
+            "RF_SNAKEBITE": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_CHEST_PAIN_CARDIAC": {
+              "fp": 13,
+              "fn": 0,
+              "missed": 0
+            },
+            "Child pulse below 60": {
+              "fp": 2,
+              "fn": 0,
+              "missed": 0
+            },
+            "Severe age-specific hypotension": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Oxygen saturation below 92%": {
+              "fp": 10,
+              "fn": 0,
+              "missed": 0
+            },
+            "Amber vital sign": {
+              "fp": 4,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_MENINGITIS_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SEIZURE": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_ANAPHYLAXIS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SCORPION_STING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Infant younger than three months": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Age-specific high pulse": {
+              "fp": 8,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_PREGNANCY_BLEEDING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Severe pregnancy blood pressure": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Immediate life-saving intervention": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_POISONING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_ALTERED_SENSORIUM": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Critical oxygen saturation": {
+              "fp": 9,
+              "fn": 0,
+              "missed": 0
+            },
+            "Danger-zone systolic pressure": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SEPSIS_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_STROKE_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SUICIDAL": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "binary": {
+              "fp": 155,
+              "fn": 0,
+              "missed": 0
+            },
+            "triage": {
+              "fp": 42,
+              "fn": 0,
+              "missed": 0
+            },
+            "flags": {
+              "fp": 7,
+              "fn": 0,
+              "missed": 0
+            }
+          },
+          "rule_regressions": 0,
+          "appropriate": 60,
+          "unnecessary": 107,
+          "abstention_rate": 0.05141625615763547,
+          "exact_accuracy_all": 0.8100369458128078,
+          "pr_auc": 0.7460410522958834,
+          "average_precision": 0.7467124245895453
+        }
+      },
+      {
+        "calibration": "platt",
+        "log_loss": {
+          "identity": 0.10793803327626542,
+          "temperature": 0.10702449935240085,
+          "platt": 0.06732122141458956
+        },
+        "best": {
+          "emergency": 0.01,
+          "flag": 0.8,
+          "primary": 0.535188,
+          "official": 0.930769,
+          "strict": 0.8846153846153846,
+          "precision": 0.10717614165890028,
+          "cost": 2776.5
+        },
+        "trials": [
+          {
+            "emergency": 0.01,
+            "flag": 0.2,
+            "primary": 0.517101,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.10717614165890028,
+            "cost": 2776.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.2,
+            "primary": 0.603842,
+            "official": 0.892308,
+            "strict": 0.8461538461538461,
+            "precision": 0.1757188498402556,
+            "cost": 2108.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.2,
+            "primary": 0.61529,
+            "official": 0.853846,
+            "strict": 0.8076923076923077,
+            "precision": 0.22012578616352202,
+            "cost": 1983.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.2,
+            "primary": 0.61586,
+            "official": 0.838462,
+            "strict": 0.7923076923076923,
+            "precision": 0.2340909090909091,
+            "cost": 1961.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.2,
+            "primary": 0.616016,
+            "official": 0.838462,
+            "strict": 0.7923076923076923,
+            "precision": 0.23515981735159816,
+            "cost": 1960.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.2,
+            "primary": 0.616016,
+            "official": 0.838462,
+            "strict": 0.7923076923076923,
+            "precision": 0.23515981735159816,
+            "cost": 1960.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.4,
+            "primary": 0.524047,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.10717614165890028,
+            "cost": 2776.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.4,
+            "primary": 0.617096,
+            "official": 0.892308,
+            "strict": 0.8461538461538461,
+            "precision": 0.18151815181518152,
+            "cost": 2062.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.4,
+            "primary": 0.636147,
+            "official": 0.838462,
+            "strict": 0.7923076923076923,
+            "precision": 0.2647814910025707,
+            "cost": 1866.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.4,
+            "primary": 0.635918,
+            "official": 0.8,
+            "strict": 0.7538461538461538,
+            "precision": 0.3223684210526316,
+            "cost": 1823.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.4,
+            "primary": 0.638833,
+            "official": 0.8,
+            "strict": 0.7538461538461538,
+            "precision": 0.3391003460207612,
+            "cost": 1803.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.4,
+            "primary": 0.638833,
+            "official": 0.8,
+            "strict": 0.7538461538461538,
+            "precision": 0.3391003460207612,
+            "cost": 1803.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.6,
+            "primary": 0.533076,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.10717614165890028,
+            "cost": 2776.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.6,
+            "primary": 0.626124,
+            "official": 0.892308,
+            "strict": 0.8461538461538461,
+            "precision": 0.18151815181518152,
+            "cost": 2062.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.6,
+            "primary": 0.648116,
+            "official": 0.838462,
+            "strict": 0.7923076923076923,
+            "precision": 0.2724867724867725,
+            "cost": 1845.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.6,
+            "primary": 0.649332,
+            "official": 0.784615,
+            "strict": 0.7384615384615385,
+            "precision": 0.3855421686746988,
+            "cost": 1775.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.6,
+            "primary": 0.645043,
+            "official": 0.761538,
+            "strict": 0.7153846153846154,
+            "precision": 0.44075829383886256,
+            "cost": 1780.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.6,
+            "primary": 0.6456,
+            "official": 0.761538,
+            "strict": 0.7153846153846154,
+            "precision": 0.4449760765550239,
+            "cost": 1776.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.8,
+            "primary": 0.535188,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.10717614165890028,
+            "cost": 2776.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.8,
+            "primary": 0.628236,
+            "official": 0.892308,
+            "strict": 0.8461538461538461,
+            "precision": 0.18151815181518152,
+            "cost": 2062.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.8,
+            "primary": 0.646197,
+            "official": 0.830769,
+            "strict": 0.7846153846153846,
+            "precision": 0.27055702917771884,
+            "cost": 1865.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.8,
+            "primary": 0.650418,
+            "official": 0.776923,
+            "strict": 0.7307692307692307,
+            "precision": 0.40425531914893614,
+            "cost": 1774.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.8,
+            "primary": 0.643121,
+            "official": 0.746154,
+            "strict": 0.7,
+            "precision": 0.47643979057591623,
+            "cost": 1792.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.8,
+            "primary": 0.643678,
+            "official": 0.746154,
+            "strict": 0.7,
+            "precision": 0.48148148148148145,
+            "cost": 1788.5
+          }
+        ],
+        "name": "hybrid",
+        "policy": [
+          0.5445665937288735,
+          -1.9900297654571182,
+          0.01,
+          0.8
+        ],
+        "epoch": 16,
+        "history": [
+          {
+            "epoch": 1,
+            "loss": 4.420942086488244,
+            "gpu_peak": null,
+            "validation_loss": 2.783719301223755,
+            "seconds": 10.090557399991667
+          },
+          {
+            "epoch": 2,
+            "loss": 3.1151842634337377,
+            "gpu_peak": null,
+            "validation_loss": 2.138474464416504,
+            "seconds": 11.854131200001575
+          },
+          {
+            "epoch": 3,
+            "loss": 2.5978723960431314,
+            "gpu_peak": null,
+            "validation_loss": 1.8338677883148193,
+            "seconds": 13.776348199986387
+          },
+          {
+            "epoch": 4,
+            "loss": 2.256860855401064,
+            "gpu_peak": null,
+            "validation_loss": 1.8098374605178833,
+            "seconds": 15.64834700000938
+          },
+          {
+            "epoch": 5,
+            "loss": 2.0584254366206607,
+            "gpu_peak": null,
+            "validation_loss": 1.7365716695785522,
+            "seconds": 17.542068699985975
+          },
+          {
+            "epoch": 6,
+            "loss": 1.9195694590974521,
+            "gpu_peak": null,
+            "validation_loss": 1.6113708019256592,
+            "seconds": 19.308272299997043
+          },
+          {
+            "epoch": 7,
+            "loss": 1.7439076646071197,
+            "gpu_peak": null,
+            "validation_loss": 1.4439120292663574,
+            "seconds": 21.169813399988925
+          },
+          {
+            "epoch": 8,
+            "loss": 1.61806546993373,
+            "gpu_peak": null,
+            "validation_loss": 1.3378247022628784,
+            "seconds": 23.054134100006195
+          },
+          {
+            "epoch": 9,
+            "loss": 1.56632338531831,
+            "gpu_peak": null,
+            "validation_loss": 1.3448387384414673,
+            "seconds": 25.12811099999817
+          },
+          {
+            "epoch": 10,
+            "loss": 1.4757054902967863,
+            "gpu_peak": null,
+            "validation_loss": 1.3317738771438599,
+            "seconds": 27.111963000003016
+          },
+          {
+            "epoch": 11,
+            "loss": 1.3956131249602575,
+            "gpu_peak": null,
+            "validation_loss": 1.3590718507766724,
+            "seconds": 28.98426080000354
+          },
+          {
+            "epoch": 12,
+            "loss": 1.357066327596247,
+            "gpu_peak": null,
+            "validation_loss": 1.2511614561080933,
+            "seconds": 30.93170200000168
+          },
+          {
+            "epoch": 13,
+            "loss": 1.2869092215846014,
+            "gpu_peak": null,
+            "validation_loss": 1.282361388206482,
+            "seconds": 32.749376399995526
+          },
+          {
+            "epoch": 14,
+            "loss": 1.2113923670852953,
+            "gpu_peak": null,
+            "validation_loss": 1.2077500820159912,
+            "seconds": 34.58799299999373
+          },
+          {
+            "epoch": 15,
+            "loss": 1.1906583276380174,
+            "gpu_peak": null,
+            "validation_loss": 1.2633695602416992,
+            "seconds": 36.50967010000022
+          },
+          {
+            "epoch": 16,
+            "loss": 1.1479541497559362,
+            "gpu_peak": null,
+            "validation_loss": 1.141997218132019,
+            "seconds": 38.42602769998484
+          }
+        ],
+        "diagnostics": {
+          "n": 3248,
+          "emergencies": 130,
+          "tp": 115,
+          "fp": 958,
+          "fn": 15,
+          "tn": 2160,
+          "emergency_precision": 0.10717614165890028,
+          "strict_recall": 0.8846153846153846,
+          "official_recall": 0.9307692307692308,
+          "emergency_f1": 0.19118869492934332,
+          "precision_ci": [
+            0.09004828182025029,
+            0.1271067760824162
+          ],
+          "strict_ci": [
+            0.8183348986168332,
+            0.9288169585038227
+          ],
+          "official_ci": [
+            0.8736567808329254,
+            0.9631532991422094
+          ],
+          "subgroups": {
+            "under_2": {
+              "n": 144,
+              "emergencies": 11,
+              "tp": 11,
+              "fp": 84,
+              "fn": 0,
+              "tn": 49,
+              "emergency_precision": 0.11578947368421053,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.20754716981132076,
+              "precision_ci": [
+                0.06589789764646398,
+                0.19554667629811
+              ],
+              "strict_ci": [
+                0.7411599827511859,
+                1.0
+              ],
+              "official_ci": [
+                0.7411599827511859,
+                1.0
+              ]
+            },
+            "2_to_11": {
+              "n": 350,
+              "emergencies": 18,
+              "tp": 17,
+              "fp": 162,
+              "fn": 1,
+              "tn": 170,
+              "emergency_precision": 0.09497206703910614,
+              "strict_recall": 0.9444444444444444,
+              "official_recall": 0.9444444444444444,
+              "emergency_f1": 0.17258883248730963,
+              "precision_ci": [
+                0.06014229656492626,
+                0.1468215453616375
+              ],
+              "strict_ci": [
+                0.7424220019799247,
+                0.9901250641690756
+              ],
+              "official_ci": [
+                0.7424220019799247,
+                0.9901250641690756
+              ]
+            },
+            "12_to_64": {
+              "n": 2370,
+              "emergencies": 75,
+              "tp": 64,
+              "fp": 599,
+              "fn": 11,
+              "tn": 1696,
+              "emergency_precision": 0.09653092006033183,
+              "strict_recall": 0.8533333333333334,
+              "official_recall": 0.92,
+              "emergency_f1": 0.17344173441734417,
+              "precision_ci": [
+                0.07632028326559398,
+                0.12139023749375877
+              ],
+              "strict_ci": [
+                0.7561502569307123,
+                0.9160836906299664
+              ],
+              "official_ci": [
+                0.8362501593344202,
+                0.9628203821056319
+              ]
+            },
+            "65_plus": {
+              "n": 384,
+              "emergencies": 26,
+              "tp": 23,
+              "fp": 113,
+              "fn": 3,
+              "tn": 245,
+              "emergency_precision": 0.16911764705882354,
+              "strict_recall": 0.8846153846153846,
+              "official_recall": 0.9230769230769231,
+              "emergency_f1": 0.2839506172839506,
+              "precision_ci": [
+                0.11541583950698797,
+                0.240998846823832
+              ],
+              "strict_ci": [
+                0.7102370691310166,
+                0.959968281788505
+              ],
+              "official_ci": [
+                0.7585805251948495,
+                0.9786453608166245
+              ]
+            },
+            "pregnant_N": {
+              "n": 814,
+              "emergencies": 16,
+              "tp": 14,
+              "fp": 196,
+              "fn": 2,
+              "tn": 602,
+              "emergency_precision": 0.06666666666666667,
+              "strict_recall": 0.875,
+              "official_recall": 0.875,
+              "emergency_f1": 0.12389380530973451,
+              "precision_ci": [
+                0.04012346405717865,
+                0.10877927516662064
+              ],
+              "strict_ci": [
+                0.6397666856325173,
+                0.9650232506629428
+              ],
+              "official_ci": [
+                0.6397666856325173,
+                0.9650232506629428
+              ]
+            },
+            "pregnant_blank": {
+              "n": 2251,
+              "emergencies": 104,
+              "tp": 94,
+              "fp": 699,
+              "fn": 10,
+              "tn": 1448,
+              "emergency_precision": 0.11853720050441362,
+              "strict_recall": 0.9038461538461539,
+              "official_recall": 0.9423076923076923,
+              "emergency_f1": 0.20958751393534003,
+              "precision_ci": [
+                0.09785707079886038,
+                0.14289542003495148
+              ],
+              "strict_ci": [
+                0.8319895903714167,
+                0.9469306036909859
+              ],
+              "official_ci": [
+                0.879809251317174,
+                0.9732938183702193
+              ]
+            },
+            "pregnant_unknown": {
+              "n": 87,
+              "emergencies": 4,
+              "tp": 3,
+              "fp": 19,
+              "fn": 1,
+              "tn": 64,
+              "emergency_precision": 0.13636363636363635,
+              "strict_recall": 0.75,
+              "official_recall": 1.0,
+              "emergency_f1": 0.23076923076923078,
+              "precision_ci": [
+                0.04748917264236269,
+                0.3333541187947
+              ],
+              "strict_ci": [
+                0.3006360524426366,
+                0.9544139373553637
+              ],
+              "official_ci": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "pregnant_Y": {
+              "n": 96,
+              "emergencies": 6,
+              "tp": 4,
+              "fp": 44,
+              "fn": 2,
+              "tn": 46,
+              "emergency_precision": 0.08333333333333333,
+              "strict_recall": 0.6666666666666666,
+              "official_recall": 0.8333333333333334,
+              "emergency_f1": 0.14814814814814814,
+              "precision_ci": [
+                0.03288322434995555,
+                0.19553565161066291
+              ],
+              "strict_ci": [
+                0.29998832134152864,
+                0.9032306674407831
+              ],
+              "official_ci": [
+                0.43649056343635395,
+                0.9699474141282697
+              ]
+            },
+            "devanagari": {
+              "n": 161,
+              "emergencies": 8,
+              "tp": 6,
+              "fp": 50,
+              "fn": 2,
+              "tn": 103,
+              "emergency_precision": 0.10714285714285714,
+              "strict_recall": 0.75,
+              "official_recall": 0.875,
+              "emergency_f1": 0.1875,
+              "precision_ci": [
+                0.050038674581190865,
+                0.21468686751661398
+              ],
+              "strict_ci": [
+                0.40926987910258916,
+                0.9285223111419724
+              ],
+              "official_ci": [
+                0.5291051942301386,
+                0.9775830911367038
+              ]
+            },
+            "latin": {
+              "n": 3047,
+              "emergencies": 122,
+              "tp": 109,
+              "fp": 904,
+              "fn": 13,
+              "tn": 2021,
+              "emergency_precision": 0.10760118460019744,
+              "strict_recall": 0.8934426229508197,
+              "official_recall": 0.9344262295081968,
+              "emergency_f1": 0.1920704845814978,
+              "precision_ci": [
+                0.08997945150926635,
+                0.12818786186579614
+              ],
+              "strict_ci": [
+                0.8262001842715376,
+                0.9366636063986382
+              ],
+              "official_ci": [
+                0.8759272350076931,
+                0.9664015338572928
+              ]
+            },
+            "negation": {
+              "n": 56,
+              "emergencies": 1,
+              "tp": 1,
+              "fp": 13,
+              "fn": 0,
+              "tn": 42,
+              "emergency_precision": 0.07142857142857142,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.13333333333333333,
+              "precision_ci": [
+                0.012721886112291636,
+                0.3146926955395781
+              ],
+              "strict_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "official_ci": [
+                0.20654329147389294,
+                1.0
+              ]
+            },
+            "history": {
+              "n": 34,
+              "emergencies": 1,
+              "tp": 1,
+              "fp": 9,
+              "fn": 0,
+              "tn": 24,
+              "emergency_precision": 0.1,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.18181818181818182,
+              "precision_ci": [
+                0.01787574951572113,
+                0.4041563854975721
+              ],
+              "strict_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "official_ci": [
+                0.20654329147389294,
+                1.0
+              ]
+            },
+            "complaint_both_labels": {
+              "n": 8,
+              "emergencies": 2,
+              "tp": 0,
+              "fp": 1,
+              "fn": 2,
+              "tn": 5,
+              "emergency_precision": 0.0,
+              "strict_recall": 0.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.0,
+              "precision_ci": [
+                0.0,
+                0.7934567085261071
+              ],
+              "strict_ci": [
+                0.0,
+                0.6576280471103807
+              ],
+              "official_ci": [
+                0.34237195288961925,
+                1.0
+              ]
+            },
+            "missing": {
+              "n": 1431,
+              "emergencies": 72,
+              "tp": 63,
+              "fp": 474,
+              "fn": 9,
+              "tn": 885,
+              "emergency_precision": 0.11731843575418995,
+              "strict_recall": 0.875,
+              "official_recall": 0.9166666666666666,
+              "emergency_f1": 0.20689655172413793,
+              "precision_ci": [
+                0.09277971988695193,
+                0.14729352891639458
+              ],
+              "strict_ci": [
+                0.7791873780725083,
+                0.9328229170689444
+              ],
+              "official_ci": [
+                0.8298744472876599,
+                0.9612481028695096
+              ]
+            },
+            "invalid": {
+              "n": 79,
+              "emergencies": 4,
+              "tp": 1,
+              "fp": 0,
+              "fn": 3,
+              "tn": 75,
+              "emergency_precision": 1.0,
+              "strict_recall": 0.25,
+              "official_recall": 1.0,
+              "emergency_f1": 0.4,
+              "precision_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "strict_ci": [
+                0.045586062644636216,
+                0.6993639475573634
+              ],
+              "official_ci": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "suspicious": {
+              "n": 35,
+              "emergencies": 2,
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "tn": 33,
+              "emergency_precision": 1.0,
+              "strict_recall": 0.5,
+              "official_recall": 1.0,
+              "emergency_f1": 0.6666666666666666,
+              "precision_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "strict_ci": [
+                0.09452865480086614,
+                0.9054713451991339
+              ],
+              "official_ci": [
+                0.34237195288961925,
+                1.0
+              ]
+            },
+            "no_missing": {
+              "n": 1817,
+              "emergencies": 58,
+              "tp": 52,
+              "fp": 484,
+              "fn": 6,
+              "tn": 1275,
+              "emergency_precision": 0.09701492537313433,
+              "strict_recall": 0.896551724137931,
+              "official_recall": 0.9482758620689655,
+              "emergency_f1": 0.1750841750841751,
+              "precision_ci": [
+                0.0747505601442815,
+                0.12501470433329862
+              ],
+              "strict_ci": [
+                0.7921166146899103,
+                0.9517192498414084
+              ],
+              "official_ci": [
+                0.8586037466498081,
+                0.9822541871682043
+              ]
+            }
+          },
+          "errors": {
+            "all": {
+              "fp": 958,
+              "fn": 15,
+              "missed": 9
+            },
+            "under_2": {
+              "fp": 84,
+              "fn": 0,
+              "missed": 0
+            },
+            "2_to_11": {
+              "fp": 162,
+              "fn": 1,
+              "missed": 1
+            },
+            "12_to_64": {
+              "fp": 599,
+              "fn": 11,
+              "missed": 6
+            },
+            "65_plus": {
+              "fp": 113,
+              "fn": 3,
+              "missed": 2
+            },
+            "pregnant_N": {
+              "fp": 196,
+              "fn": 2,
+              "missed": 2
+            },
+            "pregnant_blank": {
+              "fp": 699,
+              "fn": 10,
+              "missed": 6
+            },
+            "pregnant_unknown": {
+              "fp": 19,
+              "fn": 1,
+              "missed": 0
+            },
+            "pregnant_Y": {
+              "fp": 44,
+              "fn": 2,
+              "missed": 1
+            },
+            "devanagari": {
+              "fp": 50,
+              "fn": 2,
+              "missed": 1
+            },
+            "latin": {
+              "fp": 904,
+              "fn": 13,
+              "missed": 8
+            },
+            "negation": {
+              "fp": 13,
+              "fn": 0,
+              "missed": 0
+            },
+            "history": {
+              "fp": 9,
+              "fn": 0,
+              "missed": 0
+            },
+            "complaint_both_labels": {
+              "fp": 1,
+              "fn": 2,
+              "missed": 0
+            },
+            "missing": {
+              "fp": 474,
+              "fn": 9,
+              "missed": 6
+            },
+            "invalid": {
+              "fp": 0,
+              "fn": 3,
+              "missed": 0
+            },
+            "suspicious": {
+              "fp": 0,
+              "fn": 1,
+              "missed": 0
+            },
+            "no_missing": {
+              "fp": 484,
+              "fn": 6,
+              "missed": 3
+            },
+            "rule": {
+              "fp": 33,
+              "fn": 0,
+              "missed": 0
+            },
+            "model": {
+              "fp": 925,
+              "fn": 0,
+              "missed": 0
+            },
+            "review": {
+              "fp": 0,
+              "fn": 6,
+              "missed": 0
+            },
+            "RF_SCORPION_STING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_PREGNANCY_BLEEDING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_MENINGITIS_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_POISONING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_ANAPHYLAXIS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_ALTERED_SENSORIUM": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Oxygen saturation below 92%": {
+              "fp": 10,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_CHEST_PAIN_CARDIAC": {
+              "fp": 13,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SEPSIS_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Child pulse below 60": {
+              "fp": 2,
+              "fn": 0,
+              "missed": 0
+            },
+            "Age-specific high pulse": {
+              "fp": 8,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SUICIDAL": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Danger-zone systolic pressure": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_STROKE_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Immediate life-saving intervention": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Amber vital sign": {
+              "fp": 4,
+              "fn": 0,
+              "missed": 0
+            },
+            "Severe pregnancy blood pressure": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Critical oxygen saturation": {
+              "fp": 9,
+              "fn": 0,
+              "missed": 0
+            },
+            "Infant younger than three months": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Severe age-specific hypotension": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SNAKEBITE": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SEIZURE": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "binary": {
+              "fp": 925,
+              "fn": 0,
+              "missed": 0
+            },
+            "triage": {
+              "fp": 64,
+              "fn": 0,
+              "missed": 0
+            },
+            "flags": {
+              "fp": 12,
+              "fn": 0,
+              "missed": 0
+            }
+          },
+          "rule_regressions": 0,
+          "appropriate": 60,
+          "unnecessary": 107,
+          "abstention_rate": 0.05141625615763547,
+          "exact_accuracy_all": 0.5557266009852216,
+          "pr_auc": 0.5703960728573747,
+          "average_precision": 0.5717575412998884
+        }
+      },
+      {
+        "calibration": "platt",
+        "log_loss": {
+          "identity": 0.13440389122810964,
+          "temperature": 0.08603744404059019,
+          "platt": 0.07064977690840807
+        },
+        "best": {
+          "emergency": 0.01,
+          "flag": 0.8,
+          "primary": 0.536009,
+          "official": 0.938462,
+          "strict": 0.8923076923076924,
+          "precision": 0.10681399631675875,
+          "cost": 2784.5
+        },
+        "trials": [
+          {
+            "emergency": 0.01,
+            "flag": 0.2,
+            "primary": 0.522129,
+            "official": 0.938462,
+            "strict": 0.8923076923076924,
+            "precision": 0.10681399631675875,
+            "cost": 2784.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.2,
+            "primary": 0.610322,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.18078175895765472,
+            "cost": 2110.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.2,
+            "primary": 0.626772,
+            "official": 0.838462,
+            "strict": 0.7923076923076923,
+            "precision": 0.2536945812807882,
+            "cost": 1920.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.2,
+            "primary": 0.626054,
+            "official": 0.807692,
+            "strict": 0.7615384615384615,
+            "precision": 0.2964071856287425,
+            "cost": 1889.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.2,
+            "primary": 0.616189,
+            "official": 0.784615,
+            "strict": 0.7384615384615385,
+            "precision": 0.3028391167192429,
+            "cost": 1933.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.2,
+            "primary": 0.616131,
+            "official": 0.784615,
+            "strict": 0.7384615384615385,
+            "precision": 0.3057324840764331,
+            "cost": 1934.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.4,
+            "primary": 0.529356,
+            "official": 0.938462,
+            "strict": 0.8923076923076924,
+            "precision": 0.10681399631675875,
+            "cost": 2784.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.4,
+            "primary": 0.617861,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.18137254901960784,
+            "cost": 2108.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.4,
+            "primary": 0.634833,
+            "official": 0.830769,
+            "strict": 0.7846153846153846,
+            "precision": 0.265625,
+            "cost": 1906.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.4,
+            "primary": 0.634119,
+            "official": 0.776923,
+            "strict": 0.7307692307692307,
+            "precision": 0.3612167300380228,
+            "cost": 1848.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.4,
+            "primary": 0.613913,
+            "official": 0.723077,
+            "strict": 0.676923076923077,
+            "precision": 0.4,
+            "cost": 1930.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.4,
+            "primary": 0.614411,
+            "official": 0.723077,
+            "strict": 0.676923076923077,
+            "precision": 0.411214953271028,
+            "cost": 1927.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.6,
+            "primary": 0.535051,
+            "official": 0.938462,
+            "strict": 0.8923076923076924,
+            "precision": 0.10681399631675875,
+            "cost": 2784.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.6,
+            "primary": 0.623556,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.18137254901960784,
+            "cost": 2108.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.6,
+            "primary": 0.640528,
+            "official": 0.830769,
+            "strict": 0.7846153846153846,
+            "precision": 0.265625,
+            "cost": 1906.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.6,
+            "primary": 0.643415,
+            "official": 0.776923,
+            "strict": 0.7307692307692307,
+            "precision": 0.39094650205761317,
+            "cost": 1824.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.6,
+            "primary": 0.60863,
+            "official": 0.684615,
+            "strict": 0.6384615384615384,
+            "precision": 0.4853801169590643,
+            "cost": 1967.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.6,
+            "primary": 0.609841,
+            "official": 0.684615,
+            "strict": 0.6384615384615384,
+            "precision": 0.5123456790123457,
+            "cost": 1959.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.8,
+            "primary": 0.536009,
+            "official": 0.938462,
+            "strict": 0.8923076923076924,
+            "precision": 0.10681399631675875,
+            "cost": 2784.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.8,
+            "primary": 0.624513,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.18137254901960784,
+            "cost": 2108.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.8,
+            "primary": 0.641486,
+            "official": 0.830769,
+            "strict": 0.7846153846153846,
+            "precision": 0.265625,
+            "cost": 1906.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.8,
+            "primary": 0.644528,
+            "official": 0.776923,
+            "strict": 0.7307692307692307,
+            "precision": 0.3925619834710744,
+            "cost": 1823.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.8,
+            "primary": 0.60875,
+            "official": 0.676923,
+            "strict": 0.6307692307692307,
+            "precision": 0.5290322580645161,
+            "cost": 1965.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.8,
+            "primary": 0.606429,
+            "official": 0.669231,
+            "strict": 0.6230769230769231,
+            "precision": 0.574468085106383,
+            "cost": 1974.5
+          }
+        ],
+        "name": "hybrid-focal",
+        "policy": [
+          1.4305181861741547,
+          -1.3986217191828691,
+          0.01,
+          0.8
+        ],
+        "epoch": 15,
+        "history": [
+          {
+            "epoch": 1,
+            "loss": 4.030835718055,
+            "gpu_peak": null,
+            "validation_loss": 2.888140916824341,
+            "seconds": 4.299884500011103
+          },
+          {
+            "epoch": 2,
+            "loss": 2.82718601826971,
+            "gpu_peak": null,
+            "validation_loss": 2.3047494888305664,
+            "seconds": 6.1212663000042085
+          },
+          {
+            "epoch": 3,
+            "loss": 2.327776650600196,
+            "gpu_peak": null,
+            "validation_loss": 2.010067939758301,
+            "seconds": 7.985426700004609
+          },
+          {
+            "epoch": 4,
+            "loss": 2.0303348967843644,
+            "gpu_peak": null,
+            "validation_loss": 1.9854432344436646,
+            "seconds": 9.981395100010559
+          },
+          {
+            "epoch": 5,
+            "loss": 1.8565744268072115,
+            "gpu_peak": null,
+            "validation_loss": 1.7583732604980469,
+            "seconds": 12.196594200009713
+          },
+          {
+            "epoch": 6,
+            "loss": 1.6850961882959372,
+            "gpu_peak": null,
+            "validation_loss": 1.6810359954833984,
+            "seconds": 14.619811700016726
+          },
+          {
+            "epoch": 7,
+            "loss": 1.5624142382825055,
+            "gpu_peak": null,
+            "validation_loss": 1.4702413082122803,
+            "seconds": 17.025774700014153
+          },
+          {
+            "epoch": 8,
+            "loss": 1.4482246227801079,
+            "gpu_peak": null,
+            "validation_loss": 1.4344077110290527,
+            "seconds": 19.318366000021342
+          },
+          {
+            "epoch": 9,
+            "loss": 1.3901739072865569,
+            "gpu_peak": null,
+            "validation_loss": 1.3695801496505737,
+            "seconds": 21.58010700001614
+          },
+          {
+            "epoch": 10,
+            "loss": 1.3135860224881823,
+            "gpu_peak": null,
+            "validation_loss": 1.3685635328292847,
+            "seconds": 23.780609200010076
+          },
+          {
+            "epoch": 11,
+            "loss": 1.2342408126269944,
+            "gpu_peak": null,
+            "validation_loss": 1.32453453540802,
+            "seconds": 25.867430800019065
+          },
+          {
+            "epoch": 12,
+            "loss": 1.1821737611223415,
+            "gpu_peak": null,
+            "validation_loss": 1.2931792736053467,
+            "seconds": 27.945015500008594
+          },
+          {
+            "epoch": 13,
+            "loss": 1.1442653988941338,
+            "gpu_peak": null,
+            "validation_loss": 1.360306739807129,
+            "seconds": 29.988045300007798
+          },
+          {
+            "epoch": 14,
+            "loss": 1.0786107310307205,
+            "gpu_peak": null,
+            "validation_loss": 1.2043057680130005,
+            "seconds": 32.04344259999925
+          },
+          {
+            "epoch": 15,
+            "loss": 1.0326063109243835,
+            "gpu_peak": null,
+            "validation_loss": 1.1773531436920166,
+            "seconds": 34.11598500001128
+          },
+          {
+            "epoch": 16,
+            "loss": 1.0084579239507339,
+            "gpu_peak": null,
+            "validation_loss": 1.212530255317688,
+            "seconds": 36.51347299999907
+          }
+        ],
+        "diagnostics": {
+          "n": 3248,
+          "emergencies": 130,
+          "tp": 116,
+          "fp": 970,
+          "fn": 14,
+          "tn": 2148,
+          "emergency_precision": 0.10681399631675875,
+          "strict_recall": 0.8923076923076924,
+          "official_recall": 0.9384615384615385,
+          "emergency_f1": 0.19078947368421054,
+          "precision_ci": [
+            0.08980933135319333,
+            0.12659055648371803
+          ],
+          "strict_ci": [
+            0.8273356350476297,
+            0.9347592592154395
+          ],
+          "official_ci": [
+            0.883262024591287,
+            0.9684910925262609
+          ],
+          "subgroups": {
+            "under_2": {
+              "n": 144,
+              "emergencies": 11,
+              "tp": 11,
+              "fp": 100,
+              "fn": 0,
+              "tn": 33,
+              "emergency_precision": 0.0990990990990991,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.18032786885245902,
+              "precision_ci": [
+                0.05623963795015534,
+                0.16877986717690663
+              ],
+              "strict_ci": [
+                0.7411599827511859,
+                1.0
+              ],
+              "official_ci": [
+                0.7411599827511859,
+                1.0
+              ]
+            },
+            "2_to_11": {
+              "n": 350,
+              "emergencies": 18,
+              "tp": 17,
+              "fp": 191,
+              "fn": 1,
+              "tn": 141,
+              "emergency_precision": 0.08173076923076923,
+              "strict_recall": 0.9444444444444444,
+              "official_recall": 0.9444444444444444,
+              "emergency_f1": 0.1504424778761062,
+              "precision_ci": [
+                0.051652446425591,
+                0.1269791349068763
+              ],
+              "strict_ci": [
+                0.7424220019799247,
+                0.9901250641690756
+              ],
+              "official_ci": [
+                0.7424220019799247,
+                0.9901250641690756
+              ]
+            },
+            "12_to_64": {
+              "n": 2370,
+              "emergencies": 75,
+              "tp": 66,
+              "fp": 565,
+              "fn": 9,
+              "tn": 1730,
+              "emergency_precision": 0.1045958795562599,
+              "strict_recall": 0.88,
+              "official_recall": 0.9466666666666667,
+              "emergency_f1": 0.18696883852691218,
+              "precision_ci": [
+                0.08306243069338248,
+                0.130914725182981
+              ],
+              "strict_ci": [
+                0.7874015748031495,
+                0.9355670103092784
+              ],
+              "official_ci": [
+                0.8707382679518444,
+                0.9790669110399569
+              ]
+            },
+            "65_plus": {
+              "n": 384,
+              "emergencies": 26,
+              "tp": 22,
+              "fp": 114,
+              "fn": 4,
+              "tn": 244,
+              "emergency_precision": 0.16176470588235295,
+              "strict_recall": 0.8461538461538461,
+              "official_recall": 0.8846153846153846,
+              "emergency_f1": 0.2716049382716049,
+              "precision_ci": [
+                0.10932043649705381,
+                0.23279235397445108
+              ],
+              "strict_ci": [
+                0.6646841558168644,
+                0.9385006600107053
+              ],
+              "official_ci": [
+                0.7102370691310166,
+                0.959968281788505
+              ]
+            },
+            "pregnant_N": {
+              "n": 814,
+              "emergencies": 16,
+              "tp": 14,
+              "fp": 191,
+              "fn": 2,
+              "tn": 607,
+              "emergency_precision": 0.06829268292682927,
+              "strict_recall": 0.875,
+              "official_recall": 0.875,
+              "emergency_f1": 0.12669683257918551,
+              "precision_ci": [
+                0.04111261707817787,
+                0.11135509050498565
+              ],
+              "strict_ci": [
+                0.6397666856325173,
+                0.9650232506629428
+              ],
+              "official_ci": [
+                0.6397666856325173,
+                0.9650232506629428
+              ]
+            },
+            "pregnant_blank": {
+              "n": 2251,
+              "emergencies": 104,
+              "tp": 94,
+              "fp": 700,
+              "fn": 10,
+              "tn": 1447,
+              "emergency_precision": 0.11838790931989925,
+              "strict_recall": 0.9038461538461539,
+              "official_recall": 0.9423076923076923,
+              "emergency_f1": 0.20935412026726058,
+              "precision_ci": [
+                0.0977325358284508,
+                0.14271820025750911
+              ],
+              "strict_ci": [
+                0.8319895903714167,
+                0.9469306036909859
+              ],
+              "official_ci": [
+                0.879809251317174,
+                0.9732938183702193
+              ]
+            },
+            "pregnant_unknown": {
+              "n": 87,
+              "emergencies": 4,
+              "tp": 3,
+              "fp": 17,
+              "fn": 1,
+              "tn": 66,
+              "emergency_precision": 0.15,
+              "strict_recall": 0.75,
+              "official_recall": 1.0,
+              "emergency_f1": 0.25,
+              "precision_ci": [
+                0.05236779195949584,
+                0.36042329588695743
+              ],
+              "strict_ci": [
+                0.3006360524426366,
+                0.9544139373553637
+              ],
+              "official_ci": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "pregnant_Y": {
+              "n": 96,
+              "emergencies": 6,
+              "tp": 5,
+              "fp": 62,
+              "fn": 1,
+              "tn": 28,
+              "emergency_precision": 0.07462686567164178,
+              "strict_recall": 0.8333333333333334,
+              "official_recall": 1.0,
+              "emergency_f1": 0.136986301369863,
+              "precision_ci": [
+                0.032295572977927914,
+                0.16309244762013875
+              ],
+              "strict_ci": [
+                0.43649056343635395,
+                0.9699474141282697
+              ],
+              "official_ci": [
+                0.6096569663469354,
+                0.9999999999999999
+              ]
+            },
+            "devanagari": {
+              "n": 161,
+              "emergencies": 8,
+              "tp": 6,
+              "fp": 44,
+              "fn": 2,
+              "tn": 109,
+              "emergency_precision": 0.12,
+              "strict_recall": 0.75,
+              "official_recall": 0.875,
+              "emergency_f1": 0.20689655172413793,
+              "precision_ci": [
+                0.05617523710624646,
+                0.23805078886623582
+              ],
+              "strict_ci": [
+                0.40926987910258916,
+                0.9285223111419724
+              ],
+              "official_ci": [
+                0.5291051942301386,
+                0.9775830911367038
+              ]
+            },
+            "latin": {
+              "n": 3047,
+              "emergencies": 122,
+              "tp": 110,
+              "fp": 921,
+              "fn": 12,
+              "tn": 2004,
+              "emergency_precision": 0.1066925315227934,
+              "strict_recall": 0.9016393442622951,
+              "official_recall": 0.9426229508196722,
+              "emergency_f1": 0.19080659150043366,
+              "precision_ci": [
+                0.08928610360603871,
+                0.12701907778597335
+              ],
+              "strict_ci": [
+                0.8359212414818843,
+                0.9428355448272535
+              ],
+              "official_ci": [
+                0.8862898495496278,
+                0.9719319149543201
+              ]
+            },
+            "negation": {
+              "n": 56,
+              "emergencies": 1,
+              "tp": 1,
+              "fp": 14,
+              "fn": 0,
+              "tn": 41,
+              "emergency_precision": 0.06666666666666667,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.125,
+              "precision_ci": [
+                0.011866588606194856,
+                0.2981707755242399
+              ],
+              "strict_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "official_ci": [
+                0.20654329147389294,
+                1.0
+              ]
+            },
+            "history": {
+              "n": 34,
+              "emergencies": 1,
+              "tp": 1,
+              "fp": 8,
+              "fn": 0,
+              "tn": 25,
+              "emergency_precision": 0.1111111111111111,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.2,
+              "precision_ci": [
+                0.019890371327130535,
+                0.4350062147680601
+              ],
+              "strict_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "official_ci": [
+                0.20654329147389294,
+                1.0
+              ]
+            },
+            "complaint_both_labels": {
+              "n": 8,
+              "emergencies": 2,
+              "tp": 0,
+              "fp": 1,
+              "fn": 2,
+              "tn": 5,
+              "emergency_precision": 0.0,
+              "strict_recall": 0.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.0,
+              "precision_ci": [
+                0.0,
+                0.7934567085261071
+              ],
+              "strict_ci": [
+                0.0,
+                0.6576280471103807
+              ],
+              "official_ci": [
+                0.34237195288961925,
+                1.0
+              ]
+            },
+            "missing": {
+              "n": 1431,
+              "emergencies": 72,
+              "tp": 64,
+              "fp": 502,
+              "fn": 8,
+              "tn": 857,
+              "emergency_precision": 0.11307420494699646,
+              "strict_recall": 0.8888888888888888,
+              "official_recall": 0.9305555555555556,
+              "emergency_f1": 0.2006269592476489,
+              "precision_ci": [
+                0.08955030285710965,
+                0.14181504498692282
+              ],
+              "strict_ci": [
+                0.795768557414096,
+                0.9426124893992622
+              ],
+              "official_ci": [
+                0.847518240672898,
+                0.9699750611561773
+              ]
+            },
+            "invalid": {
+              "n": 79,
+              "emergencies": 4,
+              "tp": 1,
+              "fp": 0,
+              "fn": 3,
+              "tn": 75,
+              "emergency_precision": 1.0,
+              "strict_recall": 0.25,
+              "official_recall": 1.0,
+              "emergency_f1": 0.4,
+              "precision_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "strict_ci": [
+                0.045586062644636216,
+                0.6993639475573634
+              ],
+              "official_ci": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "suspicious": {
+              "n": 35,
+              "emergencies": 2,
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "tn": 33,
+              "emergency_precision": 1.0,
+              "strict_recall": 0.5,
+              "official_recall": 1.0,
+              "emergency_f1": 0.6666666666666666,
+              "precision_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "strict_ci": [
+                0.09452865480086614,
+                0.9054713451991339
+              ],
+              "official_ci": [
+                0.34237195288961925,
+                1.0
+              ]
+            },
+            "no_missing": {
+              "n": 1817,
+              "emergencies": 58,
+              "tp": 52,
+              "fp": 468,
+              "fn": 6,
+              "tn": 1291,
+              "emergency_precision": 0.1,
+              "strict_recall": 0.896551724137931,
+              "official_recall": 0.9482758620689655,
+              "emergency_f1": 0.17993079584775087,
+              "precision_ci": [
+                0.07707569556133544,
+                0.1287911160855441
+              ],
+              "strict_ci": [
+                0.7921166146899103,
+                0.9517192498414084
+              ],
+              "official_ci": [
+                0.8586037466498081,
+                0.9822541871682043
+              ]
+            }
+          },
+          "errors": {
+            "all": {
+              "fp": 970,
+              "fn": 14,
+              "missed": 8
+            },
+            "under_2": {
+              "fp": 100,
+              "fn": 0,
+              "missed": 0
+            },
+            "2_to_11": {
+              "fp": 191,
+              "fn": 1,
+              "missed": 1
+            },
+            "12_to_64": {
+              "fp": 565,
+              "fn": 9,
+              "missed": 4
+            },
+            "65_plus": {
+              "fp": 114,
+              "fn": 4,
+              "missed": 3
+            },
+            "pregnant_N": {
+              "fp": 191,
+              "fn": 2,
+              "missed": 2
+            },
+            "pregnant_blank": {
+              "fp": 700,
+              "fn": 10,
+              "missed": 6
+            },
+            "pregnant_unknown": {
+              "fp": 17,
+              "fn": 1,
+              "missed": 0
+            },
+            "pregnant_Y": {
+              "fp": 62,
+              "fn": 1,
+              "missed": 0
+            },
+            "devanagari": {
+              "fp": 44,
+              "fn": 2,
+              "missed": 1
+            },
+            "latin": {
+              "fp": 921,
+              "fn": 12,
+              "missed": 7
+            },
+            "negation": {
+              "fp": 14,
+              "fn": 0,
+              "missed": 0
+            },
+            "history": {
+              "fp": 8,
+              "fn": 0,
+              "missed": 0
+            },
+            "complaint_both_labels": {
+              "fp": 1,
+              "fn": 2,
+              "missed": 0
+            },
+            "missing": {
+              "fp": 502,
+              "fn": 8,
+              "missed": 5
+            },
+            "invalid": {
+              "fp": 0,
+              "fn": 3,
+              "missed": 0
+            },
+            "suspicious": {
+              "fp": 0,
+              "fn": 1,
+              "missed": 0
+            },
+            "no_missing": {
+              "fp": 468,
+              "fn": 6,
+              "missed": 3
+            },
+            "rule": {
+              "fp": 33,
+              "fn": 0,
+              "missed": 0
+            },
+            "model": {
+              "fp": 937,
+              "fn": 0,
+              "missed": 0
+            },
+            "review": {
+              "fp": 0,
+              "fn": 6,
+              "missed": 0
+            },
+            "RF_SCORPION_STING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_PREGNANCY_BLEEDING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_MENINGITIS_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_POISONING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_ANAPHYLAXIS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_ALTERED_SENSORIUM": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Oxygen saturation below 92%": {
+              "fp": 10,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_CHEST_PAIN_CARDIAC": {
+              "fp": 13,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SEPSIS_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Child pulse below 60": {
+              "fp": 2,
+              "fn": 0,
+              "missed": 0
+            },
+            "Age-specific high pulse": {
+              "fp": 8,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SUICIDAL": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Danger-zone systolic pressure": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_STROKE_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Immediate life-saving intervention": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Amber vital sign": {
+              "fp": 4,
+              "fn": 0,
+              "missed": 0
+            },
+            "Severe pregnancy blood pressure": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Critical oxygen saturation": {
+              "fp": 9,
+              "fn": 0,
+              "missed": 0
+            },
+            "Infant younger than three months": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Severe age-specific hypotension": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SNAKEBITE": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SEIZURE": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "binary": {
+              "fp": 937,
+              "fn": 0,
+              "missed": 0
+            },
+            "triage": {
+              "fp": 25,
+              "fn": 0,
+              "missed": 0
+            },
+            "flags": {
+              "fp": 11,
+              "fn": 0,
+              "missed": 0
+            }
+          },
+          "rule_regressions": 0,
+          "appropriate": 60,
+          "unnecessary": 107,
+          "abstention_rate": 0.05141625615763547,
+          "exact_accuracy_all": 0.5535714285714286,
+          "pr_auc": 0.5662625457472498,
+          "average_precision": 0.5677872161600992
+        }
+      },
+      {
+        "calibration": "platt",
+        "log_loss": {
+          "identity": 0.0643003776714283,
+          "temperature": 0.054906220540893794,
+          "platt": 0.04578550647133322
+        },
+        "best": {
+          "emergency": 0.05,
+          "flag": 0.8,
+          "primary": 0.7999,
+          "official": 0.907692,
+          "strict": 0.8615384615384616,
+          "precision": 0.4409448818897638,
+          "cost": 939.5
+        },
+        "trials": [
+          {
+            "emergency": 0.01,
+            "flag": 0.2,
+            "primary": 0.747923,
+            "official": 0.969231,
+            "strict": 0.9230769230769231,
+            "precision": 0.23076923076923078,
+            "cost": 1245.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.2,
+            "primary": 0.772257,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.3392330383480826,
+            "cost": 1025.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.2,
+            "primary": 0.778943,
+            "official": 0.907692,
+            "strict": 0.8615384615384616,
+            "precision": 0.42585551330798477,
+            "cost": 950.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.2,
+            "primary": 0.786381,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.5091743119266054,
+            "cost": 886.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.2,
+            "primary": 0.789411,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.5362318840579711,
+            "cost": 864.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.2,
+            "primary": 0.790279,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.5467980295566502,
+            "cost": 858.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.4,
+            "primary": 0.759406,
+            "official": 0.969231,
+            "strict": 0.9230769230769231,
+            "precision": 0.23076923076923078,
+            "cost": 1245.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.4,
+            "primary": 0.78464,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.344311377245509,
+            "cost": 1019.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.4,
+            "primary": 0.792072,
+            "official": 0.907692,
+            "strict": 0.8615384615384616,
+            "precision": 0.4409448818897638,
+            "cost": 939.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.4,
+            "primary": 0.802669,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.5721649484536082,
+            "cost": 853.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.4,
+            "primary": 0.803806,
+            "official": 0.892308,
+            "strict": 0.8461538461538461,
+            "precision": 0.6358381502890174,
+            "cost": 836.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.4,
+            "primary": 0.797603,
+            "official": 0.876923,
+            "strict": 0.8307692307692308,
+            "precision": 0.6625766871165644,
+            "cost": 863.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.6,
+            "primary": 0.764535,
+            "official": 0.969231,
+            "strict": 0.9230769230769231,
+            "precision": 0.23076923076923078,
+            "cost": 1245.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.6,
+            "primary": 0.789769,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.344311377245509,
+            "cost": 1019.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.6,
+            "primary": 0.797201,
+            "official": 0.907692,
+            "strict": 0.8615384615384616,
+            "precision": 0.4409448818897638,
+            "cost": 939.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.6,
+            "primary": 0.808233,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.578125,
+            "cost": 850.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.6,
+            "primary": 0.805339,
+            "official": 0.884615,
+            "strict": 0.8384615384615385,
+            "precision": 0.6411764705882353,
+            "cost": 853.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.6,
+            "primary": 0.795104,
+            "official": 0.861538,
+            "strict": 0.8153846153846154,
+            "precision": 0.6666666666666666,
+            "cost": 900.5
+          },
+          {
+            "emergency": 0.01,
+            "flag": 0.8,
+            "primary": 0.767234,
+            "official": 0.969231,
+            "strict": 0.9230769230769231,
+            "precision": 0.23076923076923078,
+            "cost": 1245.5
+          },
+          {
+            "emergency": 0.025,
+            "flag": 0.8,
+            "primary": 0.792468,
+            "official": 0.930769,
+            "strict": 0.8846153846153846,
+            "precision": 0.344311377245509,
+            "cost": 1019.5
+          },
+          {
+            "emergency": 0.05,
+            "flag": 0.8,
+            "primary": 0.7999,
+            "official": 0.907692,
+            "strict": 0.8615384615384616,
+            "precision": 0.4409448818897638,
+            "cost": 939.5
+          },
+          {
+            "emergency": 0.1,
+            "flag": 0.8,
+            "primary": 0.810931,
+            "official": 0.9,
+            "strict": 0.8538461538461538,
+            "precision": 0.578125,
+            "cost": 850.5
+          },
+          {
+            "emergency": 0.2,
+            "flag": 0.8,
+            "primary": 0.804284,
+            "official": 0.876923,
+            "strict": 0.8307692307692308,
+            "precision": 0.6428571428571429,
+            "cost": 871.5
+          },
+          {
+            "emergency": 0.4,
+            "flag": 0.8,
+            "primary": 0.79405,
+            "official": 0.853846,
+            "strict": 0.8076923076923077,
+            "precision": 0.6687898089171974,
+            "cost": 918.5
+          }
+        ],
+        "name": "char",
+        "policy": [
+          0.5164051047322943,
+          -1.2631633692005275,
+          0.05,
+          0.8
+        ],
+        "epoch": 8,
+        "history": [
+          {
+            "epoch": 1,
+            "loss": 3.809971148248085,
+            "gpu_peak": null,
+            "validation_loss": 1.8042566776275635,
+            "seconds": 13.458770500001265
+          },
+          {
+            "epoch": 2,
+            "loss": 1.8483323809669598,
+            "gpu_peak": null,
+            "validation_loss": 1.0818346738815308,
+            "seconds": 16.31160389998695
+          },
+          {
+            "epoch": 3,
+            "loss": 1.1973076119912267,
+            "gpu_peak": null,
+            "validation_loss": 0.8300536870956421,
+            "seconds": 18.974099399987608
+          },
+          {
+            "epoch": 4,
+            "loss": 0.8413135944157296,
+            "gpu_peak": null,
+            "validation_loss": 0.7953780293464661,
+            "seconds": 21.847148600005312
+          },
+          {
+            "epoch": 5,
+            "loss": 0.6409059124681132,
+            "gpu_peak": null,
+            "validation_loss": 0.7616081237792969,
+            "seconds": 24.6749734999903
+          },
+          {
+            "epoch": 6,
+            "loss": 0.522946143551637,
+            "gpu_peak": null,
+            "validation_loss": 0.6604438424110413,
+            "seconds": 27.619349999993574
+          },
+          {
+            "epoch": 7,
+            "loss": 0.4266245472170632,
+            "gpu_peak": null,
+            "validation_loss": 0.6594030857086182,
+            "seconds": 30.588649299985263
+          },
+          {
+            "epoch": 8,
+            "loss": 0.3607509736663776,
+            "gpu_peak": null,
+            "validation_loss": 0.6582280993461609,
+            "seconds": 33.40680999998585
+          },
+          {
+            "epoch": 9,
+            "loss": 0.3242948773952154,
+            "gpu_peak": null,
+            "validation_loss": 0.6836941242218018,
+            "seconds": 36.2587685000035
+          },
+          {
+            "epoch": 10,
+            "loss": 0.28973236405816516,
+            "gpu_peak": null,
+            "validation_loss": 0.7047173380851746,
+            "seconds": 38.98833530000411
+          },
+          {
+            "epoch": 11,
+            "loss": 0.24882782387562755,
+            "gpu_peak": null,
+            "validation_loss": 0.6694786548614502,
+            "seconds": 41.65775349998148
+          }
+        ],
+        "diagnostics": {
+          "n": 3248,
+          "emergencies": 130,
+          "tp": 112,
+          "fp": 142,
+          "fn": 18,
+          "tn": 2976,
+          "emergency_precision": 0.4409448818897638,
+          "strict_recall": 0.8615384615384616,
+          "official_recall": 0.9076923076923077,
+          "emergency_f1": 0.5833333333333334,
+          "precision_ci": [
+            0.3812146747232858,
+            0.5024348217117347
+          ],
+          "strict_ci": [
+            0.7917339909033763,
+            0.9105887547900404
+          ],
+          "official_ci": [
+            0.8455738628732411,
+            0.9464071056746542
+          ],
+          "subgroups": {
+            "under_2": {
+              "n": 144,
+              "emergencies": 11,
+              "tp": 11,
+              "fp": 5,
+              "fn": 0,
+              "tn": 128,
+              "emergency_precision": 0.6875,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.8148148148148148,
+              "precision_ci": [
+                0.4440393186673406,
+                0.8583556494803894
+              ],
+              "strict_ci": [
+                0.7411599827511859,
+                1.0
+              ],
+              "official_ci": [
+                0.7411599827511859,
+                1.0
+              ]
+            },
+            "2_to_11": {
+              "n": 350,
+              "emergencies": 18,
+              "tp": 15,
+              "fp": 13,
+              "fn": 3,
+              "tn": 319,
+              "emergency_precision": 0.5357142857142857,
+              "strict_recall": 0.8333333333333334,
+              "official_recall": 0.8333333333333334,
+              "emergency_f1": 0.6521739130434783,
+              "precision_ci": [
+                0.3581239514210167,
+                0.7046869626034041
+              ],
+              "strict_ci": [
+                0.6077750036164076,
+                0.9416352959953425
+              ],
+              "official_ci": [
+                0.6077750036164076,
+                0.9416352959953425
+              ]
+            },
+            "12_to_64": {
+              "n": 2370,
+              "emergencies": 75,
+              "tp": 63,
+              "fp": 100,
+              "fn": 12,
+              "tn": 2195,
+              "emergency_precision": 0.38650306748466257,
+              "strict_recall": 0.84,
+              "official_recall": 0.9066666666666666,
+              "emergency_f1": 0.5294117647058824,
+              "precision_ci": [
+                0.3151800310741972,
+                0.4630527358136773
+              ],
+              "strict_ci": [
+                0.7408308420225468,
+                0.9060357867622572
+              ],
+              "official_ci": [
+                0.819651161993122,
+                0.9540520606710551
+              ]
+            },
+            "65_plus": {
+              "n": 384,
+              "emergencies": 26,
+              "tp": 23,
+              "fp": 24,
+              "fn": 3,
+              "tn": 334,
+              "emergency_precision": 0.48936170212765956,
+              "strict_recall": 0.8846153846153846,
+              "official_recall": 0.9230769230769231,
+              "emergency_f1": 0.6301369863013698,
+              "precision_ci": [
+                0.3527532433660351,
+                0.6275778241062712
+              ],
+              "strict_ci": [
+                0.7102370691310166,
+                0.959968281788505
+              ],
+              "official_ci": [
+                0.7585805251948495,
+                0.9786453608166245
+              ]
+            },
+            "pregnant_N": {
+              "n": 814,
+              "emergencies": 16,
+              "tp": 13,
+              "fp": 25,
+              "fn": 3,
+              "tn": 773,
+              "emergency_precision": 0.34210526315789475,
+              "strict_recall": 0.8125,
+              "official_recall": 0.8125,
+              "emergency_f1": 0.48148148148148145,
+              "precision_ci": [
+                0.21212220026458956,
+                0.5010818837092545
+              ],
+              "strict_ci": [
+                0.5699064013154177,
+                0.9340852122641324
+              ],
+              "official_ci": [
+                0.5699064013154177,
+                0.9340852122641324
+              ]
+            },
+            "pregnant_blank": {
+              "n": 2251,
+              "emergencies": 104,
+              "tp": 91,
+              "fp": 110,
+              "fn": 13,
+              "tn": 2037,
+              "emergency_precision": 0.4527363184079602,
+              "strict_recall": 0.875,
+              "official_recall": 0.9134615384615384,
+              "emergency_f1": 0.5967213114754099,
+              "precision_ci": [
+                0.3854509133849028,
+                0.5217944898925565
+              ],
+              "strict_ci": [
+                0.797808355315222,
+                0.9254746820284376
+              ],
+              "official_ci": [
+                0.8436613378211323,
+                0.953804575147518
+              ]
+            },
+            "pregnant_unknown": {
+              "n": 87,
+              "emergencies": 4,
+              "tp": 3,
+              "fp": 0,
+              "fn": 1,
+              "tn": 83,
+              "emergency_precision": 1.0,
+              "strict_recall": 0.75,
+              "official_recall": 1.0,
+              "emergency_f1": 0.8571428571428571,
+              "precision_ci": [
+                0.43849391955098227,
+                1.0
+              ],
+              "strict_ci": [
+                0.3006360524426366,
+                0.9544139373553637
+              ],
+              "official_ci": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "pregnant_Y": {
+              "n": 96,
+              "emergencies": 6,
+              "tp": 5,
+              "fp": 7,
+              "fn": 1,
+              "tn": 83,
+              "emergency_precision": 0.4166666666666667,
+              "strict_recall": 0.8333333333333334,
+              "official_recall": 1.0,
+              "emergency_f1": 0.5555555555555556,
+              "precision_ci": [
+                0.19325746190524656,
+                0.6804926643446272
+              ],
+              "strict_ci": [
+                0.43649056343635395,
+                0.9699474141282697
+              ],
+              "official_ci": [
+                0.6096569663469354,
+                0.9999999999999999
+              ]
+            },
+            "devanagari": {
+              "n": 161,
+              "emergencies": 8,
+              "tp": 6,
+              "fp": 25,
+              "fn": 2,
+              "tn": 128,
+              "emergency_precision": 0.1935483870967742,
+              "strict_recall": 0.75,
+              "official_recall": 0.875,
+              "emergency_f1": 0.3076923076923077,
+              "precision_ci": [
+                0.09186883586347633,
+                0.36280603555459856
+              ],
+              "strict_ci": [
+                0.40926987910258916,
+                0.9285223111419724
+              ],
+              "official_ci": [
+                0.5291051942301386,
+                0.9775830911367038
+              ]
+            },
+            "latin": {
+              "n": 3047,
+              "emergencies": 122,
+              "tp": 106,
+              "fp": 117,
+              "fn": 16,
+              "tn": 2808,
+              "emergency_precision": 0.47533632286995514,
+              "strict_recall": 0.8688524590163934,
+              "official_recall": 0.9098360655737705,
+              "emergency_f1": 0.6144927536231884,
+              "precision_ci": [
+                0.41076428265123033,
+                0.5407437299884266
+              ],
+              "strict_ci": [
+                0.7975482045886586,
+                0.9176365991646311
+              ],
+              "official_ci": [
+                0.8457417985692873,
+                0.9489079833788124
+              ]
+            },
+            "negation": {
+              "n": 56,
+              "emergencies": 1,
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "tn": 55,
+              "emergency_precision": 1.0,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 1.0,
+              "precision_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "strict_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "official_ci": [
+                0.20654329147389294,
+                1.0
+              ]
+            },
+            "history": {
+              "n": 34,
+              "emergencies": 1,
+              "tp": 1,
+              "fp": 3,
+              "fn": 0,
+              "tn": 30,
+              "emergency_precision": 0.25,
+              "strict_recall": 1.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.4,
+              "precision_ci": [
+                0.045586062644636216,
+                0.6993639475573634
+              ],
+              "strict_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "official_ci": [
+                0.20654329147389294,
+                1.0
+              ]
+            },
+            "complaint_both_labels": {
+              "n": 8,
+              "emergencies": 2,
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "tn": 6,
+              "emergency_precision": null,
+              "strict_recall": 0.0,
+              "official_recall": 1.0,
+              "emergency_f1": 0.0,
+              "precision_ci": null,
+              "strict_ci": [
+                0.0,
+                0.6576280471103807
+              ],
+              "official_ci": [
+                0.34237195288961925,
+                1.0
+              ]
+            },
+            "missing": {
+              "n": 1431,
+              "emergencies": 72,
+              "tp": 60,
+              "fp": 65,
+              "fn": 12,
+              "tn": 1294,
+              "emergency_precision": 0.48,
+              "strict_recall": 0.8333333333333334,
+              "official_recall": 0.875,
+              "emergency_f1": 0.6091370558375635,
+              "precision_ci": [
+                0.3943261533805731,
+                0.5668665048912894
+              ],
+              "strict_ci": [
+                0.730890790978952,
+                0.9020072491467838
+              ],
+              "official_ci": [
+                0.7791873780725083,
+                0.9328229170689444
+              ]
+            },
+            "invalid": {
+              "n": 79,
+              "emergencies": 4,
+              "tp": 1,
+              "fp": 0,
+              "fn": 3,
+              "tn": 75,
+              "emergency_precision": 1.0,
+              "strict_recall": 0.25,
+              "official_recall": 1.0,
+              "emergency_f1": 0.4,
+              "precision_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "strict_ci": [
+                0.045586062644636216,
+                0.6993639475573634
+              ],
+              "official_ci": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "suspicious": {
+              "n": 35,
+              "emergencies": 2,
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "tn": 33,
+              "emergency_precision": 1.0,
+              "strict_recall": 0.5,
+              "official_recall": 1.0,
+              "emergency_f1": 0.6666666666666666,
+              "precision_ci": [
+                0.20654329147389294,
+                1.0
+              ],
+              "strict_ci": [
+                0.09452865480086614,
+                0.9054713451991339
+              ],
+              "official_ci": [
+                0.34237195288961925,
+                1.0
+              ]
+            },
+            "no_missing": {
+              "n": 1817,
+              "emergencies": 58,
+              "tp": 52,
+              "fp": 77,
+              "fn": 6,
+              "tn": 1682,
+              "emergency_precision": 0.40310077519379844,
+              "strict_recall": 0.896551724137931,
+              "official_recall": 0.9482758620689655,
+              "emergency_f1": 0.5561497326203209,
+              "precision_ci": [
+                0.32244049490705023,
+                0.4893654454008051
+              ],
+              "strict_ci": [
+                0.7921166146899103,
+                0.9517192498414084
+              ],
+              "official_ci": [
+                0.8586037466498081,
+                0.9822541871682043
+              ]
+            }
+          },
+          "errors": {
+            "all": {
+              "fp": 142,
+              "fn": 18,
+              "missed": 12
+            },
+            "under_2": {
+              "fp": 5,
+              "fn": 0,
+              "missed": 0
+            },
+            "2_to_11": {
+              "fp": 13,
+              "fn": 3,
+              "missed": 3
+            },
+            "12_to_64": {
+              "fp": 100,
+              "fn": 12,
+              "missed": 7
+            },
+            "65_plus": {
+              "fp": 24,
+              "fn": 3,
+              "missed": 2
+            },
+            "pregnant_N": {
+              "fp": 25,
+              "fn": 3,
+              "missed": 3
+            },
+            "pregnant_blank": {
+              "fp": 110,
+              "fn": 13,
+              "missed": 9
+            },
+            "pregnant_unknown": {
+              "fp": 0,
+              "fn": 1,
+              "missed": 0
+            },
+            "pregnant_Y": {
+              "fp": 7,
+              "fn": 1,
+              "missed": 0
+            },
+            "devanagari": {
+              "fp": 25,
+              "fn": 2,
+              "missed": 1
+            },
+            "latin": {
+              "fp": 117,
+              "fn": 16,
+              "missed": 11
+            },
+            "negation": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "history": {
+              "fp": 3,
+              "fn": 0,
+              "missed": 0
+            },
+            "complaint_both_labels": {
+              "fp": 0,
+              "fn": 2,
+              "missed": 0
+            },
+            "missing": {
+              "fp": 65,
+              "fn": 12,
+              "missed": 9
+            },
+            "invalid": {
+              "fp": 0,
+              "fn": 3,
+              "missed": 0
+            },
+            "suspicious": {
+              "fp": 0,
+              "fn": 1,
+              "missed": 0
+            },
+            "no_missing": {
+              "fp": 77,
+              "fn": 6,
+              "missed": 3
+            },
+            "rule": {
+              "fp": 33,
+              "fn": 0,
+              "missed": 0
+            },
+            "model": {
+              "fp": 109,
+              "fn": 0,
+              "missed": 0
+            },
+            "review": {
+              "fp": 0,
+              "fn": 6,
+              "missed": 0
+            },
+            "RF_SCORPION_STING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_PREGNANCY_BLEEDING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_MENINGITIS_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_POISONING": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_ANAPHYLAXIS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_ALTERED_SENSORIUM": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Oxygen saturation below 92%": {
+              "fp": 10,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_CHEST_PAIN_CARDIAC": {
+              "fp": 13,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SEPSIS_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Child pulse below 60": {
+              "fp": 2,
+              "fn": 0,
+              "missed": 0
+            },
+            "Age-specific high pulse": {
+              "fp": 8,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SUICIDAL": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Danger-zone systolic pressure": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_STROKE_SIGNS": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Immediate life-saving intervention": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Amber vital sign": {
+              "fp": 4,
+              "fn": 0,
+              "missed": 0
+            },
+            "Severe pregnancy blood pressure": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Critical oxygen saturation": {
+              "fp": 9,
+              "fn": 0,
+              "missed": 0
+            },
+            "Infant younger than three months": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "Severe age-specific hypotension": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SNAKEBITE": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "RF_SEIZURE": {
+              "fp": 0,
+              "fn": 0,
+              "missed": 0
+            },
+            "binary": {
+              "fp": 109,
+              "fn": 0,
+              "missed": 0
+            },
+            "triage": {
+              "fp": 19,
+              "fn": 0,
+              "missed": 0
+            },
+            "flags": {
+              "fp": 1,
+              "fn": 0,
+              "missed": 0
+            }
+          },
+          "rule_regressions": 0,
+          "appropriate": 60,
+          "unnecessary": 107,
+          "abstention_rate": 0.05141625615763547,
+          "exact_accuracy_all": 0.8475985221674877,
+          "pr_auc": 0.8063338168690607,
+          "average_precision": 0.8067798432953713
+        }
+      }
+    ],
+    "hybrid": "char",
+    "chosen": "char",
+    "device": "cpu",
+    "run_seconds": 182.47145080001792,
+    "archived_lr": true
+  },
+  "holdout": {
+    "logistic": {
+      "primary_score": 0.866704,
+      "primary_score_range": "[-0.6, 1.0], higher is better",
+      "emergency_recall": 0.905882,
+      "n_true_emergencies": 85,
+      "n_missed_emergencies": 8,
+      "normalised_safety_score": 0.866939,
+      "team_cost": 439.5,
+      "reference_cost_all_level4": 3303.0,
+      "mean_cost_per_case": 0.192341,
+      "department_accuracy": 0.967593,
+      "red_flag_micro_f1": 0.686047,
+      "red_flag_precision": 0.808219,
+      "red_flag_recall": 0.59596,
+      "exact_level_accuracy_non_abstained": 0.95,
+      "n_scored": 2285,
+      "n_missing_predictions": 0,
+      "n_abstain": 125,
+      "n_abstain_on_unassessable": 43,
+      "n_unassessable_in_truth": 43,
+      "n_under_triage_non_emergency": 24,
+      "n_over_triage": 74,
+      "cost_breakdown": {
+        "missed_emergencies": 160.0,
+        "under_triage_non_emergency": 50.0,
+        "over_triage": 111.0,
+        "abstain": 118.5
+      },
+      "confusion_true_by_pred": {
+        "1": {
+          "1": 7,
+          "2": 2,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "ABSTAIN": 0
+        },
+        "2": {
+          "1": 0,
+          "2": 63,
+          "3": 4,
+          "4": 1,
+          "5": 3,
+          "ABSTAIN": 5
+        },
+        "3": {
+          "1": 1,
+          "2": 15,
+          "3": 386,
+          "4": 13,
+          "5": 1,
+          "ABSTAIN": 23
+        },
+        "4": {
+          "1": 4,
+          "2": 10,
+          "3": 24,
+          "4": 935,
+          "5": 10,
+          "ABSTAIN": 53
+        },
+        "5": {
+          "1": 1,
+          "2": 6,
+          "3": 3,
+          "4": 10,
+          "5": 661,
+          "ABSTAIN": 44
+        }
+      },
+      "weights": {
+        "safety": 0.6,
+        "emergency_recall": 0.2,
+        "department_accuracy": 0.1,
+        "red_flag_f1": 0.1
+      },
+      "n": 2285,
+      "emergencies": 85,
+      "tp": 72,
+      "fp": 37,
+      "fn": 13,
+      "tn": 2163,
+      "emergency_precision": 0.6605504587155964,
+      "strict_recall": 0.8470588235294118,
+      "official_recall": 0.9058823529411765,
+      "emergency_f1": 0.7422680412371134,
+      "precision_ci": [
+        0.5675439020618452,
+        0.7426253972036739
+      ],
+      "strict_ci": [
+        0.7557162416738262,
+        0.908387061283347
+      ],
+      "official_ci": [
+        0.8251276663627338,
+        0.9515355184515875
+      ],
+      "subgroups": {
+        "under_2": {
+          "n": 79,
+          "emergencies": 6,
+          "tp": 6,
+          "fp": 3,
+          "fn": 0,
+          "tn": 70,
+          "emergency_precision": 0.6666666666666666,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.8,
+          "precision_ci": [
+            0.35419734749908977,
+            0.879418401317257
+          ],
+          "strict_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ],
+          "official_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ]
+        },
+        "2_to_11": {
+          "n": 232,
+          "emergencies": 6,
+          "tp": 6,
+          "fp": 1,
+          "fn": 0,
+          "tn": 225,
+          "emergency_precision": 0.8571428571428571,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.9230769230769231,
+          "precision_ci": [
+            0.48686549668097007,
+            0.9743210440510253
+          ],
+          "strict_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ],
+          "official_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ]
+        },
+        "12_to_64": {
+          "n": 1681,
+          "emergencies": 57,
+          "tp": 48,
+          "fp": 25,
+          "fn": 9,
+          "tn": 1599,
+          "emergency_precision": 0.6575342465753424,
+          "strict_recall": 0.8421052631578947,
+          "official_recall": 0.9122807017543859,
+          "emergency_f1": 0.7384615384615385,
+          "precision_ci": [
+            0.5432641175004692,
+            0.7560529191047028
+          ],
+          "strict_ci": [
+            0.726365780957114,
+            0.9146430025068315
+          ],
+          "official_ci": [
+            0.8105488754539574,
+            0.9619488892333616
+          ]
+        },
+        "65_plus": {
+          "n": 293,
+          "emergencies": 16,
+          "tp": 12,
+          "fp": 8,
+          "fn": 4,
+          "tn": 269,
+          "emergency_precision": 0.6,
+          "strict_recall": 0.75,
+          "official_recall": 0.8125,
+          "emergency_f1": 0.6666666666666666,
+          "precision_ci": [
+            0.3865779423152061,
+            0.7811960325858074
+          ],
+          "strict_ci": [
+            0.5050123107060135,
+            0.8981809801576265
+          ],
+          "official_ci": [
+            0.5699064013154177,
+            0.9340852122641324
+          ]
+        },
+        "pregnant_blank": {
+          "n": 1585,
+          "emergencies": 65,
+          "tp": 55,
+          "fp": 23,
+          "fn": 10,
+          "tn": 1497,
+          "emergency_precision": 0.7051282051282052,
+          "strict_recall": 0.8461538461538461,
+          "official_recall": 0.8923076923076924,
+          "emergency_f1": 0.7692307692307693,
+          "precision_ci": [
+            0.5962399656958182,
+            0.794759232755825
+          ],
+          "strict_ci": [
+            0.7394445429998054,
+            0.9142299793820102
+          ],
+          "official_ci": [
+            0.7939846696853139,
+            0.9468464556807439
+          ]
+        },
+        "pregnant_N": {
+          "n": 560,
+          "emergencies": 10,
+          "tp": 8,
+          "fp": 8,
+          "fn": 2,
+          "tn": 542,
+          "emergency_precision": 0.5,
+          "strict_recall": 0.8,
+          "official_recall": 0.9,
+          "emergency_f1": 0.6153846153846154,
+          "precision_ci": [
+            0.2799923761135083,
+            0.7200076238864916
+          ],
+          "strict_ci": [
+            0.49015684672072335,
+            0.9433190520193067
+          ],
+          "official_ci": [
+            0.5958436145024278,
+            0.9821242504842788
+          ]
+        },
+        "pregnant_unknown": {
+          "n": 68,
+          "emergencies": 7,
+          "tp": 7,
+          "fp": 2,
+          "fn": 0,
+          "tn": 59,
+          "emergency_precision": 0.7777777777777778,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.875,
+          "precision_ci": [
+            0.4525833436728054,
+            0.9367762376877727
+          ],
+          "strict_ci": [
+            0.6456611570247934,
+            1.0
+          ],
+          "official_ci": [
+            0.6456611570247934,
+            1.0
+          ]
+        },
+        "pregnant_Y": {
+          "n": 72,
+          "emergencies": 3,
+          "tp": 2,
+          "fp": 4,
+          "fn": 1,
+          "tn": 65,
+          "emergency_precision": 0.3333333333333333,
+          "strict_recall": 0.6666666666666666,
+          "official_recall": 1.0,
+          "emergency_f1": 0.4444444444444444,
+          "precision_ci": [
+            0.09676933255921683,
+            0.7000116786584712
+          ],
+          "strict_ci": [
+            0.2076549551264879,
+            0.9385096847238394
+          ],
+          "official_ci": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "devanagari": {
+          "n": 102,
+          "emergencies": 7,
+          "tp": 5,
+          "fp": 3,
+          "fn": 2,
+          "tn": 92,
+          "emergency_precision": 0.625,
+          "strict_recall": 0.7142857142857143,
+          "official_recall": 0.8571428571428571,
+          "emergency_f1": 0.6666666666666666,
+          "precision_ci": [
+            0.30573785458380187,
+            0.863158240538479
+          ],
+          "strict_ci": [
+            0.35892909014821267,
+            0.9177828342909844
+          ],
+          "official_ci": [
+            0.48686549668097007,
+            0.9743210440510253
+          ]
+        },
+        "latin": {
+          "n": 2151,
+          "emergencies": 76,
+          "tp": 67,
+          "fp": 32,
+          "fn": 9,
+          "tn": 2043,
+          "emergency_precision": 0.6767676767676768,
+          "strict_recall": 0.881578947368421,
+          "official_recall": 0.9078947368421053,
+          "emergency_f1": 0.7657142857142857,
+          "precision_ci": [
+            0.5795278335660973,
+            0.7608013717360372
+          ],
+          "strict_ci": [
+            0.7900058191184284,
+            0.9364325288104708
+          ],
+          "official_ci": [
+            0.8218709721189175,
+            0.9546665722188714
+          ]
+        },
+        "negation": {
+          "n": 45,
+          "emergencies": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 43,
+          "emergency_precision": 0.0,
+          "strict_recall": null,
+          "official_recall": null,
+          "emergency_f1": 0.0,
+          "precision_ci": [
+            0.0,
+            0.6576280471103807
+          ],
+          "strict_ci": null,
+          "official_ci": null
+        },
+        "history": {
+          "n": 22,
+          "emergencies": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 21,
+          "emergency_precision": 1.0,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 1.0,
+          "precision_ci": [
+            0.20654329147389294,
+            1.0
+          ],
+          "strict_ci": [
+            0.20654329147389294,
+            1.0
+          ],
+          "official_ci": [
+            0.20654329147389294,
+            1.0
+          ]
+        },
+        "complaint_both_labels": {
+          "n": 13,
+          "emergencies": 2,
+          "tp": 0,
+          "fp": 1,
+          "fn": 2,
+          "tn": 10,
+          "emergency_precision": 0.0,
+          "strict_recall": 0.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.0,
+          "precision_ci": [
+            0.0,
+            0.7934567085261071
+          ],
+          "strict_ci": [
+            0.0,
+            0.6576280471103807
+          ],
+          "official_ci": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "missing": {
+          "n": 959,
+          "emergencies": 31,
+          "tp": 26,
+          "fp": 13,
+          "fn": 5,
+          "tn": 915,
+          "emergency_precision": 0.6666666666666666,
+          "strict_recall": 0.8387096774193549,
+          "official_recall": 0.9032258064516129,
+          "emergency_f1": 0.7428571428571429,
+          "precision_ci": [
+            0.5097710432024052,
+            0.7936723389308484
+          ],
+          "strict_ci": [
+            0.6736529727502113,
+            0.9290748009456006
+          ],
+          "official_ci": [
+            0.7509971000182295,
+            0.966535963905356
+          ]
+        },
+        "invalid": {
+          "n": 50,
+          "emergencies": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 48,
+          "emergency_precision": null,
+          "strict_recall": 0.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.0,
+          "precision_ci": null,
+          "strict_ci": [
+            0.0,
+            0.6576280471103807
+          ],
+          "official_ci": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "suspicious": {
+          "n": 36,
+          "emergencies": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "tn": 33,
+          "emergency_precision": 0.5,
+          "strict_recall": 0.5,
+          "official_recall": 1.0,
+          "emergency_f1": 0.5,
+          "precision_ci": [
+            0.09452865480086614,
+            0.9054713451991339
+          ],
+          "strict_ci": [
+            0.09452865480086614,
+            0.9054713451991339
+          ],
+          "official_ci": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "no_missing": {
+          "n": 1326,
+          "emergencies": 54,
+          "tp": 46,
+          "fp": 24,
+          "fn": 8,
+          "tn": 1248,
+          "emergency_precision": 0.6571428571428571,
+          "strict_recall": 0.8518518518518519,
+          "official_recall": 0.9074074074074074,
+          "emergency_f1": 0.7419354838709677,
+          "precision_ci": [
+            0.5403933101563949,
+            0.7575417291710302
+          ],
+          "strict_ci": [
+            0.733996325347515,
+            0.9229702869177059
+          ],
+          "official_ci": [
+            0.8008987246934547,
+            0.9597994579294327
+          ]
+        }
+      },
+      "errors": {
+        "all": {
+          "fp": 37,
+          "fn": 13,
+          "missed": 8
+        },
+        "under_2": {
+          "fp": 3,
+          "fn": 0,
+          "missed": 0
+        },
+        "2_to_11": {
+          "fp": 1,
+          "fn": 0,
+          "missed": 0
+        },
+        "12_to_64": {
+          "fp": 25,
+          "fn": 9,
+          "missed": 5
+        },
+        "65_plus": {
+          "fp": 8,
+          "fn": 4,
+          "missed": 3
+        },
+        "pregnant_blank": {
+          "fp": 23,
+          "fn": 10,
+          "missed": 7
+        },
+        "pregnant_N": {
+          "fp": 8,
+          "fn": 2,
+          "missed": 1
+        },
+        "pregnant_unknown": {
+          "fp": 2,
+          "fn": 0,
+          "missed": 0
+        },
+        "pregnant_Y": {
+          "fp": 4,
+          "fn": 1,
+          "missed": 0
+        },
+        "devanagari": {
+          "fp": 3,
+          "fn": 2,
+          "missed": 1
+        },
+        "latin": {
+          "fp": 32,
+          "fn": 9,
+          "missed": 7
+        },
+        "negation": {
+          "fp": 2,
+          "fn": 0,
+          "missed": 0
+        },
+        "history": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "complaint_both_labels": {
+          "fp": 1,
+          "fn": 2,
+          "missed": 0
+        },
+        "missing": {
+          "fp": 13,
+          "fn": 5,
+          "missed": 3
+        },
+        "invalid": {
+          "fp": 0,
+          "fn": 2,
+          "missed": 0
+        },
+        "suspicious": {
+          "fp": 1,
+          "fn": 1,
+          "missed": 0
+        },
+        "no_missing": {
+          "fp": 24,
+          "fn": 8,
+          "missed": 5
+        },
+        "rule": {
+          "fp": 15,
+          "fn": 0,
+          "missed": 0
+        },
+        "model": {
+          "fp": 22,
+          "fn": 0,
+          "missed": 0
+        },
+        "review": {
+          "fp": 0,
+          "fn": 5,
+          "missed": 0
+        },
+        "RF_PREGNANCY_BLEEDING": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_CHEST_PAIN_CARDIAC": {
+          "fp": 5,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_SEPSIS_SIGNS": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Oxygen saturation below 92%": {
+          "fp": 6,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_ALTERED_SENSORIUM": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Severe age-specific hypotension": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Amber vital sign": {
+          "fp": 4,
+          "fn": 0,
+          "missed": 0
+        },
+        "Infant younger than three months": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_HIGH_FEVER_INFANT": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Immediate life-saving intervention": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Age-specific high pulse": {
+          "fp": 4,
+          "fn": 0,
+          "missed": 0
+        },
+        "Critical oxygen saturation": {
+          "fp": 6,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_SNAKEBITE": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Danger-zone systolic pressure": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_STROKE_SIGNS": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        }
+      },
+      "rule_regressions": 0,
+      "appropriate": 46,
+      "unnecessary": 79,
+      "abstention_rate": 0.05470459518599562,
+      "exact_accuracy_all": 0.8980306345733041,
+      "pr_auc": 0.8618248976220019,
+      "average_precision": 0.8622420198616203,
+      "cpu_ms": {
+        "p50": 12.657099985517561,
+        "p95": 19.540545003837902
+      },
+      "bytes": 25150889,
+      "seconds": null,
+      "peak_rss": 414212096,
+      "gpu_ms": null
+    },
+    "basic": {
+      "primary_score": 0.742013,
+      "primary_score_range": "[-0.6, 1.0], higher is better",
+      "emergency_recall": 0.858824,
+      "n_true_emergencies": 85,
+      "n_missed_emergencies": 12,
+      "normalised_safety_score": 0.748562,
+      "team_cost": 830.5,
+      "reference_cost_all_level4": 3303.0,
+      "mean_cost_per_case": 0.363457,
+      "department_accuracy": 0.877778,
+      "red_flag_micro_f1": 0.333333,
+      "red_flag_precision": 0.490196,
+      "red_flag_recall": 0.252525,
+      "exact_level_accuracy_non_abstained": 0.869907,
+      "n_scored": 2285,
+      "n_missing_predictions": 0,
+      "n_abstain": 125,
+      "n_abstain_on_unassessable": 43,
+      "n_unassessable_in_truth": 43,
+      "n_under_triage_non_emergency": 79,
+      "n_over_triage": 189,
+      "cost_breakdown": {
+        "missed_emergencies": 240.0,
+        "under_triage_non_emergency": 170.0,
+        "over_triage": 302.0,
+        "abstain": 118.5
+      },
+      "confusion_true_by_pred": {
+        "1": {
+          "1": 8,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "ABSTAIN": 0
+        },
+        "2": {
+          "1": 2,
+          "2": 57,
+          "3": 4,
+          "4": 4,
+          "5": 4,
+          "ABSTAIN": 5
+        },
+        "3": {
+          "1": 1,
+          "2": 46,
+          "3": 333,
+          "4": 30,
+          "5": 6,
+          "ABSTAIN": 23
+        },
+        "4": {
+          "1": 4,
+          "2": 46,
+          "3": 33,
+          "4": 857,
+          "5": 43,
+          "ABSTAIN": 53
+        },
+        "5": {
+          "1": 1,
+          "2": 26,
+          "3": 5,
+          "4": 25,
+          "5": 624,
+          "ABSTAIN": 44
+        }
+      },
+      "weights": {
+        "safety": 0.6,
+        "emergency_recall": 0.2,
+        "department_accuracy": 0.1,
+        "red_flag_f1": 0.1
+      },
+      "n": 2285,
+      "emergencies": 85,
+      "tp": 68,
+      "fp": 124,
+      "fn": 17,
+      "tn": 2076,
+      "emergency_precision": 0.3541666666666667,
+      "strict_recall": 0.8,
+      "official_recall": 0.8588235294117647,
+      "emergency_f1": 0.49097472924187724,
+      "precision_ci": [
+        0.2899827813782738,
+        0.4240718423584603
+      ],
+      "strict_ci": [
+        0.7028443198871105,
+        0.8712110775843444
+      ],
+      "official_ci": [
+        0.7692567951919569,
+        0.9173584841366458
+      ],
+      "subgroups": {
+        "under_2": {
+          "n": 79,
+          "emergencies": 6,
+          "tp": 6,
+          "fp": 8,
+          "fn": 0,
+          "tn": 65,
+          "emergency_precision": 0.42857142857142855,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.6,
+          "precision_ci": [
+            0.21380509930400526,
+            0.6740973309713064
+          ],
+          "strict_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ],
+          "official_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ]
+        },
+        "2_to_11": {
+          "n": 232,
+          "emergencies": 6,
+          "tp": 6,
+          "fp": 20,
+          "fn": 0,
+          "tn": 206,
+          "emergency_precision": 0.23076923076923078,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.375,
+          "precision_ci": [
+            0.11033699683676687,
+            0.42051925751956787
+          ],
+          "strict_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ],
+          "official_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ]
+        },
+        "12_to_64": {
+          "n": 1681,
+          "emergencies": 57,
+          "tp": 45,
+          "fp": 81,
+          "fn": 12,
+          "tn": 1543,
+          "emergency_precision": 0.35714285714285715,
+          "strict_recall": 0.7894736842105263,
+          "official_recall": 0.8596491228070176,
+          "emergency_f1": 0.4918032786885246,
+          "precision_ci": [
+            0.2788422340709708,
+            0.44389685725261124
+          ],
+          "strict_ci": [
+            0.6671363132153347,
+            0.875255734331081
+          ],
+          "official_ci": [
+            0.746752921041072,
+            0.9271281077287171
+          ]
+        },
+        "65_plus": {
+          "n": 293,
+          "emergencies": 16,
+          "tp": 11,
+          "fp": 15,
+          "fn": 5,
+          "tn": 262,
+          "emergency_precision": 0.4230769230769231,
+          "strict_recall": 0.6875,
+          "official_recall": 0.75,
+          "emergency_f1": 0.5238095238095238,
+          "precision_ci": [
+            0.255441899027294,
+            0.6105170307888017
+          ],
+          "strict_ci": [
+            0.4440393186673406,
+            0.8583556494803894
+          ],
+          "official_ci": [
+            0.5050123107060135,
+            0.8981809801576265
+          ]
+        },
+        "pregnant_blank": {
+          "n": 1585,
+          "emergencies": 65,
+          "tp": 52,
+          "fp": 92,
+          "fn": 13,
+          "tn": 1428,
+          "emergency_precision": 0.3611111111111111,
+          "strict_recall": 0.8,
+          "official_recall": 0.8461538461538461,
+          "emergency_f1": 0.49760765550239233,
+          "precision_ci": [
+            0.2872092991896756,
+            0.44223085838437665
+          ],
+          "strict_ci": [
+            0.6872963771070257,
+            0.8792215422905478
+          ],
+          "official_ci": [
+            0.7394445429998054,
+            0.9142299793820102
+          ]
+        },
+        "pregnant_N": {
+          "n": 560,
+          "emergencies": 10,
+          "tp": 8,
+          "fp": 22,
+          "fn": 2,
+          "tn": 528,
+          "emergency_precision": 0.26666666666666666,
+          "strict_recall": 0.8,
+          "official_recall": 0.9,
+          "emergency_f1": 0.4,
+          "precision_ci": [
+            0.14182495553910618,
+            0.4444830204431169
+          ],
+          "strict_ci": [
+            0.49015684672072335,
+            0.9433190520193067
+          ],
+          "official_ci": [
+            0.5958436145024278,
+            0.9821242504842788
+          ]
+        },
+        "pregnant_unknown": {
+          "n": 68,
+          "emergencies": 7,
+          "tp": 6,
+          "fp": 5,
+          "fn": 1,
+          "tn": 56,
+          "emergency_precision": 0.5454545454545454,
+          "strict_recall": 0.8571428571428571,
+          "official_recall": 0.8571428571428571,
+          "emergency_f1": 0.6666666666666666,
+          "precision_ci": [
+            0.28008775568998817,
+            0.7872904245601196
+          ],
+          "strict_ci": [
+            0.48686549668097007,
+            0.9743210440510253
+          ],
+          "official_ci": [
+            0.48686549668097007,
+            0.9743210440510253
+          ]
+        },
+        "pregnant_Y": {
+          "n": 72,
+          "emergencies": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "tn": 64,
+          "emergency_precision": 0.2857142857142857,
+          "strict_recall": 0.6666666666666666,
+          "official_recall": 1.0,
+          "emergency_f1": 0.4,
+          "precision_ci": [
+            0.0822171657090155,
+            0.6410709098517873
+          ],
+          "strict_ci": [
+            0.2076549551264879,
+            0.9385096847238394
+          ],
+          "official_ci": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "devanagari": {
+          "n": 102,
+          "emergencies": 7,
+          "tp": 5,
+          "fp": 17,
+          "fn": 2,
+          "tn": 78,
+          "emergency_precision": 0.22727272727272727,
+          "strict_recall": 0.7142857142857143,
+          "official_recall": 0.8571428571428571,
+          "emergency_f1": 0.3448275862068966,
+          "precision_ci": [
+            0.10122890794820358,
+            0.4344035606295935
+          ],
+          "strict_ci": [
+            0.35892909014821267,
+            0.9177828342909844
+          ],
+          "official_ci": [
+            0.48686549668097007,
+            0.9743210440510253
+          ]
+        },
+        "latin": {
+          "n": 2151,
+          "emergencies": 76,
+          "tp": 63,
+          "fp": 102,
+          "fn": 13,
+          "tn": 1973,
+          "emergency_precision": 0.38181818181818183,
+          "strict_recall": 0.8289473684210527,
+          "official_recall": 0.8552631578947368,
+          "emergency_f1": 0.5228215767634855,
+          "precision_ci": [
+            0.3111749009443164,
+            0.45783937042008666
+          ],
+          "strict_ci": [
+            0.7290191762204462,
+            0.8972207788906738
+          ],
+          "official_ci": [
+            0.7591234649192224,
+            0.9172156866007872
+          ]
+        },
+        "negation": {
+          "n": 45,
+          "emergencies": 0,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "tn": 42,
+          "emergency_precision": 0.0,
+          "strict_recall": null,
+          "official_recall": null,
+          "emergency_f1": 0.0,
+          "precision_ci": [
+            0.0,
+            0.5615060804490177
+          ],
+          "strict_ci": null,
+          "official_ci": null
+        },
+        "history": {
+          "n": 22,
+          "emergencies": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 21,
+          "emergency_precision": 1.0,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 1.0,
+          "precision_ci": [
+            0.20654329147389294,
+            1.0
+          ],
+          "strict_ci": [
+            0.20654329147389294,
+            1.0
+          ],
+          "official_ci": [
+            0.20654329147389294,
+            1.0
+          ]
+        },
+        "complaint_both_labels": {
+          "n": 13,
+          "emergencies": 2,
+          "tp": 0,
+          "fp": 3,
+          "fn": 2,
+          "tn": 8,
+          "emergency_precision": 0.0,
+          "strict_recall": 0.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.0,
+          "precision_ci": [
+            0.0,
+            0.5615060804490177
+          ],
+          "strict_ci": [
+            0.0,
+            0.6576280471103807
+          ],
+          "official_ci": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "missing": {
+          "n": 959,
+          "emergencies": 31,
+          "tp": 24,
+          "fp": 52,
+          "fn": 7,
+          "tn": 876,
+          "emergency_precision": 0.3157894736842105,
+          "strict_recall": 0.7741935483870968,
+          "official_recall": 0.8387096774193549,
+          "emergency_f1": 0.4485981308411215,
+          "precision_ci": [
+            0.22230704805907556,
+            0.42699857707869726
+          ],
+          "strict_ci": [
+            0.6018723994130262,
+            0.8860500840550121
+          ],
+          "official_ci": [
+            0.6736529727502113,
+            0.9290748009456006
+          ]
+        },
+        "invalid": {
+          "n": 50,
+          "emergencies": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 48,
+          "emergency_precision": null,
+          "strict_recall": 0.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.0,
+          "precision_ci": null,
+          "strict_ci": [
+            0.0,
+            0.6576280471103807
+          ],
+          "official_ci": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "suspicious": {
+          "n": 36,
+          "emergencies": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "tn": 33,
+          "emergency_precision": 0.5,
+          "strict_recall": 0.5,
+          "official_recall": 1.0,
+          "emergency_f1": 0.5,
+          "precision_ci": [
+            0.09452865480086614,
+            0.9054713451991339
+          ],
+          "strict_ci": [
+            0.09452865480086614,
+            0.9054713451991339
+          ],
+          "official_ci": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "no_missing": {
+          "n": 1326,
+          "emergencies": 54,
+          "tp": 44,
+          "fp": 72,
+          "fn": 10,
+          "tn": 1200,
+          "emergency_precision": 0.3793103448275862,
+          "strict_recall": 0.8148148148148148,
+          "official_recall": 0.8703703703703703,
+          "emergency_f1": 0.5176470588235295,
+          "precision_ci": [
+            0.29621961695590254,
+            0.4701386426133956
+          ],
+          "strict_ci": [
+            0.6916379770862061,
+            0.8961742549405703
+          ],
+          "official_ci": [
+            0.7557801946793228,
+            0.9357636077051201
+          ]
+        }
+      },
+      "errors": {
+        "all": {
+          "fp": 124,
+          "fn": 17,
+          "missed": 12
+        },
+        "under_2": {
+          "fp": 8,
+          "fn": 0,
+          "missed": 0
+        },
+        "2_to_11": {
+          "fp": 20,
+          "fn": 0,
+          "missed": 0
+        },
+        "12_to_64": {
+          "fp": 81,
+          "fn": 12,
+          "missed": 8
+        },
+        "65_plus": {
+          "fp": 15,
+          "fn": 5,
+          "missed": 4
+        },
+        "pregnant_blank": {
+          "fp": 92,
+          "fn": 13,
+          "missed": 10
+        },
+        "pregnant_N": {
+          "fp": 22,
+          "fn": 2,
+          "missed": 1
+        },
+        "pregnant_unknown": {
+          "fp": 5,
+          "fn": 1,
+          "missed": 1
+        },
+        "pregnant_Y": {
+          "fp": 5,
+          "fn": 1,
+          "missed": 0
+        },
+        "devanagari": {
+          "fp": 17,
+          "fn": 2,
+          "missed": 1
+        },
+        "latin": {
+          "fp": 102,
+          "fn": 13,
+          "missed": 11
+        },
+        "negation": {
+          "fp": 3,
+          "fn": 0,
+          "missed": 0
+        },
+        "history": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "complaint_both_labels": {
+          "fp": 3,
+          "fn": 2,
+          "missed": 0
+        },
+        "missing": {
+          "fp": 52,
+          "fn": 7,
+          "missed": 5
+        },
+        "invalid": {
+          "fp": 0,
+          "fn": 2,
+          "missed": 0
+        },
+        "suspicious": {
+          "fp": 1,
+          "fn": 1,
+          "missed": 0
+        },
+        "no_missing": {
+          "fp": 72,
+          "fn": 10,
+          "missed": 7
+        },
+        "rule": {
+          "fp": 15,
+          "fn": 0,
+          "missed": 0
+        },
+        "model": {
+          "fp": 109,
+          "fn": 0,
+          "missed": 0
+        },
+        "review": {
+          "fp": 0,
+          "fn": 5,
+          "missed": 0
+        },
+        "RF_PREGNANCY_BLEEDING": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_CHEST_PAIN_CARDIAC": {
+          "fp": 5,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_SEPSIS_SIGNS": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Oxygen saturation below 92%": {
+          "fp": 6,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_ALTERED_SENSORIUM": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Severe age-specific hypotension": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Amber vital sign": {
+          "fp": 4,
+          "fn": 0,
+          "missed": 0
+        },
+        "Infant younger than three months": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_HIGH_FEVER_INFANT": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Immediate life-saving intervention": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Age-specific high pulse": {
+          "fp": 4,
+          "fn": 0,
+          "missed": 0
+        },
+        "Critical oxygen saturation": {
+          "fp": 6,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_SNAKEBITE": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Danger-zone systolic pressure": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_STROKE_SIGNS": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "binary": {
+          "fp": 109,
+          "fn": 0,
+          "missed": 0
+        },
+        "triage": {
+          "fp": 20,
+          "fn": 0,
+          "missed": 0
+        },
+        "flags": {
+          "fp": 4,
+          "fn": 0,
+          "missed": 0
+        }
+      },
+      "rule_regressions": 0,
+      "appropriate": 46,
+      "unnecessary": 79,
+      "abstention_rate": 0.05470459518599562,
+      "exact_accuracy_all": 0.8223194748358862,
+      "pr_auc": 0.7429185577013777,
+      "average_precision": 0.7437744046922847,
+      "seconds": 32.95512719999533,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 3.4001039645543742,
+          "gpu_peak": null,
+          "seconds": 15.687237300007837
+        },
+        {
+          "epoch": 2,
+          "loss": 1.2889410996847497,
+          "gpu_peak": null,
+          "seconds": 21.497513599984813
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7847489393435236,
+          "gpu_peak": null,
+          "seconds": 27.756245099997614
+        },
+        {
+          "epoch": 4,
+          "loss": 0.5525925742193132,
+          "gpu_peak": null,
+          "seconds": 32.95512719999533
+        }
+      ],
+      "cpu_ms": {
+        "p50": 3.8370999973267317,
+        "p95": 6.913384988729373
+      },
+      "gpu_ms": null,
+      "bytes": 2093047,
+      "peak_rss": 414945280
+    },
+    "char": {
+      "primary_score": 0.776023,
+      "primary_score_range": "[-0.6, 1.0], higher is better",
+      "emergency_recall": 0.858824,
+      "n_true_emergencies": 85,
+      "n_missed_emergencies": 12,
+      "normalised_safety_score": 0.791553,
+      "team_cost": 688.5,
+      "reference_cost_all_level4": 3303.0,
+      "mean_cost_per_case": 0.301313,
+      "department_accuracy": 0.92963,
+      "red_flag_micro_f1": 0.363636,
+      "red_flag_precision": 0.454545,
+      "red_flag_recall": 0.30303,
+      "exact_level_accuracy_non_abstained": 0.906019,
+      "n_scored": 2285,
+      "n_missing_predictions": 0,
+      "n_abstain": 125,
+      "n_abstain_on_unassessable": 43,
+      "n_unassessable_in_truth": 43,
+      "n_under_triage_non_emergency": 77,
+      "n_over_triage": 113,
+      "cost_breakdown": {
+        "missed_emergencies": 240.0,
+        "under_triage_non_emergency": 168.0,
+        "over_triage": 162.0,
+        "abstain": 118.5
+      },
+      "confusion_true_by_pred": {
+        "1": {
+          "1": 8,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "ABSTAIN": 0
+        },
+        "2": {
+          "1": 3,
+          "2": 56,
+          "3": 4,
+          "4": 2,
+          "5": 6,
+          "ABSTAIN": 5
+        },
+        "3": {
+          "1": 1,
+          "2": 21,
+          "3": 367,
+          "4": 20,
+          "5": 7,
+          "ABSTAIN": 23
+        },
+        "4": {
+          "1": 4,
+          "2": 18,
+          "3": 37,
+          "4": 874,
+          "5": 50,
+          "ABSTAIN": 53
+        },
+        "5": {
+          "1": 1,
+          "2": 9,
+          "3": 4,
+          "4": 15,
+          "5": 652,
+          "ABSTAIN": 44
+        }
+      },
+      "weights": {
+        "safety": 0.6,
+        "emergency_recall": 0.2,
+        "department_accuracy": 0.1,
+        "red_flag_f1": 0.1
+      },
+      "n": 2285,
+      "emergencies": 85,
+      "tp": 68,
+      "fp": 54,
+      "fn": 17,
+      "tn": 2146,
+      "emergency_precision": 0.5573770491803278,
+      "strict_recall": 0.8,
+      "official_recall": 0.8588235294117647,
+      "emergency_f1": 0.6570048309178744,
+      "precision_ci": [
+        0.46882465015174307,
+        0.6424263193209909
+      ],
+      "strict_ci": [
+        0.7028443198871105,
+        0.8712110775843444
+      ],
+      "official_ci": [
+        0.7692567951919569,
+        0.9173584841366458
+      ],
+      "subgroups": {
+        "under_2": {
+          "n": 79,
+          "emergencies": 6,
+          "tp": 6,
+          "fp": 4,
+          "fn": 0,
+          "tn": 69,
+          "emergency_precision": 0.6,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.75,
+          "precision_ci": [
+            0.3126695474501864,
+            0.8318224187964902
+          ],
+          "strict_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ],
+          "official_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ]
+        },
+        "2_to_11": {
+          "n": 232,
+          "emergencies": 6,
+          "tp": 6,
+          "fp": 5,
+          "fn": 0,
+          "tn": 221,
+          "emergency_precision": 0.5454545454545454,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.7058823529411765,
+          "precision_ci": [
+            0.28008775568998817,
+            0.7872904245601196
+          ],
+          "strict_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ],
+          "official_ci": [
+            0.6096569663469354,
+            0.9999999999999999
+          ]
+        },
+        "12_to_64": {
+          "n": 1681,
+          "emergencies": 57,
+          "tp": 44,
+          "fp": 35,
+          "fn": 13,
+          "tn": 1589,
+          "emergency_precision": 0.5569620253164557,
+          "strict_recall": 0.7719298245614035,
+          "official_recall": 0.8421052631578947,
+          "emergency_f1": 0.6470588235294118,
+          "precision_ci": [
+            0.4473171607311567,
+            0.661323908490104
+          ],
+          "strict_ci": [
+            0.6479374119255288,
+            0.8615823903150432
+          ],
+          "official_ci": [
+            0.726365780957114,
+            0.9146430025068315
+          ]
+        },
+        "65_plus": {
+          "n": 293,
+          "emergencies": 16,
+          "tp": 12,
+          "fp": 10,
+          "fn": 4,
+          "tn": 267,
+          "emergency_precision": 0.5454545454545454,
+          "strict_recall": 0.75,
+          "official_recall": 0.8125,
+          "emergency_f1": 0.631578947368421,
+          "precision_ci": [
+            0.34659473289041554,
+            0.7307998556799515
+          ],
+          "strict_ci": [
+            0.5050123107060135,
+            0.8981809801576265
+          ],
+          "official_ci": [
+            0.5699064013154177,
+            0.9340852122641324
+          ]
+        },
+        "pregnant_blank": {
+          "n": 1585,
+          "emergencies": 65,
+          "tp": 54,
+          "fp": 38,
+          "fn": 11,
+          "tn": 1482,
+          "emergency_precision": 0.5869565217391305,
+          "strict_recall": 0.8307692307692308,
+          "official_recall": 0.8769230769230769,
+          "emergency_f1": 0.6878980891719745,
+          "precision_ci": [
+            0.48483148595056913,
+            0.6821106352160224
+          ],
+          "strict_ci": [
+            0.721833508048396,
+            0.9027888133386723
+          ],
+          "official_ci": [
+            0.7754828388206837,
+            0.9362960855506267
+          ]
+        },
+        "pregnant_N": {
+          "n": 560,
+          "emergencies": 10,
+          "tp": 7,
+          "fp": 12,
+          "fn": 3,
+          "tn": 538,
+          "emergency_precision": 0.3684210526315789,
+          "strict_recall": 0.7,
+          "official_recall": 0.8,
+          "emergency_f1": 0.4827586206896552,
+          "precision_ci": [
+            0.19149272376273843,
+            0.5896084250184328
+          ],
+          "strict_ci": [
+            0.39677321997956516,
+            0.892210712513788
+          ],
+          "official_ci": [
+            0.49015684672072335,
+            0.9433190520193067
+          ]
+        },
+        "pregnant_unknown": {
+          "n": 68,
+          "emergencies": 7,
+          "tp": 5,
+          "fp": 2,
+          "fn": 2,
+          "tn": 59,
+          "emergency_precision": 0.7142857142857143,
+          "strict_recall": 0.7142857142857143,
+          "official_recall": 0.7142857142857143,
+          "emergency_f1": 0.7142857142857143,
+          "precision_ci": [
+            0.35892909014821267,
+            0.9177828342909844
+          ],
+          "strict_ci": [
+            0.35892909014821267,
+            0.9177828342909844
+          ],
+          "official_ci": [
+            0.35892909014821267,
+            0.9177828342909844
+          ]
+        },
+        "pregnant_Y": {
+          "n": 72,
+          "emergencies": 3,
+          "tp": 2,
+          "fp": 2,
+          "fn": 1,
+          "tn": 67,
+          "emergency_precision": 0.5,
+          "strict_recall": 0.6666666666666666,
+          "official_recall": 1.0,
+          "emergency_f1": 0.5714285714285714,
+          "precision_ci": [
+            0.15003570882017148,
+            0.8499642911798285
+          ],
+          "strict_ci": [
+            0.2076549551264879,
+            0.9385096847238394
+          ],
+          "official_ci": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "devanagari": {
+          "n": 102,
+          "emergencies": 7,
+          "tp": 5,
+          "fp": 8,
+          "fn": 2,
+          "tn": 87,
+          "emergency_precision": 0.38461538461538464,
+          "strict_recall": 0.7142857142857143,
+          "official_recall": 0.8571428571428571,
+          "emergency_f1": 0.5,
+          "precision_ci": [
+            0.17709446581236818,
+            0.6447751902773146
+          ],
+          "strict_ci": [
+            0.35892909014821267,
+            0.9177828342909844
+          ],
+          "official_ci": [
+            0.48686549668097007,
+            0.9743210440510253
+          ]
+        },
+        "latin": {
+          "n": 2151,
+          "emergencies": 76,
+          "tp": 63,
+          "fp": 44,
+          "fn": 13,
+          "tn": 2031,
+          "emergency_precision": 0.5887850467289719,
+          "strict_recall": 0.8289473684210527,
+          "official_recall": 0.8552631578947368,
+          "emergency_f1": 0.6885245901639344,
+          "precision_ci": [
+            0.4940515755657607,
+            0.6773642105650783
+          ],
+          "strict_ci": [
+            0.7290191762204462,
+            0.8972207788906738
+          ],
+          "official_ci": [
+            0.7591234649192224,
+            0.9172156866007872
+          ]
+        },
+        "negation": {
+          "n": 45,
+          "emergencies": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 43,
+          "emergency_precision": 0.0,
+          "strict_recall": null,
+          "official_recall": null,
+          "emergency_f1": 0.0,
+          "precision_ci": [
+            0.0,
+            0.6576280471103807
+          ],
+          "strict_ci": null,
+          "official_ci": null
+        },
+        "history": {
+          "n": 22,
+          "emergencies": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 21,
+          "emergency_precision": 1.0,
+          "strict_recall": 1.0,
+          "official_recall": 1.0,
+          "emergency_f1": 1.0,
+          "precision_ci": [
+            0.20654329147389294,
+            1.0
+          ],
+          "strict_ci": [
+            0.20654329147389294,
+            1.0
+          ],
+          "official_ci": [
+            0.20654329147389294,
+            1.0
+          ]
+        },
+        "complaint_both_labels": {
+          "n": 13,
+          "emergencies": 2,
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "tn": 9,
+          "emergency_precision": 0.0,
+          "strict_recall": 0.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.0,
+          "precision_ci": [
+            0.0,
+            0.6576280471103807
+          ],
+          "strict_ci": [
+            0.0,
+            0.6576280471103807
+          ],
+          "official_ci": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "missing": {
+          "n": 959,
+          "emergencies": 31,
+          "tp": 23,
+          "fp": 18,
+          "fn": 8,
+          "tn": 910,
+          "emergency_precision": 0.5609756097560976,
+          "strict_recall": 0.7419354838709677,
+          "official_recall": 0.8064516129032258,
+          "emergency_f1": 0.6388888888888888,
+          "precision_ci": [
+            0.41040265151757305,
+            0.7011009522789017
+          ],
+          "strict_ci": [
+            0.5675352757228489,
+            0.8629845626313024
+          ],
+          "official_ci": [
+            0.6371939644454013,
+            0.9081311641365236
+          ]
+        },
+        "invalid": {
+          "n": 50,
+          "emergencies": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 48,
+          "emergency_precision": null,
+          "strict_recall": 0.0,
+          "official_recall": 1.0,
+          "emergency_f1": 0.0,
+          "precision_ci": null,
+          "strict_ci": [
+            0.0,
+            0.6576280471103807
+          ],
+          "official_ci": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "suspicious": {
+          "n": 36,
+          "emergencies": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "tn": 33,
+          "emergency_precision": 0.5,
+          "strict_recall": 0.5,
+          "official_recall": 1.0,
+          "emergency_f1": 0.5,
+          "precision_ci": [
+            0.09452865480086614,
+            0.9054713451991339
+          ],
+          "strict_ci": [
+            0.09452865480086614,
+            0.9054713451991339
+          ],
+          "official_ci": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "no_missing": {
+          "n": 1326,
+          "emergencies": 54,
+          "tp": 45,
+          "fp": 36,
+          "fn": 9,
+          "tn": 1236,
+          "emergency_precision": 0.5555555555555556,
+          "strict_recall": 0.8333333333333334,
+          "official_recall": 0.8888888888888888,
+          "emergency_f1": 0.6666666666666666,
+          "precision_ci": [
+            0.44727379297278025,
+            0.6588062432358722
+          ],
+          "strict_ci": [
+            0.7126323220121027,
+            0.9097571001338962
+          ],
+          "official_ci": [
+            0.7780505106792327,
+            0.9480704818244324
+          ]
+        }
+      },
+      "errors": {
+        "all": {
+          "fp": 54,
+          "fn": 17,
+          "missed": 12
+        },
+        "under_2": {
+          "fp": 4,
+          "fn": 0,
+          "missed": 0
+        },
+        "2_to_11": {
+          "fp": 5,
+          "fn": 0,
+          "missed": 0
+        },
+        "12_to_64": {
+          "fp": 35,
+          "fn": 13,
+          "missed": 9
+        },
+        "65_plus": {
+          "fp": 10,
+          "fn": 4,
+          "missed": 3
+        },
+        "pregnant_blank": {
+          "fp": 38,
+          "fn": 11,
+          "missed": 8
+        },
+        "pregnant_N": {
+          "fp": 12,
+          "fn": 3,
+          "missed": 2
+        },
+        "pregnant_unknown": {
+          "fp": 2,
+          "fn": 2,
+          "missed": 2
+        },
+        "pregnant_Y": {
+          "fp": 2,
+          "fn": 1,
+          "missed": 0
+        },
+        "devanagari": {
+          "fp": 8,
+          "fn": 2,
+          "missed": 1
+        },
+        "latin": {
+          "fp": 44,
+          "fn": 13,
+          "missed": 11
+        },
+        "negation": {
+          "fp": 2,
+          "fn": 0,
+          "missed": 0
+        },
+        "history": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "complaint_both_labels": {
+          "fp": 2,
+          "fn": 2,
+          "missed": 0
+        },
+        "missing": {
+          "fp": 18,
+          "fn": 8,
+          "missed": 6
+        },
+        "invalid": {
+          "fp": 0,
+          "fn": 2,
+          "missed": 0
+        },
+        "suspicious": {
+          "fp": 1,
+          "fn": 1,
+          "missed": 0
+        },
+        "no_missing": {
+          "fp": 36,
+          "fn": 9,
+          "missed": 6
+        },
+        "rule": {
+          "fp": 15,
+          "fn": 0,
+          "missed": 0
+        },
+        "model": {
+          "fp": 39,
+          "fn": 0,
+          "missed": 0
+        },
+        "review": {
+          "fp": 0,
+          "fn": 5,
+          "missed": 0
+        },
+        "RF_PREGNANCY_BLEEDING": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_CHEST_PAIN_CARDIAC": {
+          "fp": 5,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_SEPSIS_SIGNS": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Oxygen saturation below 92%": {
+          "fp": 6,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_ALTERED_SENSORIUM": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Severe age-specific hypotension": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Amber vital sign": {
+          "fp": 4,
+          "fn": 0,
+          "missed": 0
+        },
+        "Infant younger than three months": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_HIGH_FEVER_INFANT": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Immediate life-saving intervention": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Age-specific high pulse": {
+          "fp": 4,
+          "fn": 0,
+          "missed": 0
+        },
+        "Critical oxygen saturation": {
+          "fp": 6,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_SNAKEBITE": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "Danger-zone systolic pressure": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "RF_STROKE_SIGNS": {
+          "fp": 0,
+          "fn": 0,
+          "missed": 0
+        },
+        "binary": {
+          "fp": 39,
+          "fn": 0,
+          "missed": 0
+        },
+        "triage": {
+          "fp": 7,
+          "fn": 0,
+          "missed": 0
+        },
+        "flags": {
+          "fp": 3,
+          "fn": 0,
+          "missed": 0
+        }
+      },
+      "rule_regressions": 0,
+      "appropriate": 46,
+      "unnecessary": 79,
+      "abstention_rate": 0.05470459518599562,
+      "exact_accuracy_all": 0.8564551422319475,
+      "pr_auc": 0.796741178160766,
+      "average_precision": 0.7973149031483081,
+      "seconds": 42.72013999999035,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 3.5580286936891783,
+          "gpu_peak": null,
+          "seconds": 14.384170700010145
+        },
+        {
+          "epoch": 2,
+          "loss": 1.6756328789965211,
+          "gpu_peak": null,
+          "seconds": 17.641243399993982
+        },
+        {
+          "epoch": 3,
+          "loss": 1.0366206759764742,
+          "gpu_peak": null,
+          "seconds": 21.27269320000778
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7776532152075909,
+          "gpu_peak": null,
+          "seconds": 25.10127369998372
+        },
+        {
+          "epoch": 5,
+          "loss": 0.5980096758313644,
+          "gpu_peak": null,
+          "seconds": 29.369356599985622
+        },
+        {
+          "epoch": 6,
+          "loss": 0.48638738794257136,
+          "gpu_peak": null,
+          "seconds": 33.63817510000081
+        },
+        {
+          "epoch": 7,
+          "loss": 0.40498070159055444,
+          "gpu_peak": null,
+          "seconds": 38.106953899987275
+        },
+        {
+          "epoch": 8,
+          "loss": 0.36077028956647084,
+          "gpu_peak": null,
+          "seconds": 42.72013999999035
+        }
+      ],
+      "cpu_ms": {
+        "p50": 134.7700500045903,
+        "p95": 163.7550300132716
+      },
+      "gpu_ms": null,
+      "bytes": 473018717,
+      "peak_rss": 819777536
+    }
+  },
+  "preferred": "logistic",
+  "holdout_sha256": "2b3dacaf30687c0e255166c49c48bfb504afdce3478036152b31ccd885c0d6ef"
+}

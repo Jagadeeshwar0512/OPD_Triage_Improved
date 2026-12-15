@@ -1,0 +1,656 @@
+# OPD Triage Assistant — Advanced Deep Learning Implementation and Evaluation
+
+Act as a senior deep learning engineer, NLP researcher, ML optimization specialist, and healthcare AI safety engineer.
+
+Your task is to implement, train, evaluate, and optimize an advanced deep learning model within my existing OPD Triage Assistant repository.
+
+Repository: https://github.com/prudviraj12/OPD_triage
+
+Do not rebuild the project from scratch. Understand and extend the existing architecture.
+
+## 1. Primary objective
+
+Develop a multilingual, multimodal, multi-task deep learning model that improves upon the existing Logistic Regression system.
+
+The primary objective is to improve emergency precision while maintaining or improving emergency recall, patient safety, and the official H1 primary score.
+
+Do not assume deep learning is automatically superior. Demonstrate improvements through reproducible evaluation.
+
+## 2. Existing model benchmarks
+
+The original Logistic Regression model achieved the following results on the official chronological holdout:
+
+| Metric | Existing model | Desired target |
+|---|---:|---:|
+| Emergency precision | 66.06% | 80%+ |
+| Official emergency recall | 90.59% | 95%+ |
+| Strict emergency recall | 84.71% | Improve substantially |
+| Primary score | 0.866704 | 0.90+ |
+| Department accuracy | 96.76% | 97%+ |
+| Triage accuracy, non-abstained | 95.00% | 96%+ |
+| Red flag micro-F1 | 68.60% | 80%+ |
+| Missed emergencies | 8 | 4 or fewer |
+| False emergency predictions | 37 | Reduce substantially |
+| Safety cost | 439.5 | Reduce substantially |
+
+These are optimization targets, not guaranteed outcomes. Never fabricate, manipulate, or selectively report results to meet them.
+
+## 3. Repository inspection and protection
+
+Before modifying anything:
+
+- Inspect the repository structure.
+- Check the current Git branch, HEAD, remote references, and working directory status.
+- Inspect existing ML code, training scripts, API integration, evaluation reports, and safety rules.
+- Verify that the official dataset is available.
+- Identify existing deep learning experiments, if any.
+- Verify available RAM, GPU, VRAM, CUDA support, Python version, and dependencies.
+- Record the original model's SHA-256 hash.
+- Preserve the original Logistic Regression artifact and its evaluation results.
+- Create an isolated experiment branch named `deep-learning-experiment`, or reuse it safely if it already exists.
+
+Important existing files include:
+
+- `FULL_CODE/ml/h1_model.py`
+- `FULL_CODE/ml/h1_rules.py`
+- `FULL_CODE/ml/h1_data.py`
+- `FULL_CODE/ml/h1.py`
+- `FULL_CODE/ml/h1_results.json`
+- `FULL_CODE/ml/saved_models/h1.joblib`
+
+Resolve actual paths from the repository rather than blindly assuming they exist.
+
+Never execute destructive Git resets, clean commands, or overwrite existing uncommitted work.
+
+Do not automatically push, merge, or deploy changes.
+
+## 4. Official dataset
+
+Use the official H1 OPD Triage Assistant dataset.
+
+Expected package:
+
+`H1_OPD_Triage_Assistant.zip`
+
+Expected extracted location:
+
+`.opd/official/H1_OPD_Triage_Assistant/`
+
+Use the official files:
+
+- intake_train.csv
+- train_labels.csv
+- intake_test.csv
+- arrival_log.csv
+- departments.csv
+- red_flag_codes.csv
+- triage_primer.md
+- evaluate.py
+
+Expected dataset sizes:
+
+- 21,455 labelled training records.
+- 8,872 hidden-test records.
+- 30,327 total arrivals.
+- 855 labelled emergency cases.
+- 13 departments.
+- 30 red flag categories.
+
+Verify these counts instead of assuming they are correct.
+
+Use the official data loader and validation logic wherever possible.
+
+Do not upload the dataset, patient records, trained model weights, or other restricted files to GitHub.
+
+## 5. Deep learning architecture
+
+Implement a hybrid architecture consisting of:
+
+### A. Multilingual text encoder
+
+Use a pretrained multilingual Transformer.
+
+Evaluate the suitability of:
+
+- XLM-RoBERTa Base
+- Multilingual BERT
+- DistilBERT multilingual
+- Other compact multilingual encoders with appropriate licensing
+
+Prefer XLM-RoBERTa or a resource-efficient multilingual alternative, depending on measured hardware constraints.
+
+The encoder must process:
+
+- Chief complaint.
+- Known medical conditions.
+- Current medications.
+
+Preserve field boundaries using explicit field identifiers.
+
+Support:
+
+- English.
+- Hindi.
+- Hinglish.
+- Telugu.
+- Tamil.
+- Bengali.
+- Marathi.
+- Romanized regional languages.
+- Mixed-language complaints.
+- Spelling mistakes.
+- Abbreviations.
+- Informal symptom descriptions.
+
+Do not assume pretrained multilingual models understand every transliterated language equally well.
+
+Preserve Unicode and medically meaningful negation.
+
+Do not translate all complaints into English or depend on external translation APIs.
+
+### B. Structured clinical encoder
+
+Build a deep neural network for structured features:
+
+- Age.
+- Age in months.
+- Sex.
+- Pregnancy status.
+- Arrival mode.
+- Systolic blood pressure.
+- Diastolic blood pressure.
+- Pulse rate.
+- Body temperature.
+- Oxygen saturation.
+- Missing-value indicators.
+- Invalid-value indicators.
+- Clinically relevant vital-sign categories.
+
+Reuse the existing validated vital-sign preprocessing.
+
+Suggested starting architecture:
+
+- Input layer.
+- Dense layer: 128 neurons.
+- GELU activation.
+- Layer normalization.
+- Dropout.
+- Dense layer: 64 neurons.
+- GELU activation.
+
+Fit all learned preprocessing transformations exclusively on the relevant training partition.
+
+### C. Character-level encoder
+
+Investigate a lightweight character-level CNN or equivalent subword branch to improve recognition of:
+
+- Transliteration.
+- Spelling variations.
+- Medical abbreviations.
+- Regional symptom expressions.
+
+Retain this branch only if development-set ablation experiments demonstrate measurable benefits.
+
+### D. Multimodal feature fusion
+
+Combine the Transformer text representation, structured clinical representation, and optional character-level representation.
+
+Use a trainable fusion network with:
+
+- Feature normalization.
+- Concatenation or gated fusion.
+- Dense layers.
+- GELU activation.
+- Dropout.
+- Appropriate regularization.
+
+Keep the architecture efficient enough for local inference.
+
+### E. Multi-task prediction heads
+
+Implement four separate output heads sharing the fused representation:
+
+1. Triage classification: five levels.
+2. Emergency classification: binary probability.
+3. Department classification: 13 departments.
+4. Red flag classification: 30 independent multi-label outputs.
+
+Consider ordinal-aware loss for triage because predicting Level 5 for a Level 1 patient is more serious than predicting an adjacent level.
+
+Use softmax for mutually exclusive classifications and sigmoid for independent binary or multi-label outputs.
+
+Maintain explicit, reproducible class mappings.
+
+## 6. Emergency safety architecture
+
+Preserve the existing independent deterministic safety engine.
+
+The deep learning model must never override mandatory emergency escalation.
+
+Retain:
+
+- Age-specific vital thresholds.
+- Infant safety rules.
+- Pregnancy safety rules.
+- Critical oxygen saturation detection.
+- Emergency complaint rules.
+- Mandatory red flag escalation.
+- Invalid and conflicting vital-sign handling.
+- Immediate nurse review when assessment is insufficient.
+
+Reuse the original safety-rule implementation rather than creating a manually transcribed replacement.
+
+If the neural network fails, is unavailable, or produces invalid outputs, use the existing safe fallback and manual-review policy.
+
+Do not weaken mandatory rules to artificially increase emergency precision.
+
+Report rule-triggered false positives separately from neural-network-triggered false positives.
+
+## 7. Class imbalance and loss optimization
+
+Emergency cases represent a small proportion of the dataset.
+
+Investigate:
+
+- Weighted binary cross-entropy.
+- Focal loss.
+- Class-weighted cross-entropy.
+- Positive-class weighting for rare red flags.
+- Balanced sampling where appropriate.
+- Cost-sensitive learning.
+- Ordinal triage loss.
+
+Do not apply every technique simultaneously without justification.
+
+Compare a small number of controlled configurations on development data.
+
+Use the official safety objective to guide loss weighting and model selection.
+
+Avoid excessive oversampling that damages probability calibration or increases false positives.
+
+## 8. Training protocol and leakage prevention
+
+This section is mandatory.
+
+Use the same chronological evaluation protocol as the original Logistic Regression model.
+
+### Development training
+
+- Training: records before August 23, 2026.
+- Development validation: August 23–26, 2026.
+
+Use development validation for:
+
+- Hyperparameter selection.
+- Architecture selection.
+- Loss weighting.
+- Early stopping.
+- Threshold optimization.
+- Probability calibration.
+- Ablation experiments.
+
+### Final comparison
+
+- Training: all eligible records before August 27, 2026.
+- Expected training size: 19,170.
+- Holdout: August 27–29, 2026.
+- Expected holdout size: 2,285.
+- Expected emergency cases in holdout: 85.
+
+Verify exact visit IDs and date boundaries.
+
+Do not repeat the previous mistake of comparing models trained on substantially different training windows.
+
+Do not use the final holdout for tuning.
+
+The historical holdout has already been inspected during earlier experiments. Treat it as a historical comparison benchmark, not a genuinely untouched independent test set. Where practical, supplement it with rolling chronological development evaluations.
+
+Never train on:
+
+- Hidden-test labels.
+- Holdout labels during model selection.
+- Future information.
+- Ground-truth department or triage fields as input features.
+- Visit IDs as predictive features.
+- Arrival-log outcomes or post-triage information.
+
+The 8,872 hidden-test records are for prediction only. Do not claim accuracy or precision on them without official labels.
+
+## 9. Training configuration
+
+Use PyTorch and Hugging Face Transformers.
+
+Optimize for Windows and an NVIDIA RTX 3050 laptop, but verify actual hardware availability.
+
+Suggested starting configuration:
+
+- Optimizer: AdamW.
+- Transformer learning rate: approximately 2e-5.
+- Classification-head learning rate: approximately 1e-4 to 3e-4.
+- Maximum sequence length: 128 initially.
+- Batch size: selected according to available VRAM.
+- Gradient accumulation when required.
+- Mixed precision when supported.
+- Gradient clipping.
+- Learning-rate warmup and scheduling.
+- Early stopping.
+- Deterministic random seeds where practical.
+
+Treat these values as starting points, not mandatory optimal values.
+
+Start with a frozen or partially frozen multilingual encoder.
+
+If development results justify it, investigate parameter-efficient fine-tuning using LoRA or partial layer unfreezing.
+
+Do not launch an expensive unrestricted hyperparameter search.
+
+Cache frozen text embeddings where useful, without fitting anything on holdout labels.
+
+Log training progress, epoch losses, development metrics, elapsed time, GPU memory usage, and checkpoint information.
+
+Handle CUDA out-of-memory errors gracefully.
+
+Support checkpoint resumption.
+
+Do not download multiple large pretrained models unnecessarily.
+
+## 10. Emergency precision optimization
+
+Emergency precision is a major objective.
+
+Investigate false positives and false negatives on development data.
+
+Categorize errors by:
+
+- Mandatory safety-rule triggers.
+- Binary emergency head.
+- Triage classification head.
+- Red flag classification head.
+- Missing or invalid measurements.
+- Multilingual complaint patterns.
+- Negation.
+- Historical versus current symptoms.
+- Similar emergency and non-emergency complaints.
+
+Implement probability calibration using appropriate development-only or chronological out-of-fold predictions.
+
+Investigate:
+
+- Temperature scaling.
+- Platt scaling.
+- Emergency threshold optimization.
+- Red flag threshold optimization.
+- Joint threshold optimization across prediction heads.
+
+Select thresholds using the official primary score and emergency safety constraints.
+
+Do not simply increase the emergency threshold to improve precision while sacrificing recall.
+
+Report the precision-recall curve, PR-AUC, and the selected operating point.
+
+Distinguish official emergency recall, which can credit appropriate abstention, from strict emergency recall based on actual Level 1 or Level 2 predictions.
+
+## 11. Controlled model experiments
+
+Use a staged approach.
+
+Experiment A: existing Logistic Regression reference.
+
+Experiment B: basic multi-task DNN using existing text and structured features.
+
+Experiment C: pretrained multilingual Transformer with structured clinical DNN.
+
+Experiment D: parameter-efficient fine-tuned multilingual Transformer with structured clinical DNN, only if justified.
+
+Experiment E: optional character-level encoder or ensemble, only if earlier development results indicate a clear benefit.
+
+Prioritize Experiment C as the main deep learning candidate.
+
+Reuse existing valid experiment results when the dataset, training protocol, code, and metrics are verifiably comparable.
+
+Do not waste resources repeatedly training identical configurations.
+
+Stop expanding the experiment search when improvements plateau or resource limits are reached.
+
+## 12. Official evaluation
+
+Use the original official `evaluate.py` without modifying its scoring logic.
+
+The primary score is based on:
+
+- 60% normalized safety score.
+- 20% emergency recall.
+- 10% department accuracy.
+- 10% red flag micro-F1.
+
+Evaluate the final selected deep learning candidate and compare it with the original Logistic Regression benchmark on identical holdout visits.
+
+Report:
+
+- Emergency precision.
+- Official emergency recall.
+- Strict emergency recall.
+- Emergency F1.
+- PR-AUC.
+- True positives.
+- False positives.
+- False negatives.
+- True negatives.
+- Missed emergencies under official scoring.
+- Safety cost and its breakdown.
+- Primary score.
+- Department accuracy.
+- Exact triage accuracy.
+- Exact triage accuracy excluding abstentions.
+- Red flag precision.
+- Red flag recall.
+- Red flag micro-F1.
+- Abstention rate.
+- Appropriate and unnecessary abstentions.
+- Confusion matrices.
+- Under-triage and over-triage counts.
+- Training time.
+- Model size.
+- CPU and GPU inference latency.
+- Peak memory usage.
+
+Report subgroup performance for available age groups, pregnancy status, missing vitals, and observable language-script cohorts.
+
+Do not invent language labels where none exist.
+
+Include subgroup sample sizes and uncertainty for emergency metrics. Consider paired bootstrap confidence intervals because the holdout contains only 85 emergency cases.
+
+## 13. Model acceptance criteria
+
+Do not replace the existing production model merely because the candidate uses deep learning.
+
+For automatic recommendation as the preferred candidate, require:
+
+- Emergency precision above 66.06%.
+- Official emergency recall at least equal to the original.
+- Strict emergency recall at least equal to the original.
+- Primary score above 0.866704.
+- Safety cost no higher than 439.5.
+- Missed emergencies no higher than 8.
+- No mandatory safety-rule regressions.
+- No unacceptable degradation in department accuracy or red flag detection.
+- Acceptable local inference latency and memory usage.
+
+Prefer achieving the desired targets in Section 2, but never manipulate results to meet them.
+
+If the candidate fails, retain Logistic Regression as the preferred model and clearly explain the remaining limitations.
+
+If metrics conflict, prioritize patient safety and report the trade-off rather than silently relaxing acceptance criteria.
+
+## 14. Project integration
+
+Implement the deep learning system as an isolated, maintainable extension.
+
+Suggested structure:
+
+FULL_CODE/
+  ml/
+    deep_learning/
+      __init__.py
+      config.py
+      dataset.py
+      preprocessing.py
+      model.py
+      losses.py
+      train.py
+      evaluate.py
+      calibration.py
+      inference.py
+      compare.py
+    h1_model.py
+    h1_rules.py
+    h1_data.py
+    h1.py
+    h1_results.json
+  requirements-dl.txt
+  train_deep_learning.bat
+  evaluate_deep_learning.bat
+  compare_models.bat
+
+Adapt this structure to existing repository conventions.
+
+Keep experimental checkpoints, pretrained weights, caches, and generated patient-level predictions in ignored local directories.
+
+Add optional deep learning dependencies without breaking the original setup.
+
+Provide a configurable model selector with Logistic Regression remaining the default.
+
+Preserve the existing API contract, frontend, nurse workspace, management dashboard, and patient workflow.
+
+Do not redesign the UI.
+
+Ensure both model types use the same independent safety decision pipeline.
+
+## 15. Automated testing
+
+Implement and run tests covering:
+
+- Dataset integrity.
+- Chronological split integrity.
+- Data leakage prevention.
+- Feature preprocessing.
+- Multilingual Unicode input.
+- Missing and invalid vitals.
+- Neural-network output shapes.
+- Correct class mappings.
+- Probability validity.
+- Multi-label red flag predictions.
+- Mandatory emergency escalation.
+- Abstention behavior.
+- Emergency department routing.
+- Checkpoint saving and loading.
+- Reproducible inference.
+- Original Logistic Regression compatibility.
+- Backend integration.
+- CPU fallback.
+- Failure handling.
+
+Use fictional or official synthetic cases.
+
+Test safety-rule parity between both model pipelines.
+
+## 16. Comparison report
+
+Generate:
+
+- `deep_learning_results.json`
+- `MODEL_COMPARISON.md`
+- A machine-readable comparison CSV.
+- Confusion matrices.
+- Precision-recall plots.
+- Training-loss plots.
+- Model performance comparison charts.
+
+The final report must contain a side-by-side table showing:
+
+Metric | Original ML | Basic DNN | Transformer Hybrid | Difference | Preferred model
+
+Clearly distinguish measured results, archived reference results, and untested targets.
+
+Explain why the winning model performed better.
+
+If deep learning performs worse, investigate development errors and report evidence-based reasons.
+
+Do not conceal failed experiments.
+
+## 17. Submission protection
+
+Do not overwrite:
+
+- The original `h1.joblib`.
+- The original `h1_results.json`.
+- Existing official submission predictions.
+- Existing competition ZIP files.
+
+If the deep learning candidate qualifies, generate separate candidate predictions for the 8,872 hidden-test records.
+
+Validate the candidate submission using the official schema and validation rules.
+
+Do not replace the official submission or package until I explicitly approve the candidate.
+
+## 18. Resource and execution constraints
+
+My Codex usage is limited.
+
+Therefore:
+
+- Avoid unnecessary repository-wide rewrites.
+- Avoid excessive tool calls.
+- Avoid repeatedly reading unchanged files.
+- Avoid redundant training.
+- Avoid generating unnecessary documentation.
+- Avoid unrelated UI modifications.
+- Use cached artifacts and resumable training.
+- Execute the implementation in logical stages.
+- Run actual training and evaluation rather than only generating code.
+- If training cannot finish within the session, provide the exact resumable command and current checkpoint location.
+
+Do not claim successful training or testing unless it actually completed.
+
+## 19. Clarification policy
+
+Before implementation, ask me only about genuine blockers, such as:
+
+- Missing official dataset.
+- Unexpected repository state.
+- Insufficient disk space or GPU memory.
+- Pretrained model download restrictions.
+- Competition restrictions on pretrained models.
+- Dependency incompatibility requiring significant environment changes.
+- Conflicting existing uncommitted changes.
+
+Group essential questions into one concise message.
+
+For routine engineering decisions, choose sensible defaults and document them.
+
+Do not stop repeatedly to ask for unnecessary approval.
+
+## 20. Final deliverables
+
+At completion, provide:
+
+1. Implemented deep learning architecture.
+2. List of files created and modified.
+3. Training configuration and actual training duration.
+4. Actual evaluation results.
+5. Side-by-side comparison with Logistic Regression.
+6. Emergency precision and recall improvement or regression.
+7. Safety-cost comparison.
+8. False-positive and false-negative analysis.
+9. Test results.
+10. Recommended model with justification.
+11. Exact Windows commands for training, evaluation, comparison, and optional activation.
+12. Confirmation that the original model remains unchanged.
+13. Remaining limitations and unresolved issues.
+14. Git status and experiment branch details.
+
+Do not push or merge automatically.
+
+This is a synthetic healthcare hackathon prototype, not a clinically validated medical device. Preserve human nurse oversight and do not claim real-world clinical safety based solely on synthetic evaluation.
+
+Begin by inspecting the repository, hardware, existing model, and official dataset. Then implement the deep learning pipeline and execute the controlled experiments.

@@ -137,7 +137,14 @@ def decide(rows, get_model, previous=None):
         for i in pending:
             output[i]["reasons"].append("Model unavailable. Send to nurse now.")
         return output
-    x = model.matrix([rows[i] for i in pending], [audits[i] for i in pending])
+    try:
+        x = model.matrix([rows[i] for i in pending], [audits[i] for i in pending])
+    except Exception:
+        if not getattr(model, "neural", False):
+            raise
+        for i in pending:
+            output[i]["reasons"].append("Model unavailable. Send to nurse now.")
+        return output
     levels = model.level.predict_proba(x)
     departments = model.department.predict_proba(x)
     emergency = model.emergency.predict_proba(x)[:, 1]
