@@ -1,0 +1,304 @@
+# OPD Triage Assistant — Controlled Hybrid Model Optimization
+
+## 1. Objective
+
+Inspect the existing OPD Triage Assistant project and implement one controlled hybrid model experiment that combines the original high-performing Logistic Regression classifiers with the improved ML + Deep Learning red flag detector.
+
+The objective is to maximize the official hackathon primary score while minimizing missed emergencies, unnecessary escalations and safety cost.
+
+Do not unnecessarily rebuild the architecture, introduce additional algorithms or modify unrelated application components.
+
+## 2. Understand the official requirements
+
+Read the official H1 dataset package, triage primer, evaluation script and existing project implementation before making changes.
+
+The system must produce:
+
+- Triage priority from 1 to 5 or ABSTAIN.
+- One of the 13 official departments.
+- Applicable red flags from the 30 official codes.
+- Prediction confidence.
+- Immediate escalation for mandatory critical conditions.
+- Human review for unassessable patients.
+
+The official primary score is:
+
+- 60% normalized safety score.
+- 20% emergency recall.
+- 10% department accuracy.
+- 10% red flag micro-F1.
+
+A missed emergency carries a penalty of 20. Optimize the official scoring objective rather than ordinary classification accuracy alone.
+
+## 3. Preserve the original model
+
+Locate and verify the original Logistic Regression implementation and trained artifacts.
+
+Historical reference performance:
+
+| Metric | Original model |
+|---|---:|
+| Primary score | 0.866704 |
+| Emergency precision | 66.06% |
+| Emergency recall | 90.59% |
+| Strict emergency recall | 84.71% |
+| Triage accuracy, excluding abstentions | 95.00% |
+| Department accuracy | 96.76% |
+| Red flag precision | 80.82% |
+| Red flag recall | 59.60% |
+| Red flag F1 | 68.60% |
+| Missed emergencies | 8 |
+| False emergency predictions | 37 |
+| Safety cost | 439.5 |
+
+Back up the original model, source code and evaluation reports before modifying anything.
+
+If the original artifacts have been deleted, recover them from available backups or reproduce the original training configuration.
+
+Do not claim reproduction succeeded unless the evaluation confirms it.
+
+## 4. Required hybrid architecture
+
+Use the following architecture:
+
+- Triage classification: original Logistic Regression.
+- Emergency classification: original Logistic Regression.
+- Department classification: original Logistic Regression.
+- Red flag classification: improved Logistic Regression + PyTorch neural network.
+- Mandatory escalation: existing independent hard-coded safety rules.
+- Uncertainty handling: official ABSTAIN policy.
+
+Preserve the original classifiers, vectorizers, preprocessing and decision logic wherever possible.
+
+Do not retrain the original classifiers unnecessarily.
+
+## 5. Improved red flag detector
+
+The previous experimental hybrid detector reported:
+
+- Red flag precision: 83.13%.
+- Red flag recall: 69.70%.
+- Red flag F1: 75.82%.
+
+These results are experimental references, not guaranteed reproduction targets.
+
+Inspect the supplied hybrid experiment source code and trained artifacts if available. Reuse the red flag component rather than the entire experimental pipeline.
+
+If those files are unavailable, explicitly report that limitation and implement a comparable lightweight multi-label detector using:
+
+- Character-level TF-IDF.
+- Word-level TF-IDF.
+- Structured clinical features.
+- Logistic Regression multi-label classification.
+- A lightweight PyTorch neural network.
+- Weighted binary cross-entropy for class imbalance.
+- Validation-based probability blending.
+
+Use all 30 official red flag codes.
+
+Support multilingual complaints, transliterated Indian languages, spelling mistakes, shorthand, negation, historical symptoms and incomplete information.
+
+Do not introduce a large transformer or external AI API in this experiment.
+
+## 6. Prevent data leakage
+
+Use chronological training and evaluation.
+
+Development training:
+- Visits before August 23, 2026.
+
+Development validation:
+- August 23–26, 2026.
+
+Final historical holdout training:
+- Visits before August 27, 2026.
+- Expected 19,170 records.
+
+Historical holdout evaluation:
+- August 27–29, 2026.
+- Expected 2,285 records.
+
+Verify actual row counts and date boundaries.
+
+Fit preprocessing, vectorizers, classifiers and neural networks only on the appropriate training partition.
+
+Never use a model trained on all 21,455 labelled records to evaluate the historical holdout.
+
+Never use hidden test labels, visit IDs as predictive features or future information.
+
+The historical holdout has already been examined in earlier experiments, so describe it accurately as a reused historical benchmark rather than a completely untouched test set.
+
+## 7. Controlled threshold optimization
+
+Perform a small, computationally efficient search on development validation data only.
+
+Optimize:
+
+- Logistic Regression and neural network blending weight.
+- Red flag prediction thresholds.
+- Per-code thresholds where sufficient validation examples exist.
+- Emergency probability threshold, while retaining the original emergency classifier.
+- Interaction between predicted red flags and emergency escalation.
+
+Start with the original emergency threshold and keep it unchanged unless development results justify adjustment.
+
+Use a shared threshold for rare red flags where individual threshold tuning would cause overfitting.
+
+Select the configuration using the official primary score, safety cost and emergency recall.
+
+Do not tune thresholds against the historical holdout.
+
+Do not weaken or bypass mandatory escalation rules to improve precision.
+
+## 8. Preserve safety
+
+The original Logistic Regression emergency classifier must remain the primary learned emergency detector.
+
+The improved red flag detector may contribute additional escalation evidence but must never downgrade a mandatory emergency.
+
+Ensure:
+
+- Critical vital-sign rules always take precedence.
+- Official red flag escalation requirements remain intact.
+- Levels 1 and 2 route to Emergency/Casualty.
+- Unassessable cases follow the official ABSTAIN policy.
+- Missing or invalid vitals are handled safely.
+- Age-specific and pregnancy-specific rules remain functional.
+- All predicted red flags use official codes.
+- Nurse review and escalation remain available.
+
+Do not invent new medical thresholds outside the official triage primer.
+
+## 9. Evaluate three controlled configurations
+
+Using the same chronological split, preprocessing and official evaluator, compare:
+
+A. Original Logistic Regression pipeline.
+
+B. Original Logistic Regression pipeline with the improved ML red flag detector.
+
+C. Original Logistic Regression pipeline with the improved ML + DL red flag detector.
+
+Keep all unrelated components identical.
+
+This comparison must establish whether deep learning provides a genuine improvement beyond the improved ML red flag detector.
+
+Report actual measured results only.
+
+## 10. Performance targets
+
+Aim for:
+
+| Metric | Desired target |
+|---|---:|
+| Primary score | Above 0.90 |
+| Emergency precision | 75–80% or higher |
+| Emergency recall | 95% or higher |
+| Triage accuracy | 97% or higher |
+| Department accuracy | 98% or higher |
+| Red flag F1 | 80% or higher |
+| Missed emergencies | 4 or fewer |
+| Safety cost | Below 300 |
+
+These are optimization targets, not mandatory promises.
+
+If the targets are not achieved, report the actual results and explain the limitations.
+
+Do not fabricate metrics or continue unlimited experimentation.
+
+## 11. Model acceptance criteria
+
+Only recommend replacing the original model if the candidate satisfies all of the following on the matched historical holdout:
+
+- Primary score exceeds the original benchmark.
+- Emergency recall does not decrease.
+- Strict emergency recall does not decrease.
+- Missed emergencies do not increase.
+- Safety cost does not increase.
+- Red flag F1 improves.
+- Emergency precision does not decrease.
+- Triage and department accuracy do not materially regress.
+- All mandatory safety tests pass.
+
+If the candidate fails these conditions, retain the original model as the active model.
+
+Do not automatically activate a candidate merely because its red flag F1 is higher.
+
+## 12. Error analysis
+
+Analyze the remaining prediction errors without tuning on the holdout.
+
+Report:
+
+- Missed emergencies.
+- False emergency predictions.
+- Incorrect and missed red flags.
+- Per-code red flag precision, recall and F1.
+- Mandatory-rule versus model-triggered escalations.
+- Performance on missing or invalid vitals.
+- Multilingual complaint performance where measurable.
+- Abstention frequency and reasons.
+
+Identify which components contribute most to the remaining safety cost.
+
+## 13. Integration and testing
+
+Follow the existing repository structure and reuse the existing application interfaces.
+
+The live application and batch prediction pipeline must use consistent preprocessing and safety logic.
+
+Add tests covering:
+
+- Mandatory emergency escalation.
+- Multiple simultaneous red flags.
+- Negated symptoms.
+- Missing and invalid vitals.
+- Unassessable complaints.
+- Multilingual complaints.
+- Correct department routing.
+- Model loading and fallback behavior.
+- Valid submission formatting.
+
+Measure inference latency and ensure the solution remains suitable for rapid nurse screening.
+
+Do not redesign the frontend or change unrelated backend functionality.
+
+## 14. Deliverables
+
+Provide:
+
+- Hybrid model implementation.
+- Separately saved candidate model artifacts.
+- Reproducible training script.
+- Evaluation script using the official evaluator.
+- JSON comparison report.
+- Human-readable model comparison report.
+- Safety test results.
+- Training and inference latency.
+- Clear Windows commands for training and evaluation.
+
+Generate a separate candidate submission containing all 8,872 official test visits only after successful validation.
+
+Do not overwrite the existing official submission.
+
+## 15. Final execution instructions
+
+Actually implement, train, evaluate and test the model. Do not stop after writing the code.
+
+Use existing cached features and artifacts when valid to avoid unnecessary computation.
+
+Keep the experiment lightweight and reproducible. Do not perform endless hyperparameter searches.
+
+At completion, provide one comparison table containing the original ML, improved ML and hybrid ML + DL results.
+
+Clearly state:
+
+- Which model performed best.
+- Whether the candidate passed the acceptance criteria.
+- Whether the original model remains active.
+- What files were created or modified.
+- Any errors, limitations or incomplete tasks.
+
+Do not delete the original model, modify the official evaluator, push to GitHub or deploy the experimental model without explicit approval.
+
+Prioritize actual measurable improvement, simplicity, reproducibility and patient safety over architectural complexity.
