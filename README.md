@@ -3,6 +3,12 @@ Zenith 2K26 · Team M1887 · MLR Institute of Technology
 
 A nurse at a fictional district hospital has up to one minute to screen an arrival. Two first-contact doctors see about 800 visits a day. This research prototype recommends a priority, department and warning signs, or sends the visit directly to a nurse for review. Only a staff decision confirms a patient's priority. Use synthetic records only. The TalentAP H1 rubric is a teaching exercise and the system has no clinical validation.
 
+## Finalized active model
+
+**Original Logistic Regression** powers the nurse workspace, backend API and submission generator. All three load `FULL_CODE/ml/saved_models/h1.joblib` and verify its SHA-256 against the recorded production fingerprint. Its emergency probability threshold is **0.12** and its common red flag probability threshold is **0.40**. Tuned LR, CatBoost, ensemble, transformer and neural red flag models are available only for research.
+
+For setup, restore the saved production artifact from a verified copy if it is missing. For the historical benchmark, `evaluate_models.bat` loads `FULL_CODE/ml/saved_models/hybrid/heads27.joblib`, verifies its training-frame hash, and scores fresh predictions on the 2,285 visits from August 27 through 29. The production artifact was fitted on all 21,455 labelled visits and is used to generate the hidden-test submission.
+
 ## Run on Windows
 
 Install Python 3.12, Node.js 22 with npm, and Chrome for browser tests. Place the original H1_OPD_Triage_Assistant.zip next to this README. Alternatively set H1_PACKAGE to the extracted folder containing the organisers' evaluate.py. From Command Prompt:
@@ -13,16 +19,15 @@ setup.bat
 start.bat
 ```
 
-Setup installs locked frontend dependencies, creates a virtual environment beside this README, applies Alembic migrations, trains missing H1 models and seeds fictional demo accounts. The default local database is SQLite. An existing DATABASE_URL in the project-root .env selects PostgreSQL. The supplied example environment is in FULL_CODE. Startup binds the API and UI to loopback. Open http://127.0.0.1:5173 and choose a portal. Use Ctrl+C to stop the servers. Demo nurse and management accounts are demo.nurse and demo.management with the local demonstration password TriageDemo!26. Keep the demo off public networks.
+Setup installs locked frontend dependencies, creates a virtual environment beside this README, applies Alembic migrations, verifies the finalized H1 artifact and seeds fictional demo accounts. The default local database is SQLite. An existing DATABASE_URL in the project-root .env selects PostgreSQL. The supplied example environment is in FULL_CODE. Startup binds the API and UI to loopback. Open http://127.0.0.1:5173 and choose a portal. Use Ctrl+C to stop the servers. Demo nurse and management accounts are demo.nurse and demo.management with the local demonstration password TriageDemo!26. Keep the demo off public networks.
 
 ## Reproduce the submission
 
-Run these from FULL_CODE. Training performs model selection, holdout comparison and the final refit. Allow several minutes on CPU. The original archive, extracted data, databases, credentials and learned weights are excluded from Git. The submission CSV and aggregate reports are included.
+Run these commands from FULL_CODE with the saved checkpoints in place. The original archive, extracted data, databases, credentials and learned weights are excluded from Git. The submission CSV and aggregate reports are included.
 
 ```bat
 prepare_data.bat
 baseline.bat
-train_models.bat
 evaluate_models.bat
 generate_submission.bat
 validate_submission.bat

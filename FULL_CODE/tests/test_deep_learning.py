@@ -3,7 +3,6 @@
 import numpy as np
 import pytest
 
-from backend.app.services.assessment import ModelStore
 from ml.h1_data import PACK, read
 from ml.h1_model import decide
 from ml.h1_rules import clean
@@ -118,25 +117,12 @@ def test_rule_parity(state, change):
     assert result[0]["source"] in ("manual_review", "emergency_rules")
 
 
-def test_store(state, tmp_path, monkeypatch):
-    import joblib
-
-    from ml.deep_learning import inference
-
-    joblib.dump("legacy", tmp_path / "h1.joblib")
-    store = ModelStore(tmp_path)
-    monkeypatch.delenv("OPD_TRIAGE_MODEL", raising=False)
-    assert store.get() == "legacy"
-    monkeypatch.setenv("OPD_TRIAGE_MODEL", "deep")
+def test_invalid_deep_outputs(state):
     model = Adapter(state, "cpu")
-    monkeypatch.setattr(inference, "candidate", lambda: model)
-    assert store.get() is model
     with torch.no_grad():
         model.net.heads[1].bias.fill_(float("nan"))
     for row, priority in [(ROW, None), (dict(ROW, spo2_pct=80), 1)]:
-        assert decide([row], store.get)[0]["priority"] == priority
-    monkeypatch.setattr(inference, "candidate", lambda: 1 / 0)
-    assert store.get() is None
+        assert decide([row], lambda: model)[0]["priority"] == priority
     assert not eligible({"emergency_precision": 0.6}, {})
 
 

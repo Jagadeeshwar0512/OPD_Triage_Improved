@@ -1,9 +1,11 @@
 """Shared batch and single-visit H1 predictor. All fitted features use intake information."""
 
+import hashlib
 import logging
 import re
 from collections import Counter
 
+import joblib
 import numpy as np
 from scipy.sparse import hstack
 from sklearn.feature_extraction import DictVectorizer
@@ -12,6 +14,18 @@ from sklearn.linear_model import LogisticRegression, SGDClassifier
 from sklearn.multiclass import OneVsRestClassifier
 
 from .h1_rules import clean, normal, rules, review_reason
+
+
+# Recorded in emergency_joint_results.json when the original deployment was verified.
+ORIGINAL_LR_SHA256 = "afd3e9803936dc801c8febfa0e6d2ad0e7bc7288eb01c8ac82187be7022933bf"
+
+
+def load_original_lr(path):
+    with path.open("rb") as artifact:
+        if hashlib.file_digest(artifact, "sha256").hexdigest() != ORIGINAL_LR_SHA256:
+            raise ValueError(f"Expected the finalized Original Logistic Regression artifact at {path}")
+        artifact.seek(0)
+        return joblib.load(artifact)
 
 
 def features(row, audit):

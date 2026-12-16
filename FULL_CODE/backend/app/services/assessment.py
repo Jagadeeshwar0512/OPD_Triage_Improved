@@ -1,11 +1,8 @@
 from pathlib import Path
 from threading import Lock
 import logging
-import os
 
-import joblib
-
-from ml.h1_model import decide
+from ml.h1_model import decide, load_original_lr
 from ..safety.engine import official_row
 from ..schemas import VITAL_LABELS
 from .language import lexicon_extract
@@ -19,21 +16,10 @@ class ModelStore:
 
     def get(self):
         with self.lock:
-            choice = os.getenv("OPD_TRIAGE_MODEL", "logistic")
-            if choice == "deep":
-                try:
-                    from ml.deep_learning.inference import candidate
-
-                    return candidate()
-                except Exception:
-                    logging.exception("Deep learning unavailable, requesting nurse review")
-                    return None
-            if choice != "logistic":
-                return None
             try:
                 stamp = self.path.stat().st_mtime_ns
                 if stamp != self.stamp:
-                    self.bundle = joblib.load(self.path)
+                    self.bundle = load_original_lr(self.path)
                     self.stamp = stamp
                 return self.bundle
             except (OSError, ValueError, EOFError, ImportError):

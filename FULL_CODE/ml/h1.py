@@ -23,7 +23,7 @@ from .h1_data import (
     read,
     require,
 )
-from .h1_model import Predictor, decide
+from .h1_model import Predictor, decide, load_original_lr
 
 REPORT = ROOT / "ml/h1_results.json"
 
@@ -183,6 +183,23 @@ def validate(path=SUB):
     print(f"Validated {len(output)} unique test visits.")
 
 
+def evaluate_original():
+    from .emergency_study import metrics
+    from .ensemble.checkpoints import DIR, data, split
+
+    frame = data()
+    fit = split(frame, 27)
+    hold = frame.loc[frame.arrival_ts >= "2026-08-27"]
+    # Read the saved historical fit directly. The experiment cache trains on a miss.
+    checkpoint = DIR / "heads27.joblib"
+    if not checkpoint.is_file():
+        raise SystemExit(f"Restore the historical LR checkpoint at {checkpoint}.")
+    fit_hash, model, _ = joblib.load(checkpoint)
+    require(fit_hash == joblib.hash(fit), "Historical LR training frame mismatch")
+    model.emergency_threshold, model.flag_threshold = 0.12, 0.40
+    return metrics(hold, predict(hold, model), "original-lr-verification")
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument(
@@ -208,17 +225,14 @@ def main():
         train()
     elif cmd == "evaluate":
         scorer = module(PACK / "evaluate.py")
-        scorer.report(
-            scorer.score(
-                scorer.load_submission(WORK / "holdout.csv"),
-                scorer.load_truth(WORK / "holdout-truth.csv"),
-            )
-        )
+        result = evaluate_original()
+        scorer.report(result)
+        print(f"Emergency precision {result['emergency_precision']:.2%}, strict recall {result['strict_recall']:.2%}")
     elif cmd == "predict":
         if not MODEL.exists():
-            raise SystemExit("Train the official models with train_models.bat first.")
+            raise SystemExit(f"Restore the finalized Original Logistic Regression artifact at {MODEL}.")
         SUB.parent.mkdir(exist_ok=True)
-        frame = predict(read("intake_test"), joblib.load(MODEL))
+        frame = predict(read("intake_test"), load_original_lr(MODEL))
         with NamedTemporaryFile(dir=SUB.parent, suffix=".tmp", delete=False) as temp:
             path = Path(temp.name)
         try:

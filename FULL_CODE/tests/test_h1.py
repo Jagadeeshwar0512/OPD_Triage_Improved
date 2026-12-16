@@ -4,7 +4,7 @@ import json
 import pandas as pd
 import pytest
 
-from ml.h1_data import PACK, OUTPUT, prepare, labelled, read
+from ml.h1_data import MODEL, PACK, OUTPUT, prepare, labelled, read
 from ml.h1_rules import PATTERNS, clean, rules, review_reason
 from ml.h1_model import decide
 from ml.h1_queue import schedule
@@ -146,6 +146,42 @@ def test_shared_live_and_batch_pipeline(client, app):
     batch = decide([raw], app.state.models.get)[0]
     for field in ("priority", "department", "red_flags", "source", "audit"):
         assert visit["assessment"][field] == batch[field]
+
+
+@pytest.mark.skipif(not MODEL.exists(), reason="Local finalized LR artifact required")
+def test_original_lr_live_and_batch(client, app, monkeypatch):
+    from backend.app.services.assessment import ModelStore
+    from backend.app.schemas import IntakeInput
+    from backend.app.safety.engine import official_row
+    from ml.h1 import predict
+    from ml.h1_model import load_original_lr
+    from test_workflow import register, evaluate
+
+    monkeypatch.setenv("OPD_TRIAGE_MODEL", "deep")
+    app.state.models = ModelStore(MODEL.parent)
+    visit = evaluate(client, register(client, gender="female", arrival_mode="walk-in"))
+    assert visit["assessment"]["source"] == "official_dataset_model"
+    raw = official_row(IntakeInput.model_validate(visit["intake"]))
+    raw.update(visit_id="OPD-DEMO", arrival_ts="2026-08-04T09:00:00")
+    response = client.post("/api/intake/h1-assessment", json=raw)
+    assert response.status_code == 200, response.text
+    live = response.json()
+    batch = predict(pd.DataFrame([raw]), load_original_lr(MODEL)).iloc[0]
+    assert batch.triage_level == live["triage_level"] == visit["assessment"]["priority"]
+    assert batch.department == live["department"] == visit["assessment"]["department"]
+    assert batch.red_flags == ";".join(live["red_flags"]) == ";".join(visit["assessment"]["red_flags"])
+    assert batch.confidence == pytest.approx(live["confidence"])
+
+
+def test_unrecognized_model_is_unavailable(tmp_path):
+    from backend.app.services.assessment import ModelStore
+    from ml.h1_model import load_original_lr
+
+    store = ModelStore(tmp_path)
+    store.path.write_bytes(b"unrecognized checkpoint")
+    with pytest.raises(ValueError, match="Original Logistic Regression"):
+        load_original_lr(store.path)
+    assert store.get() is None
 
 
 def test_upgrade_preserves_legacy_department_and_rows(tmp_path, monkeypatch):
