@@ -1,0 +1,409 @@
+# Implement Calibrated Hybrid Stacking Ensemble in OPD Triage Assistant
+
+Act as a senior ML engineer, deep learning engineer, and healthcare AI safety engineer.
+
+Repository: https://github.com/prudviraj12/OPD_triage
+
+Implement, train, test, optimize, and integrate a calibrated hybrid stacking ensemble into the existing project.
+
+## 1. Git instructions
+
+- Work directly on the `main` branch.
+- Do not create another branch or pull request.
+- Inspect Git status and synchronize with origin/main safely.
+- Preserve all existing uncommitted work.
+- Never use destructive reset, force push, or clean commands.
+- Do not push automatically. Allow me to review the implementation and results first.
+
+## 2. Objective
+
+Improve emergency precision toward 90% while maintaining or improving emergency recall, official primary score, and patient safety.
+
+Do not assume that an ensemble is automatically superior.
+
+The original production model must remain available throughout development.
+
+## 3. Existing benchmark
+
+Original Logistic Regression full triage pipeline:
+
+- Emergency precision: 66.055%
+- Official emergency recall: 90.588%
+- Strict emergency recall: 84.706%
+- Primary score: 0.866704
+- Normalized safety score: 0.866939
+- Department accuracy: 96.7593%
+- Red flag micro-F1: 0.686047
+- Safety cost: 439.5
+- Missed emergencies: 8
+- False emergency predictions: 37
+- True emergency predictions: 72
+
+Previous isolated binary-classification experiment:
+
+| Algorithm | Precision | Recall | False positives |
+|---|---:|---:|---:|
+| Logistic Regression | 30.08% | 90.59% | 179 |
+| CatBoost | 5.71% | 95.29% | 1338 |
+| XGBoost | 5.54% | 96.47% | 1397 |
+| LightGBM | 5.56% | 95.29% | 1377 |
+| Character CNN | 11.18% | 88.24% | 596 |
+| Calibrated stacking ensemble | 33.05% | 90.59% | 156 |
+
+The ensemble achieved PR-AUC 0.859642 compared with 0.837701 for standalone binary Logistic Regression.
+
+These binary results excluded the official triage safety pipeline. They must not be directly compared with the original production precision of 66.055%.
+
+The purpose of this implementation is to establish whether the ensemble improves the complete official triage pipeline.
+
+## 4. Inspect existing architecture
+
+Inspect and reuse:
+
+- FULL_CODE/ml/h1_model.py
+- FULL_CODE/ml/h1_rules.py
+- FULL_CODE/ml/h1_data.py
+- FULL_CODE/ml/h1.py
+- FULL_CODE/ml/h1_results.json
+- FULL_CODE/ml/saved_models/h1.joblib
+- FULL_CODE/requirements.txt
+
+Inspect existing emergency-model experiments before writing new code.
+
+Preserve the current Logistic Regression artifact, original evaluation report, submission predictions, API contract, and frontend.
+
+Record the SHA-256 hash of the original model before and after implementation.
+
+## 5. Implement base models
+
+Implement five binary emergency classifiers:
+
+### Model A — Logistic Regression
+
+Use the existing character-level TF-IDF, word-level TF-IDF and structured clinical features.
+
+Ensure adequate convergence and preserve sparse feature representations.
+
+### Model B — CatBoost
+
+Use structured clinical features and compressed text representations.
+
+Start with approximately 150 iterations, depth 5 and learning rate 0.12.
+
+### Model C — XGBoost
+
+Use structured clinical features and compressed text representations.
+
+Start with approximately 120 estimators, maximum depth 4 and learning rate 0.1.
+
+### Model D — LightGBM
+
+Start with approximately 120 estimators, 23 leaves and learning rate 0.08.
+
+### Model E — Character-level CNN
+
+Implement a PyTorch neural network using:
+
+- Unicode character vocabulary.
+- Character embedding layer.
+- Parallel Conv1D kernels where justified.
+- Global max pooling.
+- Structured clinical feature branch.
+- Feature fusion.
+- Dense classification layers.
+- GELU activation.
+- Dropout.
+- Binary emergency output.
+
+Start with the previously tested lightweight architecture: 16-dimensional character embeddings, 32 convolution channels, kernel size 5, 48-neuron fusion layer and dropout 0.2.
+
+Use AdamW, weighted binary cross-entropy, early stopping and development-based model selection.
+
+Support CUDA on the RTX 3050 when available and CPU fallback.
+
+Do not introduce XLM-RoBERTa or additional large pretrained models in this experiment.
+
+## 6. Feature engineering
+
+Reuse the existing official vital-sign cleaning and validation functions.
+
+Include:
+
+- Chief complaint.
+- Known conditions.
+- Current medications.
+- Age and age in months.
+- Sex.
+- Pregnancy status.
+- Arrival mode.
+- Blood pressure.
+- Pulse rate.
+- Temperature.
+- Oxygen saturation.
+- Missing and invalid measurement indicators.
+- Age-specific clinical features.
+- Medically meaningful symptom and negation features.
+
+Preserve multilingual Unicode text and Romanized regional language patterns.
+
+Investigate TruncatedSVD for boosting models, starting with 32 components. Compare a limited number of larger representations if development results justify it.
+
+Fit all vectorizers, dimensionality reduction and preprocessing exclusively on the appropriate training partition.
+
+## 7. Chronological stacking protocol
+
+Use the official labelled dataset of 21,455 visits.
+
+Use chronological out-of-fold predictions to train the stacking classifier.
+
+Initial expanding-window folds:
+
+- Train before August 18, 2026; predict August 18–20.
+- Train before August 21, 2026; predict August 21–22.
+
+Generate predictions from all five base models.
+
+Convert probabilities into clipped logits and train a regularized Logistic Regression meta-classifier.
+
+Do not use in-sample base-model predictions to train the stacker.
+
+Calibration partition:
+
+- August 23–24, 2026.
+
+Threshold selection partition:
+
+- August 25–26, 2026.
+
+Train base models on records before August 23 for these development predictions.
+
+Fit Platt scaling using the separate calibration partition.
+
+Evaluate calibration with Brier score and reliability curves.
+
+Final historical holdout:
+
+- Train on records before August 27: expected 19,170 records.
+- Evaluate August 27–29: expected 2,285 records and 85 emergencies.
+
+Verify all counts and visit IDs.
+
+Never tune on the final holdout. It has been inspected in previous experiments, so describe it as a historical comparison benchmark rather than a completely independent test.
+
+## 8. Ensemble optimization
+
+Compare:
+
+1. All five base models.
+2. Logistic Regression + CatBoost.
+3. Logistic Regression + CatBoost + XGBoost.
+4. Logistic Regression + CatBoost + Character CNN.
+5. Calibrated weighted averaging.
+6. Regularized stacking.
+
+Use development-only ablation experiments to identify which algorithms contribute meaningful improvements.
+
+Do not retain weak algorithms merely to increase the number of models.
+
+Use a limited experiment budget and reuse cached features and predictions.
+
+## 9. Integrate with the complete triage pipeline
+
+Retain the original Logistic Regression heads for:
+
+- Five-level triage classification.
+- Department classification.
+- Multi-label red flag classification.
+
+Initially replace only the binary emergency probability head with the calibrated ensemble.
+
+Preserve the existing `Predictor` and `decide()` interfaces where practical.
+
+Ensure the ensemble can receive the raw intake text and structured clinical features it needs.
+
+Use the same independent safety engine for both original and candidate models.
+
+Do not duplicate or rewrite h1_rules.py unnecessarily.
+
+Mandatory emergency escalation must never be suppressed by the ensemble.
+
+Preserve abstention, immediate nurse review, red flag escalation, and emergency department routing.
+
+Implement safe fallback to the original model or existing manual-review behavior if ensemble inference fails.
+
+## 10. Joint threshold optimization
+
+Optimize emergency probability thresholds and red flag thresholds together on development data.
+
+Account for emergency predictions caused by:
+
+- Mandatory vital-sign rules.
+- Deterministic complaint rules.
+- Triage classification head.
+- Red flag classification head.
+- Binary emergency classifier.
+
+Do not optimize the binary classifier in isolation and claim improved full-system precision.
+
+Investigate the original 37 false emergency predictions, including the 15 previously attributed to deterministic safety rules.
+
+Determine the achievable precision ceiling under mandatory safety constraints.
+
+Never weaken legitimate mandatory rules to achieve a numerical target.
+
+Report the precision-recall trade-off and select the operating point using the official primary score, emergency recall, strict recall and safety cost.
+
+## 11. Official evaluation
+
+Use the unmodified official evaluate.py.
+
+Compare the original and ensemble models on exactly the same historical holdout visits, using equivalent training windows.
+
+Report:
+
+- Emergency precision.
+- Official emergency recall.
+- Strict emergency recall.
+- Emergency F1.
+- PR-AUC.
+- True positives, false positives, false negatives and true negatives.
+- Missed emergencies.
+- Primary score.
+- Safety cost and normalized safety score.
+- Department accuracy.
+- Triage accuracy.
+- Red flag precision, recall and micro-F1.
+- Abstention rate.
+- Confusion matrices.
+- Training duration.
+- Model size.
+- CPU/GPU inference latency.
+- Peak memory usage.
+
+Clearly distinguish binary classifier results from complete triage pipeline results.
+
+Do not evaluate a model trained on all 21,455 records against the historical holdout, because that would introduce data leakage.
+
+## 12. Model acceptance criteria
+
+Recommend replacing the original model only if the candidate achieves:
+
+- Emergency precision greater than 66.055%.
+- Official emergency recall at least 90.588%.
+- Strict emergency recall at least 84.706%.
+- Primary score greater than 0.866704.
+- Safety cost no greater than 439.5.
+- No more than 8 missed emergencies.
+- No mandatory safety regressions.
+- No unacceptable deterioration in department or red flag performance.
+- Acceptable inference latency.
+
+Desired stretch targets:
+
+- Emergency precision: 90%+
+- Emergency recall: 95%+
+- Primary score: 0.90+
+- Missed emergencies: 4 or fewer.
+
+These are targets, not guaranteed results.
+
+If the ensemble fails acceptance criteria, keep the original model active and report the actual results.
+
+## 13. Implementation structure
+
+Suggested additions:
+
+FULL_CODE/
+  ml/
+    ensemble/
+      __init__.py
+      features.py
+      base_models.py
+      character_cnn.py
+      stacking.py
+      calibration.py
+      train.py
+      inference.py
+      evaluate.py
+    ensemble_results.json
+  requirements-ensemble.txt
+  train_ensemble.bat
+  evaluate_ensemble.bat
+  compare_models.bat
+
+Adapt to existing repository conventions and avoid unnecessary restructuring.
+
+Save ensemble artifacts separately under the ignored saved_models directory.
+
+Add an optional model selector. Logistic Regression remains the default until I approve activation.
+
+Keep all existing Windows scripts operational.
+
+Do not redesign the website.
+
+## 14. Testing
+
+Run actual training and evaluation.
+
+Test:
+
+- Chronological split integrity.
+- Data leakage prevention.
+- Out-of-fold stacking.
+- Probability calibration.
+- Model serialization and loading.
+- Missing and invalid vital signs.
+- Multilingual complaints.
+- Mandatory emergency escalation.
+- Abstention behavior.
+- Emergency department routing.
+- Original model compatibility.
+- Ensemble failure handling.
+- API compatibility.
+- CPU and GPU inference where available.
+
+Use official synthetic or fictional patient records.
+
+## 15. Protection and resource constraints
+
+My Codex credits are limited.
+
+Avoid unnecessary tool calls, redundant training, large architecture searches and unrelated changes.
+
+Cache intermediate features and checkpoints.
+
+Provide resumable training if necessary.
+
+Never overwrite:
+
+- h1.joblib
+- h1_results.json
+- Official submission predictions
+- Competition ZIP files
+
+Do not commit datasets, model weights, credentials, virtual environments, or generated patient-level records.
+
+Do not automatically activate, push or deploy the candidate.
+
+## 16. Final deliverables
+
+Provide:
+
+1. Actual completed implementation.
+2. Actual training and evaluation results.
+3. Side-by-side original versus ensemble comparison.
+4. Precision and recall improvements or regressions.
+5. False-positive and missed-emergency analysis.
+6. Selected ensemble members and justification.
+7. Test results.
+8. Exact Windows commands.
+9. Files created and modified.
+10. Git status confirming work is on main.
+11. Confirmation that the original model hash remains unchanged.
+12. Final recommendation about whether the ensemble should replace Logistic Regression.
+
+Ask me only if there is a genuine blocker involving missing data, conflicting uncommitted work, dependency incompatibility or competition restrictions.
+
+This is a synthetic healthcare hackathon prototype, not a clinically validated medical device.
+
+Begin implementation and execute actual experiments. Do not stop after generating code or a theoretical plan.

@@ -11,7 +11,7 @@ from time import perf_counter
 import numpy as np
 from threadpoolctl import threadpool_limits
 
-from .emergency_study import components, metrics, prepare_rows
+from .emergency_study import components, metrics
 from .h1_data import PACK, WORK, labelled, read
 from .h1_model import Predictor
 
@@ -63,10 +63,6 @@ def main():
     cutoff, start, end = WINDOWS[protocol]
     frame = labelled()
     training = frame.loc[frame.arrival_ts < cutoff].reset_index(drop=True)
-    evaluation = frame.loc[frame.arrival_ts >= start]
-    if end:
-        evaluation = evaluation.loc[evaluation.arrival_ts < end]
-    evaluation = evaluation.reset_index(drop=True)
     WORK.mkdir(parents=True, exist_ok=True)
     start_clock = perf_counter()
     with threadpool_limits(limits=2):
@@ -74,7 +70,26 @@ def main():
         fit_seconds = perf_counter() - start_clock
         model.emergency_threshold = 0.12
         model.flag_threshold = 0.40
-        prediction, outputs, _, attribution = components(evaluation, model)
+    evaluate(protocol, cutoff, start, end, frame, training, model, fit_seconds)
+    if protocol == "matched":
+        evaluate(
+            "development_early",
+            cutoff,
+            "2026-08-21",
+            "2026-08-25",
+            frame,
+            training,
+            model,
+            fit_seconds,
+        )
+
+
+def evaluate(protocol, cutoff, start, end, frame, training, model, fit_seconds):
+    evaluation = frame.loc[frame.arrival_ts >= start]
+    if end:
+        evaluation = evaluation.loc[evaluation.arrival_ts < end]
+    evaluation = evaluation.reset_index(drop=True)
+    prediction, outputs, _, attribution = components(evaluation, model)
     prefix = "regression-" + protocol
     report = {
         "evaluated_at": datetime.now(timezone.utc).isoformat(),

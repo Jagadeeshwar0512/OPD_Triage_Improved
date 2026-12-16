@@ -1,0 +1,2164 @@
+{
+  "folds": [
+    {
+      "start": 18,
+      "end_exclusive": 21,
+      "train": 11846,
+      "predicted": 2487,
+      "epochs": 10,
+      "seconds": 54.023767600010615
+    },
+    {
+      "start": 21,
+      "end_exclusive": 23,
+      "train": 14333,
+      "predicted": 1589,
+      "epochs": 6,
+      "seconds": 52.5795286000066
+    },
+    {
+      "start": 23,
+      "end_exclusive": 27,
+      "train": 15922,
+      "predicted": 3248,
+      "epochs": 11,
+      "seconds": 50.093144899990875
+    }
+  ],
+  "shared_seconds": 191.83654959997511,
+  "reference": {
+    "primary_score": 0.82256,
+    "emergency_precision": 0.6304347826086957,
+    "emergency_recall": 0.863014,
+    "strict_recall": 0.7945205479452054,
+    "team_cost": 441.0,
+    "false_positives": 34,
+    "red_flag_micro_f1": 0.496454
+  },
+  "calibration_count": 1399,
+  "selection_count": 1849,
+  "base_average_precision": {
+    "LR": 0.7985955355344574,
+    "Cat": 0.676316793766806,
+    "XGB": 0.6429219638353111,
+    "LGB": 0.5773362086542475,
+    "CNN": 0.5529654359256608
+  },
+  "ablations": {
+    "stack LR+Cat": {
+      "raw": {
+        "average_precision": 0.8278238132685138,
+        "brier": 0.013752881735820038,
+        "reliability_mean_observed": [
+          [
+            3.174069280510443e-05,
+            0.0
+          ],
+          [
+            0.0001190806760141794,
+            0.0
+          ],
+          [
+            0.0002616645183323008,
+            0.0
+          ],
+          [
+            0.00045395632949370005,
+            0.0
+          ],
+          [
+            0.0007627507446806949,
+            0.010810810810810811
+          ],
+          [
+            0.0013126617450644454,
+            0.0
+          ],
+          [
+            0.0023661921465889467,
+            0.010810810810810811
+          ],
+          [
+            0.004906490115784611,
+            0.005405405405405406
+          ],
+          [
+            0.015883037699167595,
+            0.010810810810810811
+          ],
+          [
+            0.38412627492632917,
+            0.3567567567567568
+          ]
+        ]
+      },
+      "calibrated": {
+        "average_precision": 0.8278238132685138,
+        "brier": 0.013771316517746358,
+        "reliability_mean_observed": [
+          [
+            6.129125713859468e-06,
+            0.0
+          ],
+          [
+            2.7790485390167577e-05,
+            0.0
+          ],
+          [
+            6.90869765683492e-05,
+            0.0
+          ],
+          [
+            0.00013078320039874668,
+            0.0
+          ],
+          [
+            0.00023909874141757,
+            0.010810810810810811
+          ],
+          [
+            0.0004493042771377523,
+            0.0
+          ],
+          [
+            0.0008919774779086951,
+            0.010810810810810811
+          ],
+          [
+            0.0020901098327952205,
+            0.005405405405405406
+          ],
+          [
+            0.008333680417921152,
+            0.010810810810810811
+          ],
+          [
+            0.3725987665519251,
+            0.3567567567567568
+          ]
+        ]
+      },
+      "grid": [
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.025,
+          "flag": 0.3,
+          "primary_score": 0.822196,
+          "emergency_precision": 0.36904761904761907,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 487.0,
+          "false_positives": 106,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.05,
+          "flag": 0.3,
+          "primary_score": 0.831088,
+          "emergency_precision": 0.4305555555555556,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 452.0,
+          "false_positives": 82,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.1,
+          "flag": 0.3,
+          "primary_score": 0.834744,
+          "emergency_precision": 0.5083333333333333,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 428.0,
+          "false_positives": 59,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.15,
+          "flag": 0.3,
+          "primary_score": 0.834206,
+          "emergency_precision": 0.5660377358490566,
+          "emergency_recall": 0.890411,
+          "strict_recall": 0.821917808219178,
+          "team_cost": 421.0,
+          "false_positives": 46,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.25,
+          "flag": 0.3,
+          "primary_score": 0.831001,
+          "emergency_precision": 0.6082474226804123,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 425.0,
+          "false_positives": 38,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.4,
+          "flag": 0.3,
+          "primary_score": 0.833076,
+          "emergency_precision": 0.6483516483516484,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 417.0,
+          "false_positives": 32,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.6,
+          "flag": 0.3,
+          "primary_score": 0.833693,
+          "emergency_precision": 0.7023809523809523,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 416.0,
+          "false_positives": 25,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.025,
+          "flag": 0.4,
+          "primary_score": 0.819787,
+          "emergency_precision": 0.36904761904761907,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 487.0,
+          "false_positives": 106,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.05,
+          "flag": 0.4,
+          "primary_score": 0.828678,
+          "emergency_precision": 0.4305555555555556,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 452.0,
+          "false_positives": 82,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.1,
+          "flag": 0.4,
+          "primary_score": 0.832335,
+          "emergency_precision": 0.5083333333333333,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 428.0,
+          "false_positives": 59,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.15,
+          "flag": 0.4,
+          "primary_score": 0.832446,
+          "emergency_precision": 0.5714285714285714,
+          "emergency_recall": 0.890411,
+          "strict_recall": 0.821917808219178,
+          "team_cost": 418.0,
+          "false_positives": 45,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.25,
+          "flag": 0.4,
+          "primary_score": 0.829241,
+          "emergency_precision": 0.6145833333333334,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 422.0,
+          "false_positives": 37,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.4,
+          "flag": 0.4,
+          "primary_score": 0.831589,
+          "emergency_precision": 0.6629213483146067,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 413.0,
+          "false_positives": 30,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.6,
+          "flag": 0.4,
+          "primary_score": 0.832206,
+          "emergency_precision": 0.7195121951219512,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 412.0,
+          "false_positives": 23,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.025,
+          "flag": 0.55,
+          "primary_score": 0.821612,
+          "emergency_precision": 0.36904761904761907,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 487.0,
+          "false_positives": 106,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.05,
+          "flag": 0.55,
+          "primary_score": 0.830503,
+          "emergency_precision": 0.4305555555555556,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 452.0,
+          "false_positives": 82,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.1,
+          "flag": 0.55,
+          "primary_score": 0.83416,
+          "emergency_precision": 0.5083333333333333,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 428.0,
+          "false_positives": 59,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.15,
+          "flag": 0.55,
+          "primary_score": 0.834271,
+          "emergency_precision": 0.5714285714285714,
+          "emergency_recall": 0.890411,
+          "strict_recall": 0.821917808219178,
+          "team_cost": 418.0,
+          "false_positives": 45,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.25,
+          "flag": 0.55,
+          "primary_score": 0.83134,
+          "emergency_precision": 0.6210526315789474,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 421.0,
+          "false_positives": 36,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.4,
+          "flag": 0.55,
+          "primary_score": 0.833688,
+          "emergency_precision": 0.6704545454545454,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 412.0,
+          "false_positives": 29,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat",
+          "threshold": 0.6,
+          "flag": 0.55,
+          "primary_score": 0.834305,
+          "emergency_precision": 0.7283950617283951,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 411.0,
+          "false_positives": 22,
+          "red_flag_micro_f1": 0.514706
+        }
+      ]
+    },
+    "stack LR+Cat+XGB": {
+      "raw": {
+        "average_precision": 0.8260598416692285,
+        "brier": 0.013771915496400246,
+        "reliability_mean_observed": [
+          [
+            2.993860238069816e-05,
+            0.0
+          ],
+          [
+            0.00011448708984470208,
+            0.0
+          ],
+          [
+            0.00024839524386996794,
+            0.0
+          ],
+          [
+            0.0004465467388587345,
+            0.0
+          ],
+          [
+            0.0007564090894294834,
+            0.010810810810810811
+          ],
+          [
+            0.0012764794435040242,
+            0.005434782608695652
+          ],
+          [
+            0.0023214928506174633,
+            0.005405405405405406
+          ],
+          [
+            0.0048777772412417755,
+            0.005405405405405406
+          ],
+          [
+            0.0153816230304151,
+            0.010810810810810811
+          ],
+          [
+            0.38425775766757464,
+            0.3567567567567568
+          ]
+        ]
+      },
+      "calibrated": {
+        "average_precision": 0.8260598416692285,
+        "brier": 0.013800193187057937,
+        "reliability_mean_observed": [
+          [
+            5.521454984671798e-06,
+            0.0
+          ],
+          [
+            2.569397498726368e-05,
+            0.0
+          ],
+          [
+            6.312048052425379e-05,
+            0.0
+          ],
+          [
+            0.0001248178806479947,
+            0.0
+          ],
+          [
+            0.00023073207471393817,
+            0.010810810810810811
+          ],
+          [
+            0.0004247348357511773,
+            0.005434782608695652
+          ],
+          [
+            0.000853878100111667,
+            0.005405405405405406
+          ],
+          [
+            0.0020385132128356433,
+            0.005405405405405406
+          ],
+          [
+            0.007907332944729837,
+            0.010810810810810811
+          ],
+          [
+            0.372430226108258,
+            0.3567567567567568
+          ]
+        ]
+      },
+      "grid": [
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.025,
+          "flag": 0.3,
+          "primary_score": 0.82296,
+          "emergency_precision": 0.37349397590361444,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 484.0,
+          "false_positives": 104,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.05,
+          "flag": 0.3,
+          "primary_score": 0.823962,
+          "emergency_precision": 0.42657342657342656,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 472.0,
+          "false_positives": 82,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.1,
+          "flag": 0.3,
+          "primary_score": 0.835508,
+          "emergency_precision": 0.5169491525423728,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 425.0,
+          "false_positives": 57,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.15,
+          "flag": 0.3,
+          "primary_score": 0.833499,
+          "emergency_precision": 0.5607476635514018,
+          "emergency_recall": 0.890411,
+          "strict_recall": 0.821917808219178,
+          "team_cost": 424.0,
+          "false_positives": 47,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.25,
+          "flag": 0.3,
+          "primary_score": 0.831707,
+          "emergency_precision": 0.6145833333333334,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 422.0,
+          "false_positives": 37,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.4,
+          "flag": 0.3,
+          "primary_score": 0.833623,
+          "emergency_precision": 0.6629213483146067,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 415.0,
+          "false_positives": 30,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.6,
+          "flag": 0.3,
+          "primary_score": 0.833693,
+          "emergency_precision": 0.7023809523809523,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 416.0,
+          "false_positives": 25,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.025,
+          "flag": 0.4,
+          "primary_score": 0.82055,
+          "emergency_precision": 0.37349397590361444,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 484.0,
+          "false_positives": 104,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.05,
+          "flag": 0.4,
+          "primary_score": 0.821552,
+          "emergency_precision": 0.42657342657342656,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 472.0,
+          "false_positives": 82,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.1,
+          "flag": 0.4,
+          "primary_score": 0.833098,
+          "emergency_precision": 0.5169491525423728,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 425.0,
+          "false_positives": 57,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.15,
+          "flag": 0.4,
+          "primary_score": 0.831739,
+          "emergency_precision": 0.5660377358490566,
+          "emergency_recall": 0.890411,
+          "strict_recall": 0.821917808219178,
+          "team_cost": 421.0,
+          "false_positives": 46,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.25,
+          "flag": 0.4,
+          "primary_score": 0.829947,
+          "emergency_precision": 0.6210526315789474,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 419.0,
+          "false_positives": 36,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.4,
+          "flag": 0.4,
+          "primary_score": 0.832137,
+          "emergency_precision": 0.6781609195402298,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 411.0,
+          "false_positives": 28,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.6,
+          "flag": 0.4,
+          "primary_score": 0.832206,
+          "emergency_precision": 0.7195121951219512,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 412.0,
+          "false_positives": 23,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.025,
+          "flag": 0.55,
+          "primary_score": 0.822376,
+          "emergency_precision": 0.37349397590361444,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 484.0,
+          "false_positives": 104,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.05,
+          "flag": 0.55,
+          "primary_score": 0.823377,
+          "emergency_precision": 0.42657342657342656,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 472.0,
+          "false_positives": 82,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.1,
+          "flag": 0.55,
+          "primary_score": 0.834924,
+          "emergency_precision": 0.5169491525423728,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 425.0,
+          "false_positives": 57,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.15,
+          "flag": 0.55,
+          "primary_score": 0.833565,
+          "emergency_precision": 0.5660377358490566,
+          "emergency_recall": 0.890411,
+          "strict_recall": 0.821917808219178,
+          "team_cost": 421.0,
+          "false_positives": 46,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.25,
+          "flag": 0.55,
+          "primary_score": 0.832046,
+          "emergency_precision": 0.6276595744680851,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 418.0,
+          "false_positives": 35,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.4,
+          "flag": 0.55,
+          "primary_score": 0.834236,
+          "emergency_precision": 0.686046511627907,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 410.0,
+          "false_positives": 27,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB",
+          "threshold": 0.6,
+          "flag": 0.55,
+          "primary_score": 0.834305,
+          "emergency_precision": 0.7283950617283951,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 411.0,
+          "false_positives": 22,
+          "red_flag_micro_f1": 0.514706
+        }
+      ]
+    },
+    "stack LR+Cat+CNN": {
+      "raw": {
+        "average_precision": 0.8259215162376637,
+        "brier": 0.013647346429215274,
+        "reliability_mean_observed": [
+          [
+            3.356578788247508e-05,
+            0.0
+          ],
+          [
+            0.00012786401690809647,
+            0.0
+          ],
+          [
+            0.00028050317356493535,
+            0.0
+          ],
+          [
+            0.0004970454201711563,
+            0.0
+          ],
+          [
+            0.0008305290700836471,
+            0.005405405405405406
+          ],
+          [
+            0.0014673565593607042,
+            0.005434782608695652
+          ],
+          [
+            0.002546662037819728,
+            0.010810810810810811
+          ],
+          [
+            0.005165881252115689,
+            0.005405405405405406
+          ],
+          [
+            0.016194580733292354,
+            0.016216216216216217
+          ],
+          [
+            0.3742398399282767,
+            0.35135135135135137
+          ]
+        ]
+      },
+      "calibrated": {
+        "average_precision": 0.8259215162376637,
+        "brier": 0.0136891658237867,
+        "reliability_mean_observed": [
+          [
+            8.112037193589047e-06,
+            0.0
+          ],
+          [
+            3.680070018756189e-05,
+            0.0
+          ],
+          [
+            9.002258863289542e-05,
+            0.0
+          ],
+          [
+            0.00017326445789161353,
+            0.0
+          ],
+          [
+            0.00031173500015232455,
+            0.005405405405405406
+          ],
+          [
+            0.0005985514403894712,
+            0.005434782608695652
+          ],
+          [
+            0.0011264603239521792,
+            0.010810810810810811
+          ],
+          [
+            0.00253948781253809,
+            0.005405405405405406
+          ],
+          [
+            0.009549772848101592,
+            0.016216216216216217
+          ],
+          [
+            0.3678660409726745,
+            0.35135135135135137
+          ]
+        ]
+      },
+      "grid": [
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.025,
+          "flag": 0.3,
+          "primary_score": 0.817467,
+          "emergency_precision": 0.35428571428571426,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 507.0,
+          "false_positives": 113,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.05,
+          "flag": 0.3,
+          "primary_score": 0.83005,
+          "emergency_precision": 0.4189189189189189,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 456.0,
+          "false_positives": 86,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.1,
+          "flag": 0.3,
+          "primary_score": 0.821746,
+          "emergency_precision": 0.5086206896551724,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 463.0,
+          "false_positives": 57,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.15,
+          "flag": 0.3,
+          "primary_score": 0.82561,
+          "emergency_precision": 0.5462962962962963,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 447.0,
+          "false_positives": 49,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.25,
+          "flag": 0.3,
+          "primary_score": 0.831001,
+          "emergency_precision": 0.6082474226804123,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 425.0,
+          "false_positives": 38,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.4,
+          "flag": 0.3,
+          "primary_score": 0.832916,
+          "emergency_precision": 0.6555555555555556,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 418.0,
+          "false_positives": 31,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.6,
+          "flag": 0.3,
+          "primary_score": 0.833693,
+          "emergency_precision": 0.7023809523809523,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 416.0,
+          "false_positives": 25,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.025,
+          "flag": 0.4,
+          "primary_score": 0.815057,
+          "emergency_precision": 0.35428571428571426,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 507.0,
+          "false_positives": 113,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.05,
+          "flag": 0.4,
+          "primary_score": 0.827641,
+          "emergency_precision": 0.4189189189189189,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 456.0,
+          "false_positives": 86,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.1,
+          "flag": 0.4,
+          "primary_score": 0.819986,
+          "emergency_precision": 0.5130434782608696,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 460.0,
+          "false_positives": 56,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.15,
+          "flag": 0.4,
+          "primary_score": 0.82385,
+          "emergency_precision": 0.5514018691588785,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 444.0,
+          "false_positives": 48,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.25,
+          "flag": 0.4,
+          "primary_score": 0.829241,
+          "emergency_precision": 0.6145833333333334,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 422.0,
+          "false_positives": 37,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.4,
+          "flag": 0.4,
+          "primary_score": 0.831156,
+          "emergency_precision": 0.6629213483146067,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 415.0,
+          "false_positives": 30,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.6,
+          "flag": 0.4,
+          "primary_score": 0.832206,
+          "emergency_precision": 0.7195121951219512,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 412.0,
+          "false_positives": 23,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.025,
+          "flag": 0.55,
+          "primary_score": 0.816882,
+          "emergency_precision": 0.35428571428571426,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 507.0,
+          "false_positives": 113,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.05,
+          "flag": 0.55,
+          "primary_score": 0.829466,
+          "emergency_precision": 0.4189189189189189,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 456.0,
+          "false_positives": 86,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.1,
+          "flag": 0.55,
+          "primary_score": 0.821811,
+          "emergency_precision": 0.5130434782608696,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 460.0,
+          "false_positives": 56,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.15,
+          "flag": 0.55,
+          "primary_score": 0.825948,
+          "emergency_precision": 0.5566037735849056,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 443.0,
+          "false_positives": 47,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.25,
+          "flag": 0.55,
+          "primary_score": 0.83134,
+          "emergency_precision": 0.6210526315789474,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 421.0,
+          "false_positives": 36,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.4,
+          "flag": 0.55,
+          "primary_score": 0.833255,
+          "emergency_precision": 0.6704545454545454,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 414.0,
+          "false_positives": 29,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+CNN",
+          "threshold": 0.6,
+          "flag": 0.55,
+          "primary_score": 0.834305,
+          "emergency_precision": 0.7283950617283951,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 411.0,
+          "false_positives": 22,
+          "red_flag_micro_f1": 0.514706
+        }
+      ]
+    },
+    "stack LR+Cat+XGB+LGB+CNN": {
+      "raw": {
+        "average_precision": 0.8226961521053915,
+        "brier": 0.013636292300162991,
+        "reliability_mean_observed": [
+          [
+            3.161836901668459e-05,
+            0.0
+          ],
+          [
+            0.0001215793208273438,
+            0.0
+          ],
+          [
+            0.0002694100434126766,
+            0.0
+          ],
+          [
+            0.0004849131102260806,
+            0.0
+          ],
+          [
+            0.0008283822031267239,
+            0.005405405405405406
+          ],
+          [
+            0.001417093669414983,
+            0.010869565217391304
+          ],
+          [
+            0.0024764501888950518,
+            0.005405405405405406
+          ],
+          [
+            0.0051768999037833646,
+            0.005405405405405406
+          ],
+          [
+            0.01584705744277648,
+            0.016216216216216217
+          ],
+          [
+            0.3769557903533188,
+            0.35135135135135137
+          ]
+        ]
+      },
+      "calibrated": {
+        "average_precision": 0.8226961521053915,
+        "brier": 0.013687781107664835,
+        "reliability_mean_observed": [
+          [
+            6.617690003631688e-06,
+            0.0
+          ],
+          [
+            3.087893762228269e-05,
+            0.0
+          ],
+          [
+            7.738300191712857e-05,
+            0.0
+          ],
+          [
+            0.00015293033605231894,
+            0.0
+          ],
+          [
+            0.00028445049599843823,
+            0.005405405405405406
+          ],
+          [
+            0.0005306458068721009,
+            0.010869565217391304
+          ],
+          [
+            0.0010151176096981926,
+            0.005405405405405406
+          ],
+          [
+            0.002397442994335293,
+            0.005405405405405406
+          ],
+          [
+            0.008927904863108049,
+            0.016216216216216217
+          ],
+          [
+            0.3714388874647185,
+            0.35135135135135137
+          ]
+        ]
+      },
+      "grid": [
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.025,
+          "flag": 0.3,
+          "primary_score": 0.818288,
+          "emergency_precision": 0.3583815028901734,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 504.0,
+          "false_positives": 111,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.05,
+          "flag": 0.3,
+          "primary_score": 0.825375,
+          "emergency_precision": 0.4295774647887324,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 466.0,
+          "false_positives": 81,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.1,
+          "flag": 0.3,
+          "primary_score": 0.821746,
+          "emergency_precision": 0.5086206896551724,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 463.0,
+          "false_positives": 57,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.15,
+          "flag": 0.3,
+          "primary_score": 0.824903,
+          "emergency_precision": 0.5412844036697247,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 450.0,
+          "false_positives": 50,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.25,
+          "flag": 0.3,
+          "primary_score": 0.831001,
+          "emergency_precision": 0.6082474226804123,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 425.0,
+          "false_positives": 38,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.4,
+          "flag": 0.3,
+          "primary_score": 0.832916,
+          "emergency_precision": 0.6555555555555556,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 418.0,
+          "false_positives": 31,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.6,
+          "flag": 0.3,
+          "primary_score": 0.833693,
+          "emergency_precision": 0.7023809523809523,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 416.0,
+          "false_positives": 25,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.025,
+          "flag": 0.4,
+          "primary_score": 0.815878,
+          "emergency_precision": 0.3583815028901734,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 504.0,
+          "false_positives": 111,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.05,
+          "flag": 0.4,
+          "primary_score": 0.822965,
+          "emergency_precision": 0.4295774647887324,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 466.0,
+          "false_positives": 81,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.1,
+          "flag": 0.4,
+          "primary_score": 0.819986,
+          "emergency_precision": 0.5130434782608696,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 460.0,
+          "false_positives": 56,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.15,
+          "flag": 0.4,
+          "primary_score": 0.823143,
+          "emergency_precision": 0.5462962962962963,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 447.0,
+          "false_positives": 49,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.25,
+          "flag": 0.4,
+          "primary_score": 0.829241,
+          "emergency_precision": 0.6145833333333334,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 422.0,
+          "false_positives": 37,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.4,
+          "flag": 0.4,
+          "primary_score": 0.831156,
+          "emergency_precision": 0.6629213483146067,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 415.0,
+          "false_positives": 30,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.6,
+          "flag": 0.4,
+          "primary_score": 0.832206,
+          "emergency_precision": 0.7195121951219512,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 412.0,
+          "false_positives": 23,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.025,
+          "flag": 0.55,
+          "primary_score": 0.817703,
+          "emergency_precision": 0.3583815028901734,
+          "emergency_recall": 0.917808,
+          "strict_recall": 0.8493150684931506,
+          "team_cost": 504.0,
+          "false_positives": 111,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.05,
+          "flag": 0.55,
+          "primary_score": 0.824791,
+          "emergency_precision": 0.4295774647887324,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 466.0,
+          "false_positives": 81,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.1,
+          "flag": 0.55,
+          "primary_score": 0.821811,
+          "emergency_precision": 0.5130434782608696,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 460.0,
+          "false_positives": 56,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.15,
+          "flag": 0.55,
+          "primary_score": 0.824968,
+          "emergency_precision": 0.5462962962962963,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 447.0,
+          "false_positives": 49,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.25,
+          "flag": 0.55,
+          "primary_score": 0.83134,
+          "emergency_precision": 0.6210526315789474,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 421.0,
+          "false_positives": 36,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.4,
+          "flag": 0.55,
+          "primary_score": 0.833255,
+          "emergency_precision": 0.6704545454545454,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 414.0,
+          "false_positives": 29,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "stack LR+Cat+XGB+LGB+CNN",
+          "threshold": 0.6,
+          "flag": 0.55,
+          "primary_score": 0.834305,
+          "emergency_precision": 0.7283950617283951,
+          "emergency_recall": 0.876712,
+          "strict_recall": 0.8082191780821918,
+          "team_cost": 411.0,
+          "false_positives": 22,
+          "red_flag_micro_f1": 0.514706
+        }
+      ]
+    },
+    "weighted LR+Cat+CNN": {
+      "raw": {
+        "average_precision": 0.7822932076711389,
+        "brier": 0.018980822053629783,
+        "reliability_mean_observed": [
+          [
+            0.0007256869071337562,
+            0.0
+          ],
+          [
+            0.0015358955082717973,
+            0.005405405405405406
+          ],
+          [
+            0.002352624014451615,
+            0.0
+          ],
+          [
+            0.003486121669205282,
+            0.005405405405405406
+          ],
+          [
+            0.0052986815126603104,
+            0.0
+          ],
+          [
+            0.00920066819015638,
+            0.0
+          ],
+          [
+            0.01815878126176018,
+            0.021621621621621623
+          ],
+          [
+            0.046098495512106784,
+            0.005405405405405406
+          ],
+          [
+            0.1325011915435662,
+            0.021621621621621623
+          ],
+          [
+            0.40709001577700815,
+            0.33513513513513515
+          ]
+        ]
+      },
+      "calibrated": {
+        "average_precision": 0.7822932076711389,
+        "brier": 0.015323703038238622,
+        "reliability_mean_observed": [
+          [
+            1.3825972530407983e-07,
+            0.0
+          ],
+          [
+            6.455893552454619e-07,
+            0.005405405405405406
+          ],
+          [
+            1.6597628289592074e-06,
+            0.0
+          ],
+          [
+            4.048717438180219e-06,
+            0.005405405405405406
+          ],
+          [
+            1.0514661262975322e-05,
+            0.0
+          ],
+          [
+            3.747411686517542e-05,
+            0.0
+          ],
+          [
+            0.00018106320890419995,
+            0.021621621621621623
+          ],
+          [
+            0.0016683818311861902,
+            0.005405405405405406
+          ],
+          [
+            0.022267543431645356,
+            0.021621621621621623
+          ],
+          [
+            0.3477665799113017,
+            0.33513513513513515
+          ]
+        ]
+      },
+      "grid": [
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.025,
+          "flag": 0.3,
+          "primary_score": 0.798436,
+          "emergency_precision": 0.2570281124497992,
+          "emergency_recall": 0.945205,
+          "strict_recall": 0.8767123287671232,
+          "team_cost": 602.0,
+          "false_positives": 185,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.05,
+          "flag": 0.3,
+          "primary_score": 0.814574,
+          "emergency_precision": 0.32142857142857145,
+          "emergency_recall": 0.931507,
+          "strict_recall": 0.863013698630137,
+          "team_cost": 528.0,
+          "false_positives": 133,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.1,
+          "flag": 0.3,
+          "primary_score": 0.828201,
+          "emergency_precision": 0.4485294117647059,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 454.0,
+          "false_positives": 75,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.15,
+          "flag": 0.3,
+          "primary_score": 0.841606,
+          "emergency_precision": 0.5754716981132075,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 400.0,
+          "false_positives": 45,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.25,
+          "flag": 0.3,
+          "primary_score": 0.826223,
+          "emergency_precision": 0.651685393258427,
+          "emergency_recall": 0.863014,
+          "strict_recall": 0.7945205479452054,
+          "team_cost": 436.0,
+          "false_positives": 31,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.4,
+          "flag": 0.3,
+          "primary_score": 0.826567,
+          "emergency_precision": 0.6987951807228916,
+          "emergency_recall": 0.863014,
+          "strict_recall": 0.7945205479452054,
+          "team_cost": 436.0,
+          "false_positives": 25,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.6,
+          "flag": 0.3,
+          "primary_score": 0.826567,
+          "emergency_precision": 0.6987951807228916,
+          "emergency_recall": 0.863014,
+          "strict_recall": 0.7945205479452054,
+          "team_cost": 436.0,
+          "false_positives": 25,
+          "red_flag_micro_f1": 0.520548
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.025,
+          "flag": 0.4,
+          "primary_score": 0.7963,
+          "emergency_precision": 0.25806451612903225,
+          "emergency_recall": 0.945205,
+          "strict_recall": 0.8767123287671232,
+          "team_cost": 601.0,
+          "false_positives": 184,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.05,
+          "flag": 0.4,
+          "primary_score": 0.812438,
+          "emergency_precision": 0.3230769230769231,
+          "emergency_recall": 0.931507,
+          "strict_recall": 0.863013698630137,
+          "team_cost": 527.0,
+          "false_positives": 132,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.1,
+          "flag": 0.4,
+          "primary_score": 0.826065,
+          "emergency_precision": 0.45185185185185184,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 453.0,
+          "false_positives": 74,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.15,
+          "flag": 0.4,
+          "primary_score": 0.840119,
+          "emergency_precision": 0.5865384615384616,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 396.0,
+          "false_positives": 43,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.25,
+          "flag": 0.4,
+          "primary_score": 0.824737,
+          "emergency_precision": 0.6666666666666666,
+          "emergency_recall": 0.863014,
+          "strict_recall": 0.7945205479452054,
+          "team_cost": 432.0,
+          "false_positives": 29,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.4,
+          "flag": 0.4,
+          "primary_score": 0.82508,
+          "emergency_precision": 0.7160493827160493,
+          "emergency_recall": 0.863014,
+          "strict_recall": 0.7945205479452054,
+          "team_cost": 432.0,
+          "false_positives": 23,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.6,
+          "flag": 0.4,
+          "primary_score": 0.82508,
+          "emergency_precision": 0.7160493827160493,
+          "emergency_recall": 0.863014,
+          "strict_recall": 0.7945205479452054,
+          "team_cost": 432.0,
+          "false_positives": 23,
+          "red_flag_micro_f1": 0.496454
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.025,
+          "flag": 0.55,
+          "primary_score": 0.798125,
+          "emergency_precision": 0.25806451612903225,
+          "emergency_recall": 0.945205,
+          "strict_recall": 0.8767123287671232,
+          "team_cost": 601.0,
+          "false_positives": 184,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.05,
+          "flag": 0.55,
+          "primary_score": 0.814263,
+          "emergency_precision": 0.3230769230769231,
+          "emergency_recall": 0.931507,
+          "strict_recall": 0.863013698630137,
+          "team_cost": 527.0,
+          "false_positives": 132,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.1,
+          "flag": 0.55,
+          "primary_score": 0.82789,
+          "emergency_precision": 0.45185185185185184,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 453.0,
+          "false_positives": 74,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.15,
+          "flag": 0.55,
+          "primary_score": 0.842218,
+          "emergency_precision": 0.5922330097087378,
+          "emergency_recall": 0.90411,
+          "strict_recall": 0.8356164383561644,
+          "team_cost": 395.0,
+          "false_positives": 42,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.25,
+          "flag": 0.55,
+          "primary_score": 0.826836,
+          "emergency_precision": 0.6744186046511628,
+          "emergency_recall": 0.863014,
+          "strict_recall": 0.7945205479452054,
+          "team_cost": 431.0,
+          "false_positives": 28,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.4,
+          "flag": 0.55,
+          "primary_score": 0.827179,
+          "emergency_precision": 0.725,
+          "emergency_recall": 0.863014,
+          "strict_recall": 0.7945205479452054,
+          "team_cost": 431.0,
+          "false_positives": 22,
+          "red_flag_micro_f1": 0.514706
+        },
+        {
+          "name": "weighted LR+Cat+CNN",
+          "threshold": 0.6,
+          "flag": 0.55,
+          "primary_score": 0.827179,
+          "emergency_precision": 0.725,
+          "emergency_recall": 0.863014,
+          "strict_recall": 0.7945205479452054,
+          "team_cost": 431.0,
+          "false_positives": 22,
+          "red_flag_micro_f1": 0.514706
+        }
+      ]
+    }
+  },
+  "selected": {
+    "name": "weighted LR+Cat+CNN",
+    "threshold": 0.15,
+    "flag": 0.55,
+    "primary_score": 0.842218,
+    "emergency_precision": 0.5922330097087378,
+    "emergency_recall": 0.90411,
+    "strict_recall": 0.8356164383561644,
+    "team_cost": 395.0,
+    "false_positives": 42,
+    "red_flag_micro_f1": 0.514706
+  },
+  "development_guard_passed": true,
+  "selection_wall_seconds_including_uncached_fits": 27.002401900012046,
+  "final_fold_seconds": 82.08699940002407,
+  "final_cnn_epochs": 11,
+  "peak_working_set": 1681207296,
+  "peak_cuda_bytes": 228896768,
+  "baseline_audit": {
+    "false_positive_sources": {
+      "binary": 16,
+      "red_flag+binary": 1,
+      "red_flag": 4,
+      "mandatory_vital": 10,
+      "deterministic_complaint": 5,
+      "level+red_flag+binary": 1
+    },
+    "deterministic_false_positive_rules": {
+      "Critical oxygen saturation": 6,
+      "Oxygen saturation below 92%": 6,
+      "Age-specific high pulse": 4,
+      "RF_CHEST_PAIN_CARDIAC": 5
+    }
+  },
+  "shared_holdout_fit_seconds": 274.02722489999724,
+  "production_sha256": "afd3e9803936dc801c8febfa0e6d2ad0e7bc7288eb01c8ac82187be7022933bf",
+  "evaluator_sha256": "f7cace2866c4a96ea2b51bb81ed4c149df780eb99d23dea78d30d1341ce33532",
+  "visit_ids_sha256": "2b3dacaf30687c0e255166c49c48bfb504afdce3478036152b31ccd885c0d6ef",
+  "training_count": 19170,
+  "LR": {
+    "primary_score": 0.866704,
+    "primary_score_range": "[-0.6, 1.0], higher is better",
+    "emergency_recall": 0.905882,
+    "n_true_emergencies": 85,
+    "n_missed_emergencies": 8,
+    "normalised_safety_score": 0.866939,
+    "team_cost": 439.5,
+    "reference_cost_all_level4": 3303.0,
+    "mean_cost_per_case": 0.192341,
+    "department_accuracy": 0.967593,
+    "red_flag_micro_f1": 0.686047,
+    "red_flag_precision": 0.808219,
+    "red_flag_recall": 0.59596,
+    "exact_level_accuracy_non_abstained": 0.95,
+    "n_scored": 2285,
+    "n_missing_predictions": 0,
+    "missing_prediction_examples": [],
+    "n_abstain": 125,
+    "n_abstain_on_unassessable": 43,
+    "n_unassessable_in_truth": 43,
+    "n_under_triage_non_emergency": 24,
+    "n_over_triage": 74,
+    "cost_breakdown": {
+      "missed_emergencies": 160.0,
+      "under_triage_non_emergency": 50.0,
+      "over_triage": 111.0,
+      "abstain": 118.5
+    },
+    "confusion_true_by_pred": {
+      "1": {
+        "1": 7,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "ABSTAIN": 0
+      },
+      "2": {
+        "1": 0,
+        "2": 63,
+        "3": 4,
+        "4": 1,
+        "5": 3,
+        "ABSTAIN": 5
+      },
+      "3": {
+        "1": 1,
+        "2": 15,
+        "3": 386,
+        "4": 13,
+        "5": 1,
+        "ABSTAIN": 23
+      },
+      "4": {
+        "1": 4,
+        "2": 10,
+        "3": 24,
+        "4": 935,
+        "5": 10,
+        "ABSTAIN": 53
+      },
+      "5": {
+        "1": 1,
+        "2": 6,
+        "3": 3,
+        "4": 10,
+        "5": 661,
+        "ABSTAIN": 44
+      }
+    },
+    "weights": {
+      "safety": 0.6,
+      "emergency_recall": 0.2,
+      "department_accuracy": 0.1,
+      "red_flag_f1": 0.1
+    },
+    "emergency_precision": 0.6605504587155964,
+    "abstention_rate": 0.05470459518599562,
+    "exact_accuracy_all": 0.8980306345733041,
+    "false_positives": 37,
+    "binary_false_negatives": 13,
+    "strict_recall": 0.8470588235294118,
+    "emergency_f1": 0.7422680412371134,
+    "strict_counts": {
+      "tn": 2163,
+      "fp": 37,
+      "fn": 13,
+      "tp": 72,
+      "precision": 0.6605504587155964,
+      "recall": 0.8470588235294118,
+      "f1": 0.7422680412371134
+    },
+    "fp_sources": {
+      "binary": 16,
+      "flags+binary": 1,
+      "flags": 4,
+      "rules": 15,
+      "level+flags+binary": 1
+    },
+    "missed_by_predicted_level": {
+      "3": 4,
+      "5": 3,
+      "4": 1
+    },
+    "cpu_batch_ms_per_visit": 0.8179833260425967,
+    "policy_average_precision_non_abstained": 0.7343218696981891
+  },
+  "hybrid": {
+    "primary_score": 0.85348,
+    "primary_score_range": "[-0.6, 1.0], higher is better",
+    "emergency_recall": 0.882353,
+    "n_true_emergencies": 85,
+    "n_missed_emergencies": 10,
+    "normalised_safety_score": 0.857251,
+    "team_cost": 471.5,
+    "reference_cost_all_level4": 3303.0,
+    "mean_cost_per_case": 0.206346,
+    "department_accuracy": 0.968056,
+    "red_flag_micro_f1": 0.658537,
+    "red_flag_precision": 0.830769,
+    "red_flag_recall": 0.545455,
+    "exact_level_accuracy_non_abstained": 0.95,
+    "n_scored": 2285,
+    "n_missing_predictions": 0,
+    "missing_prediction_examples": [],
+    "n_abstain": 125,
+    "n_abstain_on_unassessable": 43,
+    "n_unassessable_in_truth": 43,
+    "n_under_triage_non_emergency": 24,
+    "n_over_triage": 72,
+    "cost_breakdown": {
+      "missed_emergencies": 200.0,
+      "under_triage_non_emergency": 50.0,
+      "over_triage": 103.0,
+      "abstain": 118.5
+    },
+    "confusion_true_by_pred": {
+      "1": {
+        "1": 7,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "ABSTAIN": 0
+      },
+      "2": {
+        "1": 0,
+        "2": 61,
+        "3": 5,
+        "4": 2,
+        "5": 3,
+        "ABSTAIN": 5
+      },
+      "3": {
+        "1": 1,
+        "2": 16,
+        "3": 385,
+        "4": 13,
+        "5": 1,
+        "ABSTAIN": 23
+      },
+      "4": {
+        "1": 4,
+        "2": 8,
+        "3": 25,
+        "4": 936,
+        "5": 10,
+        "ABSTAIN": 53
+      },
+      "5": {
+        "1": 1,
+        "2": 4,
+        "3": 3,
+        "4": 10,
+        "5": 663,
+        "ABSTAIN": 44
+      }
+    },
+    "weights": {
+      "safety": 0.6,
+      "emergency_recall": 0.2,
+      "department_accuracy": 0.1,
+      "red_flag_f1": 0.1
+    },
+    "emergency_precision": 0.6730769230769231,
+    "abstention_rate": 0.05470459518599562,
+    "exact_accuracy_all": 0.8980306345733041,
+    "false_positives": 34,
+    "binary_false_negatives": 15,
+    "strict_recall": 0.8235294117647058,
+    "emergency_f1": 0.7407407407407407,
+    "strict_counts": {
+      "tn": 2166,
+      "fp": 34,
+      "fn": 15,
+      "tp": 70,
+      "precision": 0.6730769230769231,
+      "recall": 0.8235294117647058,
+      "f1": 0.7407407407407407
+    },
+    "fp_sources": {
+      "binary": 15,
+      "flags+binary": 1,
+      "flags": 2,
+      "rules": 15,
+      "level+binary": 1
+    },
+    "missed_by_predicted_level": {
+      "3": 5,
+      "4": 2,
+      "5": 3
+    },
+    "cpu_batch_ms_per_visit": 1.3919609190470232,
+    "policy_average_precision_non_abstained": 0.7059672810835173,
+    "cuda_cnn_batch_ms_per_visit": 1.9667783369721856
+  },
+  "binary_only": {
+    "LR": {
+      "average_precision": 0.8622420198616203,
+      "brier": 0.011514603469627824,
+      "reliability_mean_observed": [
+        [
+          5.149151534918077e-06,
+          0.0
+        ],
+        [
+          1.860901178221364e-05,
+          0.0043859649122807015
+        ],
+        [
+          4.3591866737551566e-05,
+          0.0
+        ],
+        [
+          8.215576682374067e-05,
+          0.0
+        ],
+        [
+          0.00015387340946956636,
+          0.0
+        ],
+        [
+          0.00028430511697803825,
+          0.0043859649122807015
+        ],
+        [
+          0.000563121523713559,
+          0.0
+        ],
+        [
+          0.0013034637834046924,
+          0.013100436681222707
+        ],
+        [
+          0.0048602972072182005,
+          0.0043859649122807015
+        ],
+        [
+          0.28386420855209304,
+          0.34497816593886466
+        ]
+      ],
+      "tn": 2176,
+      "fp": 24,
+      "fn": 18,
+      "tp": 67,
+      "precision": 0.7362637362637363,
+      "recall": 0.788235294117647,
+      "f1": 0.7613636363636364,
+      "threshold": 0.12
+    },
+    "hybrid": {
+      "average_precision": 0.8126214492114354,
+      "brier": 0.012434332288092232,
+      "reliability_mean_observed": [
+        [
+          1.0484433224075091e-07,
+          0.004366812227074236
+        ],
+        [
+          3.6876648959321636e-07,
+          0.0
+        ],
+        [
+          8.293284138520217e-07,
+          0.0
+        ],
+        [
+          1.6095410966418087e-06,
+          0.0
+        ],
+        [
+          3.3609633529388735e-06,
+          0.004366812227074236
+        ],
+        [
+          7.515598661009039e-06,
+          0.0
+        ],
+        [
+          2.1107838451348718e-05,
+          0.0043859649122807015
+        ],
+        [
+          0.0001153057594620331,
+          0.021834061135371178
+        ],
+        [
+          0.0022457962548583735,
+          0.021929824561403508
+        ],
+        [
+          0.3002125166850231,
+          0.314410480349345
+        ]
+      ],
+      "tn": 2177,
+      "fp": 23,
+      "fn": 20,
+      "tp": 65,
+      "precision": 0.7386363636363636,
+      "recall": 0.7647058823529411,
+      "f1": 0.7514450867052023,
+      "threshold": 0.15
+    }
+  },
+  "miss_overlap": 8,
+  "rules_only_precision_upper_bound": 0.85,
+  "with_abstention_upper_bound": 0.8421052631578947,
+  "bytes_on_disk": {
+    "hybrid": 42844803,
+    "LR_checkpoint": 32342511
+  },
+  "evaluation_peak_working_set": 1109590016,
+  "evaluation_peak_cuda_bytes": 24306688
+}

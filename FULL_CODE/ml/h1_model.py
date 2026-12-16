@@ -1,5 +1,6 @@
 """Shared batch and single-visit H1 predictor. All fitted features use intake information."""
 
+import logging
 import re
 from collections import Counter
 
@@ -148,17 +149,35 @@ def decide(rows, get_model, previous=None):
     levels = model.level.predict_proba(x)
     departments = model.department.predict_proba(x)
     emergency = model.emergency.predict_proba(x)[:, 1]
+    threshold, flag = model.emergency_threshold, model.flag_threshold
+    hybrid = getattr(model, "hybrid", None)
+    if hybrid is not None:
+        try:
+            risk = np.asarray(
+                hybrid.predict(
+                    [rows[i] for i in pending], [audits[i] for i in pending], x
+                )
+            )
+            if risk.shape != emergency.shape or not np.all((risk >= 0) & (risk <= 1)):
+                raise ValueError("Invalid hybrid probability")
+            if not (0 < hybrid.threshold < 1 and 0 < hybrid.flag < 1):
+                raise ValueError("Invalid hybrid thresholds")
+            emergency, threshold, flag = risk, hybrid.threshold, hybrid.flag
+        except Exception:
+            logging.getLogger(__name__).exception(
+                "Hybrid inference failed, using original LR policy"
+            )
     flags = model.flags.predict_proba(x)
     for j, i in enumerate(pending):
         result = output[i]
-        codes = [c for c, p in zip(model.codes, flags[j]) if p >= model.flag_threshold]
+        codes = [c for c, p in zip(model.codes, flags[j]) if p >= flag]
         probabilities = levels[j]
         prediction = int(model.level.classes_[probabilities.argmax()])
         floor = min((e["level"] for e in result["evidence"]), default=5)
         level = min(
             prediction,
             floor,
-            2 if codes or emergency[j] >= model.emergency_threshold else 5,
+            2 if codes or emergency[j] >= threshold else 5,
         )
         dept = next(
             d

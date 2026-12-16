@@ -1,0 +1,574 @@
+{
+  "original": {
+    "evaluated_at": "2026-12-13T08:20:06.061852+00:00",
+    "protocol": "original",
+    "fit_exclusive_cutoff": "2026-08-27",
+    "fit_rows": 19170,
+    "fit_emergencies": 770,
+    "eval_start": "2026-08-27",
+    "eval_end_exclusive": null,
+    "eval_rows": 2285,
+    "fit_seconds": 260.6776680999901,
+    "package_versions": {
+      "scikit-learn": "1.7.2",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1",
+      "pandas": "2.2.3",
+      "joblib": "1.5.2",
+      "threadpoolctl": "3.8.0"
+    },
+    "files_sha256": {
+      "evaluate.py": "f7cace2866c4a96ea2b51bb81ed4c149df780eb99d23dea78d30d1341ce33532",
+      "data/intake_train.csv": "6e7e8c0bdcc94d7ce9b3418e4a0d3aa4c1dc02e2aabc927c4a9cf05d68d4f40a",
+      "data/train_labels.csv": "76931d1a4bad04783d726774206185d3025411b51dc519d753ed17f361d560a8",
+      "data/red_flag_codes.csv": "d3cf5b79c83bfbf8927a709b94bc957f4d3e72586789202985c8cb64e6b30260"
+    },
+    "metrics": {
+      "primary_score": 0.866704,
+      "primary_score_range": "[-0.6, 1.0], higher is better",
+      "emergency_recall": 0.905882,
+      "n_true_emergencies": 85,
+      "n_missed_emergencies": 8,
+      "normalised_safety_score": 0.866939,
+      "team_cost": 439.5,
+      "reference_cost_all_level4": 3303.0,
+      "mean_cost_per_case": 0.192341,
+      "department_accuracy": 0.967593,
+      "red_flag_micro_f1": 0.686047,
+      "red_flag_precision": 0.808219,
+      "red_flag_recall": 0.59596,
+      "exact_level_accuracy_non_abstained": 0.95,
+      "n_scored": 2285,
+      "n_missing_predictions": 0,
+      "n_abstain": 125,
+      "n_abstain_on_unassessable": 43,
+      "n_unassessable_in_truth": 43,
+      "n_under_triage_non_emergency": 24,
+      "n_over_triage": 74,
+      "cost_breakdown": {
+        "missed_emergencies": 160.0,
+        "under_triage_non_emergency": 50.0,
+        "over_triage": 111.0,
+        "abstain": 118.5
+      },
+      "confusion_true_by_pred": {
+        "1": {
+          "1": 7,
+          "2": 2,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "ABSTAIN": 0
+        },
+        "2": {
+          "1": 0,
+          "2": 63,
+          "3": 4,
+          "4": 1,
+          "5": 3,
+          "ABSTAIN": 5
+        },
+        "3": {
+          "1": 1,
+          "2": 15,
+          "3": 386,
+          "4": 13,
+          "5": 1,
+          "ABSTAIN": 23
+        },
+        "4": {
+          "1": 4,
+          "2": 10,
+          "3": 24,
+          "4": 935,
+          "5": 10,
+          "ABSTAIN": 53
+        },
+        "5": {
+          "1": 1,
+          "2": 6,
+          "3": 3,
+          "4": 10,
+          "5": 661,
+          "ABSTAIN": 44
+        }
+      },
+      "weights": {
+        "safety": 0.6,
+        "emergency_recall": 0.2,
+        "department_accuracy": 0.1,
+        "red_flag_f1": 0.1
+      },
+      "emergency_precision": 0.6605504587155964,
+      "abstention_rate": 0.05470459518599562,
+      "exact_accuracy_all": 0.8980306345733041,
+      "false_positives": 37,
+      "binary_false_negatives": 13,
+      "strict_recall": 0.8470588235294118,
+      "emergency_f1": 0.7422680412371134
+    },
+    "false_positive_attribution": {
+      "false_positive_sources": {
+        "binary": 16,
+        "red_flag+binary": 1,
+        "red_flag": 4,
+        "mandatory_vital": 10,
+        "deterministic_complaint": 5,
+        "level+red_flag+binary": 1
+      },
+      "deterministic_false_positive_rules": {
+        "Critical oxygen saturation": 6,
+        "Oxygen saturation below 92%": 6,
+        "Age-specific high pulse": 4,
+        "RF_CHEST_PAIN_CARDIAC": 5
+      }
+    },
+    "errors": {
+      "missed_reference_levels": {
+        "2": 8
+      },
+      "missed_reference_codes": {
+        "RF_SEVERE_BLEEDING": 1,
+        "RF_SEIZURE": 1,
+        "RF_TRAUMA_MAJOR": 1,
+        "RF_CHEST_PAIN_CARDIAC": 2,
+        "RF_POISONING": 1,
+        "RF_BURNS_MAJOR": 1
+      },
+      "missed_without_reference_code": 1,
+      "emergency_nurse_referrals": 5
+    }
+  },
+  "matched": {
+    "evaluated_at": "2026-12-13T08:18:21.728471+00:00",
+    "protocol": "matched",
+    "fit_exclusive_cutoff": "2026-08-18",
+    "fit_rows": 11846,
+    "fit_emergencies": 472,
+    "eval_start": "2026-08-27",
+    "eval_end_exclusive": null,
+    "eval_rows": 2285,
+    "fit_seconds": 156.19733190000989,
+    "package_versions": {
+      "scikit-learn": "1.7.2",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1",
+      "pandas": "2.2.3",
+      "joblib": "1.5.2",
+      "threadpoolctl": "3.8.0"
+    },
+    "files_sha256": {
+      "evaluate.py": "f7cace2866c4a96ea2b51bb81ed4c149df780eb99d23dea78d30d1341ce33532",
+      "data/intake_train.csv": "6e7e8c0bdcc94d7ce9b3418e4a0d3aa4c1dc02e2aabc927c4a9cf05d68d4f40a",
+      "data/train_labels.csv": "76931d1a4bad04783d726774206185d3025411b51dc519d753ed17f361d560a8",
+      "data/red_flag_codes.csv": "d3cf5b79c83bfbf8927a709b94bc957f4d3e72586789202985c8cb64e6b30260"
+    },
+    "metrics": {
+      "primary_score": 0.812799,
+      "primary_score_range": "[-0.6, 1.0], higher is better",
+      "emergency_recall": 0.823529,
+      "n_true_emergencies": 85,
+      "n_missed_emergencies": 15,
+      "normalised_safety_score": 0.814865,
+      "team_cost": 611.5,
+      "reference_cost_all_level4": 3303.0,
+      "mean_cost_per_case": 0.267615,
+      "department_accuracy": 0.953704,
+      "red_flag_micro_f1": 0.638037,
+      "red_flag_precision": 0.8125,
+      "red_flag_recall": 0.525253,
+      "exact_level_accuracy_non_abstained": 0.939352,
+      "n_scored": 2285,
+      "n_missing_predictions": 0,
+      "n_abstain": 125,
+      "n_abstain_on_unassessable": 43,
+      "n_unassessable_in_truth": 43,
+      "n_under_triage_non_emergency": 33,
+      "n_over_triage": 80,
+      "cost_breakdown": {
+        "missed_emergencies": 300.0,
+        "under_triage_non_emergency": 74.0,
+        "over_triage": 119.0,
+        "abstain": 118.5
+      },
+      "confusion_true_by_pred": {
+        "1": {
+          "1": 6,
+          "2": 3,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "ABSTAIN": 0
+        },
+        "2": {
+          "1": 0,
+          "2": 56,
+          "3": 5,
+          "4": 3,
+          "5": 7,
+          "ABSTAIN": 5
+        },
+        "3": {
+          "1": 1,
+          "2": 20,
+          "3": 373,
+          "4": 18,
+          "5": 4,
+          "ABSTAIN": 23
+        },
+        "4": {
+          "1": 4,
+          "2": 9,
+          "3": 22,
+          "4": 937,
+          "5": 11,
+          "ABSTAIN": 53
+        },
+        "5": {
+          "1": 1,
+          "2": 8,
+          "3": 2,
+          "4": 13,
+          "5": 657,
+          "ABSTAIN": 44
+        }
+      },
+      "weights": {
+        "safety": 0.6,
+        "emergency_recall": 0.2,
+        "department_accuracy": 0.1,
+        "red_flag_f1": 0.1
+      },
+      "emergency_precision": 0.6018518518518519,
+      "abstention_rate": 0.05470459518599562,
+      "exact_accuracy_all": 0.887964989059081,
+      "false_positives": 43,
+      "binary_false_negatives": 20,
+      "strict_recall": 0.7647058823529411,
+      "emergency_f1": 0.6735751295336787
+    },
+    "false_positive_attribution": {
+      "false_positive_sources": {
+        "red_flag": 2,
+        "binary": 23,
+        "mandatory_vital": 10,
+        "deterministic_complaint": 5,
+        "red_flag+binary": 2,
+        "level+binary": 1
+      },
+      "deterministic_false_positive_rules": {
+        "Critical oxygen saturation": 6,
+        "Oxygen saturation below 92%": 6,
+        "Age-specific high pulse": 4,
+        "RF_CHEST_PAIN_CARDIAC": 5
+      }
+    },
+    "errors": {
+      "missed_reference_levels": {
+        "2": 15
+      },
+      "missed_reference_codes": {
+        "RF_SEVERE_BLEEDING": 1,
+        "RF_SUICIDAL": 5,
+        "RF_SNAKEBITE": 1,
+        "RF_SEIZURE": 1,
+        "RF_TRAUMA_MAJOR": 1,
+        "RF_CHEST_PAIN_CARDIAC": 2,
+        "RF_DENGUE_WARNING": 1,
+        "RF_POISONING": 1,
+        "RF_BURNS_MAJOR": 1
+      },
+      "missed_without_reference_code": 1,
+      "emergency_nurse_referrals": 5
+    }
+  },
+  "development_early": {
+    "evaluated_at": "2026-12-13T08:18:24.319471+00:00",
+    "protocol": "development_early",
+    "fit_exclusive_cutoff": "2026-08-18",
+    "fit_rows": 11846,
+    "fit_emergencies": 472,
+    "eval_start": "2026-08-21",
+    "eval_end_exclusive": "2026-08-25",
+    "eval_rows": 2988,
+    "fit_seconds": 156.19733190000989,
+    "package_versions": {
+      "scikit-learn": "1.7.2",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1",
+      "pandas": "2.2.3",
+      "joblib": "1.5.2",
+      "threadpoolctl": "3.8.0"
+    },
+    "files_sha256": {
+      "evaluate.py": "f7cace2866c4a96ea2b51bb81ed4c149df780eb99d23dea78d30d1341ce33532",
+      "data/intake_train.csv": "6e7e8c0bdcc94d7ce9b3418e4a0d3aa4c1dc02e2aabc927c4a9cf05d68d4f40a",
+      "data/train_labels.csv": "76931d1a4bad04783d726774206185d3025411b51dc519d753ed17f361d560a8",
+      "data/red_flag_codes.csv": "d3cf5b79c83bfbf8927a709b94bc957f4d3e72586789202985c8cb64e6b30260"
+    },
+    "metrics": {
+      "primary_score": 0.857272,
+      "primary_score_range": "[-0.6, 1.0], higher is better",
+      "emergency_recall": 0.913386,
+      "n_true_emergencies": 127,
+      "n_missed_emergencies": 11,
+      "normalised_safety_score": 0.859799,
+      "team_cost": 641.0,
+      "reference_cost_all_level4": 4572.0,
+      "mean_cost_per_case": 0.214525,
+      "department_accuracy": 0.955155,
+      "red_flag_micro_f1": 0.632,
+      "red_flag_precision": 0.814433,
+      "red_flag_recall": 0.51634,
+      "exact_level_accuracy_non_abstained": 0.94315,
+      "n_scored": 2988,
+      "n_missing_predictions": 0,
+      "n_abstain": 156,
+      "n_abstain_on_unassessable": 51,
+      "n_unassessable_in_truth": 51,
+      "n_under_triage_non_emergency": 47,
+      "n_over_triage": 98,
+      "cost_breakdown": {
+        "missed_emergencies": 220.0,
+        "under_triage_non_emergency": 106.0,
+        "over_triage": 159.0,
+        "abstain": 156.0
+      },
+      "confusion_true_by_pred": {
+        "1": {
+          "1": 5,
+          "2": 5,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "ABSTAIN": 1
+        },
+        "2": {
+          "1": 0,
+          "2": 102,
+          "3": 2,
+          "4": 4,
+          "5": 5,
+          "ABSTAIN": 3
+        },
+        "3": {
+          "1": 2,
+          "2": 15,
+          "3": 441,
+          "4": 32,
+          "5": 6,
+          "ABSTAIN": 32
+        },
+        "4": {
+          "1": 4,
+          "2": 23,
+          "3": 23,
+          "4": 1228,
+          "5": 9,
+          "ABSTAIN": 70
+        },
+        "5": {
+          "1": 3,
+          "2": 8,
+          "3": 3,
+          "4": 17,
+          "5": 895,
+          "ABSTAIN": 50
+        }
+      },
+      "weights": {
+        "safety": 0.6,
+        "emergency_recall": 0.2,
+        "department_accuracy": 0.1,
+        "red_flag_f1": 0.1
+      },
+      "emergency_precision": 0.6706586826347305,
+      "abstention_rate": 0.05220883534136546,
+      "exact_accuracy_all": 0.893908969210174,
+      "false_positives": 55,
+      "binary_false_negatives": 15,
+      "strict_recall": 0.8818897637795275,
+      "emergency_f1": 0.7619047619047619
+    },
+    "false_positive_attribution": {
+      "false_positive_sources": {
+        "mandatory_vital": 23,
+        "binary": 15,
+        "red_flag": 6,
+        "level+binary": 3,
+        "red_flag+binary": 2,
+        "deterministic_complaint": 6
+      },
+      "deterministic_false_positive_rules": {
+        "Age-specific high pulse": 12,
+        "Child pulse below 60": 2,
+        "Critical oxygen saturation": 7,
+        "Oxygen saturation below 92%": 9,
+        "RF_CHEST_PAIN_CARDIAC": 6
+      }
+    },
+    "errors": {
+      "missed_reference_levels": {
+        "2": 11
+      },
+      "missed_reference_codes": {
+        "RF_HYPOGLYCAEMIA": 1,
+        "RF_ACUTE_ABDOMEN": 1,
+        "RF_STROKE_SIGNS": 1,
+        "RF_POISONING": 2,
+        "RF_SUICIDAL": 1,
+        "RF_DENGUE_WARNING": 3,
+        "RF_EYE_EMERGENCY": 1
+      },
+      "missed_without_reference_code": 1,
+      "emergency_nurse_referrals": 4
+    }
+  },
+  "development_expanding": {
+    "evaluated_at": "2026-12-13T08:18:48.224271+00:00",
+    "protocol": "development_expanding",
+    "fit_exclusive_cutoff": "2026-08-21",
+    "fit_rows": 14333,
+    "fit_emergencies": 570,
+    "eval_start": "2026-08-21",
+    "eval_end_exclusive": "2026-08-25",
+    "eval_rows": 2988,
+    "fit_seconds": 184.94058850000147,
+    "package_versions": {
+      "scikit-learn": "1.7.2",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1",
+      "pandas": "2.2.3",
+      "joblib": "1.5.2",
+      "threadpoolctl": "3.8.0"
+    },
+    "files_sha256": {
+      "evaluate.py": "f7cace2866c4a96ea2b51bb81ed4c149df780eb99d23dea78d30d1341ce33532",
+      "data/intake_train.csv": "6e7e8c0bdcc94d7ce9b3418e4a0d3aa4c1dc02e2aabc927c4a9cf05d68d4f40a",
+      "data/train_labels.csv": "76931d1a4bad04783d726774206185d3025411b51dc519d753ed17f361d560a8",
+      "data/red_flag_codes.csv": "d3cf5b79c83bfbf8927a709b94bc957f4d3e72586789202985c8cb64e6b30260"
+    },
+    "metrics": {
+      "primary_score": 0.87166,
+      "primary_score_range": "[-0.6, 1.0], higher is better",
+      "emergency_recall": 0.929134,
+      "n_true_emergencies": 127,
+      "n_missed_emergencies": 9,
+      "normalised_safety_score": 0.872485,
+      "team_cost": 583.0,
+      "reference_cost_all_level4": 4572.0,
+      "mean_cost_per_case": 0.195114,
+      "department_accuracy": 0.959393,
+      "red_flag_micro_f1": 0.664032,
+      "red_flag_precision": 0.84,
+      "red_flag_recall": 0.54902,
+      "exact_level_accuracy_non_abstained": 0.94774,
+      "n_scored": 2988,
+      "n_missing_predictions": 0,
+      "n_abstain": 156,
+      "n_abstain_on_unassessable": 51,
+      "n_unassessable_in_truth": 51,
+      "n_under_triage_non_emergency": 43,
+      "n_over_triage": 91,
+      "cost_breakdown": {
+        "missed_emergencies": 180.0,
+        "under_triage_non_emergency": 100.0,
+        "over_triage": 147.0,
+        "abstain": 156.0
+      },
+      "confusion_true_by_pred": {
+        "1": {
+          "1": 5,
+          "2": 5,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "ABSTAIN": 1
+        },
+        "2": {
+          "1": 0,
+          "2": 104,
+          "3": 2,
+          "4": 2,
+          "5": 5,
+          "ABSTAIN": 3
+        },
+        "3": {
+          "1": 2,
+          "2": 15,
+          "3": 444,
+          "4": 28,
+          "5": 7,
+          "ABSTAIN": 32
+        },
+        "4": {
+          "1": 4,
+          "2": 21,
+          "3": 23,
+          "4": 1231,
+          "5": 8,
+          "ABSTAIN": 70
+        },
+        "5": {
+          "1": 3,
+          "2": 8,
+          "3": 0,
+          "4": 15,
+          "5": 900,
+          "ABSTAIN": 50
+        }
+      },
+      "weights": {
+        "safety": 0.6,
+        "emergency_recall": 0.2,
+        "department_accuracy": 0.1,
+        "red_flag_f1": 0.1
+      },
+      "emergency_precision": 0.6826347305389222,
+      "abstention_rate": 0.05220883534136546,
+      "exact_accuracy_all": 0.8982597054886211,
+      "false_positives": 53,
+      "binary_false_negatives": 13,
+      "strict_recall": 0.8976377952755905,
+      "emergency_f1": 0.7755102040816326
+    },
+    "false_positive_attribution": {
+      "false_positive_sources": {
+        "binary": 16,
+        "mandatory_vital": 23,
+        "red_flag": 4,
+        "level+binary": 2,
+        "red_flag+binary": 1,
+        "deterministic_complaint": 6,
+        "level": 1
+      },
+      "deterministic_false_positive_rules": {
+        "Age-specific high pulse": 12,
+        "Child pulse below 60": 2,
+        "Critical oxygen saturation": 7,
+        "Oxygen saturation below 92%": 9,
+        "RF_CHEST_PAIN_CARDIAC": 6
+      }
+    },
+    "errors": {
+      "missed_reference_levels": {
+        "2": 9
+      },
+      "missed_reference_codes": {
+        "RF_STROKE_SIGNS": 1,
+        "RF_POISONING": 1,
+        "RF_SUICIDAL": 1,
+        "RF_ACUTE_PSYCHOSIS_AGITATION": 1,
+        "RF_DENGUE_WARNING": 2,
+        "RF_CHEST_PAIN_CARDIAC": 1,
+        "RF_EYE_EMERGENCY": 1
+      },
+      "missed_without_reference_code": 1,
+      "emergency_nurse_referrals": 4
+    }
+  },
+  "archived_decision_differences": {
+    "original": 0,
+    "matched": 0
+  }
+}
