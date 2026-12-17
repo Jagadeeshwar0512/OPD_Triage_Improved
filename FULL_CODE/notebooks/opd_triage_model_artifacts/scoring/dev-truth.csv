@@ -1,0 +1,3249 @@
+visit_id,triage_level,department,true_emergency,red_flags,assessable
+OPD-9OOHH50A,4,General Medicine,0,,1
+OPD-504SDBRW,5,Orthopaedics,0,,1
+OPD-XX0SWJBD,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEVERE_DEHYDRATION,1
+OPD-I3ZRVJ4E,4,Orthopaedics,0,,1
+OPD-CKOE03FT,5,General Medicine,0,,1
+OPD-2YUMLF7L,4,General Surgery,0,,1
+OPD-I55OA452,5,Ophthalmology,0,,1
+OPD-KT6NJJ4Q,3,General Medicine,0,,1
+OPD-P21N6H91,5,Ophthalmology,0,,1
+OPD-G243EEZ9,4,General Medicine,0,,1
+OPD-NUYY08OY,5,General Medicine,0,,1
+OPD-RVAQEIRE,5,General Medicine,0,,1
+OPD-U9K3LJ72,5,Ophthalmology,0,,1
+OPD-G9GYWGN0,4,General Medicine,0,,1
+OPD-UW0LJ3B2,4,General Medicine,0,,1
+OPD-IIC2DGJT,5,Orthopaedics,0,,1
+OPD-0U9X5X4W,4,General Medicine,0,,1
+OPD-L2ULNY5R,4,Paediatrics,0,,1
+OPD-O69KGJYV,3,General Medicine,0,,1
+OPD-Q5L7KCG6,5,Orthopaedics,0,,1
+OPD-53M1UI2L,4,General Medicine,0,,1
+OPD-OO4ZDGMY,3,General Medicine,0,,1
+OPD-NTX246M6,4,Ophthalmology,0,,1
+OPD-J261CU5R,3,General Surgery,0,,1
+OPD-DQFG3UPO,3,Cardiology,0,,1
+OPD-3UID8E5T,4,Paediatrics,0,,1
+OPD-OX7F8YDM,5,General Medicine,0,,1
+OPD-ECGIA8KW,4,General Medicine,0,,1
+OPD-BL97IAHZ,4,General Surgery,0,,1
+OPD-306JRG5U,5,Paediatrics,0,,1
+OPD-XFP5RGSV,3,Paediatrics,0,,1
+OPD-1CXEIA8Q,4,Paediatrics,0,,1
+OPD-DUY1WJH9,4,General Surgery,0,,1
+OPD-3CYGM1JF,3,General Medicine,0,,1
+OPD-6ET6WW82,4,Psychiatry,0,,1
+OPD-84Y23795,4,Paediatrics,0,,1
+OPD-LDCXUO80,5,Dermatology,0,,1
+OPD-7ZAZO7VP,4,Dental,0,,1
+OPD-QEUZXLU6,4,General Surgery,0,,1
+OPD-AZBBE7CZ,5,Ophthalmology,0,,1
+OPD-LNESV5I9,5,General Medicine,0,,1
+OPD-PFG5CQUI,4,General Medicine,0,,1
+OPD-GW5LA1ET,4,General Medicine,0,,1
+OPD-CVA24Z64,5,Dental,0,,1
+OPD-IYPTA4WR,5,Dental,0,,1
+OPD-0SIR9D26,4,Pulmonology/Chest & TB,0,,1
+OPD-UGO997X1,4,Paediatrics,0,,1
+OPD-6A7N0937,5,Orthopaedics,0,,1
+OPD-6FD05X07,3,General Surgery,0,,1
+OPD-0U0QT8B3,3,Paediatrics,0,,1
+OPD-YMA6JCLH,3,General Surgery,0,,1
+OPD-JWQ03MI3,4,General Medicine,0,,1
+OPD-Q7GNBF29,5,General Medicine,0,,1
+OPD-XMGXAYVX,5,Orthopaedics,0,,1
+OPD-0HGSQ80V,5,Orthopaedics,0,,1
+OPD-CT5ME2YG,4,General Medicine,0,,1
+OPD-TGZ0WUYF,4,General Surgery,0,,1
+OPD-IQCYHBKF,3,General Medicine,0,,1
+OPD-ITR2TWRI,5,Dental,0,,1
+OPD-FMEZQAY5,4,Paediatrics,0,,1
+OPD-6CR9GP3P,4,General Surgery,0,,1
+OPD-8OOCRZ90,4,Orthopaedics,0,,1
+OPD-6X0A6IA7,4,Obstetrics & Gynaecology,0,,1
+OPD-8TNBDFAA,5,Orthopaedics,0,,1
+OPD-RGV5W3P6,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-1977NFV8,4,General Medicine,0,,0
+OPD-O7ELOE2I,5,Obstetrics & Gynaecology,0,,1
+OPD-NK75IRF5,5,General Medicine,0,,1
+OPD-HQFAK1S6,5,General Medicine,0,,1
+OPD-P9T0HLMY,4,General Surgery,0,,1
+OPD-KTA4RRA0,5,General Medicine,0,,1
+OPD-9PIZ9LEQ,4,General Medicine,0,,1
+OPD-I4A8TA6F,5,Dermatology,0,,1
+OPD-X7848Q5A,5,General Medicine,0,,1
+OPD-QOMFBT6Y,4,General Medicine,0,,1
+OPD-IAUMMSDQ,5,General Medicine,0,,1
+OPD-RNBTEO76,4,General Medicine,0,,1
+OPD-FILEY6OT,4,Paediatrics,0,,1
+OPD-V5CZ4IGD,4,General Medicine,0,,1
+OPD-F176PCYJ,5,General Medicine,0,,1
+OPD-IEAKXKOH,3,Pulmonology/Chest & TB,0,,1
+OPD-UEUSJDUA,3,General Medicine,0,,1
+OPD-7HSV4YTG,4,General Medicine,0,,1
+OPD-TL8KT6TZ,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-D7PTE7AM,5,Obstetrics & Gynaecology,0,,1
+OPD-CRYX2M7V,2,Emergency/Casualty,1,RF_STROKE_SIGNS,1
+OPD-J0EO9EAV,4,General Medicine,0,,1
+OPD-ZMEIN95R,5,Dental,0,,1
+OPD-0ONSDSDV,3,General Medicine,0,,1
+OPD-MZG7M5RL,4,Pulmonology/Chest & TB,0,,1
+OPD-H6NRP447,5,Paediatrics,0,,1
+OPD-VBDZNE82,3,General Medicine,0,,1
+OPD-1TCVO18T,4,General Medicine,0,,1
+OPD-EY8Z4MVL,4,General Medicine,0,,1
+OPD-6U43VLYV,3,General Medicine,0,,1
+OPD-IZ3R9GMO,4,General Medicine,0,,1
+OPD-9QEKJNHN,3,General Surgery,0,,1
+OPD-GGAHTI4Y,3,Obstetrics & Gynaecology,0,,1
+OPD-H2M9V7BN,3,General Medicine,0,,1
+OPD-4K110XY1,5,Obstetrics & Gynaecology,0,,1
+OPD-S0G9L2DT,4,General Medicine,0,,1
+OPD-WUTKQKYB,4,General Surgery,0,,1
+OPD-LP48RQYQ,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-O20ULLJX,3,General Medicine,0,,1
+OPD-NXGO75NN,5,Psychiatry,0,,1
+OPD-F4WPOQQ3,4,Paediatrics,0,,1
+OPD-1KEJYZJN,4,Orthopaedics,0,,1
+OPD-RP0DIQO0,4,Paediatrics,0,,1
+OPD-5RSZXPL3,5,General Medicine,0,,1
+OPD-Y6HJXMOX,5,Dermatology,0,,1
+OPD-LK8FCWQG,5,Ophthalmology,0,,1
+OPD-4QKAG9U8,4,General Medicine,0,,1
+OPD-GYQT51NW,5,Obstetrics & Gynaecology,0,,1
+OPD-57ZUXNQ2,5,ENT,0,,1
+OPD-DTQ7EVT9,3,Orthopaedics,0,,1
+OPD-IOIZMTP4,4,General Surgery,0,,1
+OPD-5CMW1N4K,4,General Medicine,0,,1
+OPD-RYVO8YOU,5,Obstetrics & Gynaecology,0,,1
+OPD-474W0DFL,3,Pulmonology/Chest & TB,0,,1
+OPD-J0BWMCOE,5,Orthopaedics,0,,1
+OPD-HK7FZKA9,2,Emergency/Casualty,1,RF_ANAPHYLAXIS,1
+OPD-FTV09OQI,4,Orthopaedics,0,,1
+OPD-1ZBJ3OUB,3,General Medicine,0,,1
+OPD-4HDKESI5,3,General Medicine,0,,1
+OPD-8BVRKNN4,4,General Surgery,0,,1
+OPD-OU58OLUP,4,Paediatrics,0,,1
+OPD-18K5OG7D,4,General Surgery,0,,1
+OPD-HKUXQ8ZX,5,General Medicine,0,,1
+OPD-G0XARF6N,4,Obstetrics & Gynaecology,0,,1
+OPD-FXYMKLPU,4,General Medicine,0,,1
+OPD-GOAR0V3X,2,Emergency/Casualty,1,RF_POISONING;RF_SUICIDAL,1
+OPD-VH3OLHHW,5,General Medicine,0,,1
+OPD-NH0U19E0,5,Dental,0,,1
+OPD-97MV988S,5,Ophthalmology,0,,1
+OPD-TP0UR42U,3,Pulmonology/Chest & TB,0,,1
+OPD-UJQU8MQV,5,Paediatrics,0,,1
+OPD-3ONCRSXI,3,Obstetrics & Gynaecology,0,,1
+OPD-R2URCUFM,4,Psychiatry,0,,1
+OPD-GFSKJQ0N,4,General Medicine,0,,1
+OPD-HN1T9RJY,4,General Medicine,0,,1
+OPD-BABTUQXP,5,Paediatrics,0,,0
+OPD-798OI49M,5,General Medicine,0,,1
+OPD-ZAQLRQHG,3,General Surgery,0,,1
+OPD-L27SD82W,3,General Medicine,0,,1
+OPD-EPKB8072,4,Orthopaedics,0,,1
+OPD-EVLUQ12L,5,Paediatrics,0,,1
+OPD-MI8ONIQZ,4,General Medicine,0,,1
+OPD-NVMUYDIB,4,General Medicine,0,,1
+OPD-JL6B996J,4,Orthopaedics,0,,1
+OPD-LMRK5A8I,5,General Medicine,0,,0
+OPD-4NF66HAP,4,General Medicine,0,,1
+OPD-O4VFDAAE,3,General Medicine,0,,1
+OPD-RMP3J5MZ,4,General Medicine,0,,1
+OPD-0GE7SSBD,4,General Surgery,0,,1
+OPD-U7ZBTRHC,5,General Medicine,0,,1
+OPD-H70OMAM4,4,General Medicine,0,,1
+OPD-FKQSJE1F,4,General Medicine,0,,1
+OPD-Q62RT4NT,5,Ophthalmology,0,,1
+OPD-EQNKZU0G,3,Pulmonology/Chest & TB,0,,1
+OPD-H5X93NTL,3,Paediatrics,0,,1
+OPD-VTEC5EC3,3,Paediatrics,0,,1
+OPD-71OBGCF1,4,General Surgery,0,,1
+OPD-AA9M8VVH,4,Paediatrics,0,,1
+OPD-QXHA7O7J,5,Dental,0,,1
+OPD-YJZG09BL,3,Paediatrics,0,,1
+OPD-QD5VCO27,4,General Medicine,0,,1
+OPD-NKNBPJUA,4,General Surgery,0,,1
+OPD-ENHX6JD0,4,General Medicine,0,,1
+OPD-Z64ELZR3,2,Emergency/Casualty,1,,1
+OPD-MR2VD1J7,5,General Medicine,0,,1
+OPD-TWDAB29L,5,Orthopaedics,0,,1
+OPD-8FIK73RY,5,General Medicine,0,,1
+OPD-72GIAWWU,4,General Surgery,0,,1
+OPD-CTI3SKS1,3,Paediatrics,0,,1
+OPD-PDYH3XWT,4,General Medicine,0,,1
+OPD-VVJ4GHYC,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-9H8YPGUD,5,General Medicine,0,,1
+OPD-XZVVDJS8,5,Orthopaedics,0,,1
+OPD-7FKHGRNZ,5,Dermatology,0,,1
+OPD-EM952KHO,5,Paediatrics,0,,1
+OPD-0YLKMF04,4,General Medicine,0,,1
+OPD-TCL7AFVL,5,General Medicine,0,,1
+OPD-3MZ7ZW00,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEVERE_DEHYDRATION,1
+OPD-ZKB3NF5X,4,General Surgery,0,,1
+OPD-9L83WQ19,3,General Surgery,0,,1
+OPD-ATU4N8SP,5,General Medicine,0,,1
+OPD-SD45R9XJ,4,Paediatrics,0,,0
+OPD-2OBJF297,3,General Medicine,0,,0
+OPD-2HELZEHQ,4,Paediatrics,0,,1
+OPD-QUFFVXXS,4,Orthopaedics,0,,1
+OPD-6VV35OKA,3,Pulmonology/Chest & TB,0,,1
+OPD-NWX1EXEK,4,Paediatrics,0,,1
+OPD-WYQ5RE8C,3,General Surgery,0,,1
+OPD-ZE8GP5HG,4,Paediatrics,0,,1
+OPD-63OTLEJ3,4,Paediatrics,0,,1
+OPD-LQ3Y8VHR,4,General Medicine,0,,1
+OPD-6742ZOGE,4,Orthopaedics,0,,1
+OPD-6HPAUSSW,4,Obstetrics & Gynaecology,0,,1
+OPD-DJRTY9CW,4,General Surgery,0,,1
+OPD-GIEYZ4M8,4,Orthopaedics,0,,1
+OPD-3HOC1SIU,3,Obstetrics & Gynaecology,0,,1
+OPD-X5K6HOS5,5,General Medicine,0,,0
+OPD-5H1DYGAO,4,General Medicine,0,,1
+OPD-FR4NJQMG,4,Orthopaedics,0,,1
+OPD-ZRSQU850,3,General Surgery,0,,1
+OPD-NTOZM1A2,4,General Medicine,0,,1
+OPD-16WCW8M3,3,Obstetrics & Gynaecology,0,,1
+OPD-N7WZ7Q9O,5,General Medicine,0,,1
+OPD-BWU0LGAA,4,General Medicine,0,,1
+OPD-L50EXTWI,5,Obstetrics & Gynaecology,0,,1
+OPD-9EMJ2QJ0,3,General Surgery,0,,1
+OPD-Z7AK4938,3,Pulmonology/Chest & TB,0,,1
+OPD-ZI9P8QMD,5,Dental,0,,1
+OPD-BIEVYCKX,4,ENT,0,,1
+OPD-Q41QQZ3Y,4,Paediatrics,0,,1
+OPD-623QFNV7,3,Orthopaedics,0,,1
+OPD-2Z67ARM2,3,Pulmonology/Chest & TB,0,,1
+OPD-D0DXRURV,5,Orthopaedics,0,,1
+OPD-91G0ZCMP,5,Dermatology,0,,1
+OPD-BV3P6VYN,4,ENT,0,,1
+OPD-6HNAIUEU,3,General Medicine,0,,1
+OPD-11RUCGGX,4,General Medicine,0,,1
+OPD-Y4IO33B0,5,Ophthalmology,0,,1
+OPD-LSA4VC7X,3,General Medicine,0,,1
+OPD-EB7E5VUP,5,General Medicine,0,,1
+OPD-UTEKG3VU,4,General Medicine,0,,1
+OPD-C1EOB1JZ,4,Orthopaedics,0,,1
+OPD-Z18CN8SG,3,Cardiology,0,,1
+OPD-H7H0X8GL,5,Psychiatry,0,,1
+OPD-KWXBCX9M,5,Orthopaedics,0,,1
+OPD-FMN4UNKE,4,Orthopaedics,0,,1
+OPD-HUB8YNGC,4,Paediatrics,0,,1
+OPD-OFG9I53A,5,Dermatology,0,,1
+OPD-9ST91RPQ,4,Paediatrics,0,,1
+OPD-1IHAKCZJ,4,General Surgery,0,,1
+OPD-8WUAPZGC,3,General Medicine,0,,1
+OPD-LYM2SREP,4,General Medicine,0,,1
+OPD-41JEWVWZ,4,General Medicine,0,,1
+OPD-KN2S3TUC,5,ENT,0,,1
+OPD-FFHK9L9B,5,General Medicine,0,,1
+OPD-E6YSCRFR,5,Ophthalmology,0,,1
+OPD-9P9SRH9P,4,General Medicine,0,,1
+OPD-LYEB3T1E,5,General Medicine,0,,1
+OPD-LCE2FXBN,5,Orthopaedics,0,,1
+OPD-2JHC4RN0,4,Pulmonology/Chest & TB,0,,1
+OPD-4RN7IDLV,3,Orthopaedics,0,,1
+OPD-VGE7SMGI,4,Orthopaedics,0,,1
+OPD-GUELKZOM,5,Obstetrics & Gynaecology,0,,1
+OPD-1F111S63,4,General Medicine,0,,1
+OPD-458U23T9,5,Ophthalmology,0,,1
+OPD-XQD9ZUSB,5,Dermatology,0,,1
+OPD-0J4S685S,4,General Medicine,0,,1
+OPD-2FXHEDUT,4,General Medicine,0,,1
+OPD-WUKGARGP,4,Paediatrics,0,,1
+OPD-Q9MGO44P,4,Orthopaedics,0,,1
+OPD-LA78QNIQ,3,Paediatrics,0,,1
+OPD-Z09K25LN,3,General Medicine,0,,1
+OPD-X9TGY6ML,3,General Surgery,0,,1
+OPD-C1E0SQ1T,5,Psychiatry,0,,1
+OPD-WAOYL711,3,Pulmonology/Chest & TB,0,,1
+OPD-J9Z2237K,3,Cardiology,0,,1
+OPD-ZPX0TUUS,5,ENT,0,,1
+OPD-KN8GRSI0,5,General Medicine,0,,0
+OPD-756D5Q0F,5,General Medicine,0,,1
+OPD-TESTFQQI,3,General Medicine,0,,1
+OPD-CRJK2JU3,4,Orthopaedics,0,,1
+OPD-LWMLKI5H,5,General Medicine,0,,1
+OPD-FBF3NCA5,3,General Surgery,0,,1
+OPD-N31UXNJ9,4,Orthopaedics,0,,1
+OPD-U32LCQKP,5,General Medicine,0,,1
+OPD-VSKFW0LJ,3,General Surgery,0,,1
+OPD-FNU21SAR,5,Dermatology,0,,1
+OPD-XJUM61D4,5,Obstetrics & Gynaecology,0,,1
+OPD-FKCLLM24,4,Paediatrics,0,,1
+OPD-LE6B4C1T,5,General Medicine,0,,1
+OPD-KWLYEAGH,4,General Medicine,0,,1
+OPD-I6CDVRWQ,4,General Surgery,0,,1
+OPD-YCRF99CS,4,General Medicine,0,,1
+OPD-WADA0PLR,5,Pulmonology/Chest & TB,0,,1
+OPD-AHNHVFPM,4,General Medicine,0,,1
+OPD-B7DN80SS,5,Psychiatry,0,,1
+OPD-8CJS0M6Z,5,General Medicine,0,,0
+OPD-0M0X8PKT,5,General Medicine,0,,1
+OPD-KDNCPD4V,4,General Medicine,0,,1
+OPD-GB1RT9G2,4,General Surgery,0,,1
+OPD-WOKZK7PD,3,General Surgery,0,,1
+OPD-QCI45898,3,General Surgery,0,,1
+OPD-7AS82JNY,4,General Medicine,0,,1
+OPD-YY9KZ3UV,5,Obstetrics & Gynaecology,0,,1
+OPD-UW9CUL7V,3,Pulmonology/Chest & TB,0,,1
+OPD-6L8CXS0R,4,General Medicine,0,,1
+OPD-WAU0DINQ,4,General Surgery,0,,1
+OPD-CA0STY55,4,General Medicine,0,,1
+OPD-JZAJ7AUO,5,General Medicine,0,,1
+OPD-THGT43UV,4,Pulmonology/Chest & TB,0,,1
+OPD-Q3GABJ7Q,4,General Medicine,0,,1
+OPD-KLT4LKFN,3,General Medicine,0,,1
+OPD-GG3WZ1QW,4,Paediatrics,0,,1
+OPD-KQA2967I,3,General Surgery,0,,1
+OPD-2VGJA3AB,4,General Medicine,0,,1
+OPD-R7HB8XUS,4,General Medicine,0,,1
+OPD-VYKS6HZ4,4,ENT,0,,1
+OPD-P0A1NXLT,5,General Medicine,0,,1
+OPD-Q6GCS07Y,4,General Medicine,0,,1
+OPD-L22UXXEE,3,Pulmonology/Chest & TB,0,,1
+OPD-FR2F9HRU,4,General Medicine,0,,1
+OPD-19DYU1HV,4,General Medicine,0,,1
+OPD-3JBVJGOT,3,General Medicine,0,,1
+OPD-JC19MCWM,4,General Medicine,0,,1
+OPD-JL71CZM2,4,General Medicine,0,,1
+OPD-ECCFQ36K,3,General Medicine,0,,1
+OPD-GHOSBSOW,3,Orthopaedics,0,,1
+OPD-68KR1D21,4,ENT,0,,1
+OPD-UNW7K5UH,4,General Surgery,0,,1
+OPD-V35LE2FD,5,General Medicine,0,,1
+OPD-2W6WEMF8,5,General Medicine,0,,1
+OPD-MRT3SSXQ,4,Paediatrics,0,,1
+OPD-V94WP2YN,4,General Medicine,0,,1
+OPD-IBPMTNF6,4,General Medicine,0,,1
+OPD-4UOC51W0,3,General Medicine,0,,1
+OPD-FY8FP79I,5,General Medicine,0,,1
+OPD-8AFBXWDK,4,General Medicine,0,,1
+OPD-46PGCUOD,4,General Medicine,0,,1
+OPD-TR3GBXZ5,5,General Medicine,0,,1
+OPD-WVWGHK7G,2,Emergency/Casualty,1,RF_HIGH_FEVER_INFANT,1
+OPD-MWZMJ436,3,General Surgery,0,,1
+OPD-CGTROJAX,4,General Medicine,0,,1
+OPD-WBDKK8VL,4,General Medicine,0,,1
+OPD-PG3PDC2P,5,Dermatology,0,,1
+OPD-L76EVERM,5,Obstetrics & Gynaecology,0,,1
+OPD-NNGHAVN8,4,General Medicine,0,,1
+OPD-B7TITQJR,5,Dental,0,,1
+OPD-34D7BABR,3,General Surgery,0,,1
+OPD-YU528VWG,5,Dermatology,0,,1
+OPD-9TBF4D9A,2,Emergency/Casualty,1,RF_DENGUE_WARNING,1
+OPD-P7E8GH29,4,General Surgery,0,,1
+OPD-DAW9VWY7,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-M11RXDDK,5,Dental,0,,1
+OPD-W32IO9PN,5,General Medicine,0,,1
+OPD-EL206T7P,4,General Medicine,0,,1
+OPD-IPHWVN4Z,3,General Medicine,0,,1
+OPD-39TJPLRS,3,General Surgery,0,,1
+OPD-RGCT5R5Q,2,Emergency/Casualty,1,RF_DENGUE_WARNING,1
+OPD-CTG6EJP9,3,General Medicine,0,,1
+OPD-O57VL1OM,3,General Medicine,0,,1
+OPD-QB6KXD4V,2,Emergency/Casualty,1,,1
+OPD-WAGSDRDB,5,General Medicine,0,,1
+OPD-PERKQHGX,3,General Medicine,0,,1
+OPD-LLUTJJKJ,5,General Medicine,0,,1
+OPD-K7S4X58X,3,Pulmonology/Chest & TB,0,,1
+OPD-ULKI8OEM,4,Orthopaedics,0,,1
+OPD-M63SCNTN,4,General Surgery,0,,1
+OPD-SDSLHL3K,3,General Medicine,0,,1
+OPD-YBWRFXV4,4,Paediatrics,0,,1
+OPD-T24LFXL6,5,Paediatrics,0,,1
+OPD-3BYZTQ8R,5,General Medicine,0,,1
+OPD-LTHEAGNO,5,General Medicine,0,,1
+OPD-HQNM3LTU,5,Dental,0,,1
+OPD-F3CBH26X,2,Emergency/Casualty,1,,1
+OPD-2DT8MI85,3,Cardiology,0,,1
+OPD-2TKLCLB1,4,General Medicine,0,,1
+OPD-KIKPPF48,5,General Medicine,0,,1
+OPD-1J66AZNQ,5,Orthopaedics,0,,1
+OPD-J09KFTQ4,5,Ophthalmology,0,,1
+OPD-MGDQBV53,5,Orthopaedics,0,,1
+OPD-ZMZ4JO4I,3,Obstetrics & Gynaecology,0,,1
+OPD-V44M4AHK,5,Obstetrics & Gynaecology,0,,1
+OPD-MAQEN0QR,4,General Medicine,0,,1
+OPD-6P2DUEYH,4,Paediatrics,0,,1
+OPD-B8N7G47P,3,Pulmonology/Chest & TB,0,,1
+OPD-Y9ZNGQDL,4,General Medicine,0,,1
+OPD-19G9TAEK,3,Pulmonology/Chest & TB,0,,1
+OPD-STVNBO0U,4,General Medicine,0,,1
+OPD-ZA65L5F5,5,Dental,0,,1
+OPD-FFZCQ5F1,4,General Medicine,0,,1
+OPD-8PC0HW5K,2,Emergency/Casualty,1,RF_SEPSIS_SIGNS,1
+OPD-7M1JUDMU,4,General Medicine,0,,1
+OPD-BFP1DINT,5,General Medicine,0,,1
+OPD-6Z98IDVT,4,General Medicine,0,,1
+OPD-TP0ZQEI9,3,General Medicine,0,,1
+OPD-A0FKXJAP,3,General Medicine,0,,1
+OPD-OM2E6BLT,4,Orthopaedics,0,,1
+OPD-ZSUCLIDZ,5,General Medicine,0,,1
+OPD-N7PH922U,4,General Medicine,0,,1
+OPD-7QUU3M0F,5,ENT,0,,1
+OPD-S5QLCVOX,5,Dermatology,0,,1
+OPD-5A6XU4BH,4,General Medicine,0,,1
+OPD-TCK3RSH9,4,Paediatrics,0,,1
+OPD-NYIAKCJ1,3,General Medicine,0,,1
+OPD-2WH3LQSU,4,Obstetrics & Gynaecology,0,,1
+OPD-IE4XRIK9,5,General Medicine,0,,1
+OPD-9LPXYEXW,5,General Medicine,0,,1
+OPD-FXD03M2I,4,Psychiatry,0,,1
+OPD-3J8HH56V,5,Dermatology,0,,1
+OPD-AANW26Z9,2,Emergency/Casualty,1,RF_SEIZURE;RF_TRAUMA_MAJOR,1
+OPD-Z3OOLBRL,5,Obstetrics & Gynaecology,0,,1
+OPD-6X1QSA0D,4,General Medicine,0,,1
+OPD-5XIOQSYA,4,General Medicine,0,,1
+OPD-P1R75CSM,3,General Medicine,0,,1
+OPD-1V52FAAR,4,General Medicine,0,,1
+OPD-ZKKDPMCW,4,Paediatrics,0,,1
+OPD-07YUF2I7,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-3IG0SAQR,5,General Medicine,0,,1
+OPD-FG6WV0OE,3,General Surgery,0,,1
+OPD-S30UIS2S,5,General Medicine,0,,1
+OPD-TU6J43JD,4,Dental,0,,1
+OPD-Z2807DEW,5,General Medicine,0,,1
+OPD-0NV43DHC,2,Emergency/Casualty,1,RF_STROKE_SIGNS,1
+OPD-8PM8RLW4,5,Dermatology,0,,1
+OPD-4CU7QN11,4,General Surgery,0,,1
+OPD-QSP0UUUI,5,General Medicine,0,,1
+OPD-HQQZNIS0,3,General Medicine,0,,1
+OPD-OTQYF0OG,4,General Medicine,0,,1
+OPD-VQF3HOCP,3,Paediatrics,0,,1
+OPD-GH3M9JTH,5,General Medicine,0,,1
+OPD-QXDM2UI1,3,General Medicine,0,,1
+OPD-36D23MFW,4,General Medicine,0,,1
+OPD-YTGQPFJT,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-UES59HUM,2,Emergency/Casualty,1,RF_ACUTE_PSYCHOSIS_AGITATION,1
+OPD-3FFNVYG9,3,General Medicine,0,,1
+OPD-IQEML8Q1,3,General Medicine,0,,1
+OPD-WS46QNV3,5,General Surgery,0,,1
+OPD-LDC0JLMZ,4,Orthopaedics,0,,1
+OPD-WREIVZ6N,5,Psychiatry,0,,1
+OPD-811Y5QRV,5,General Medicine,0,,1
+OPD-TCF6Y1BV,4,General Medicine,0,,1
+OPD-7FUBUEM3,5,ENT,0,,1
+OPD-4GW5JV0W,4,General Medicine,0,,1
+OPD-6Z0Z2GXU,5,Obstetrics & Gynaecology,0,,1
+OPD-27PXCLXB,4,Paediatrics,0,,1
+OPD-AFKZI9NC,3,General Medicine,0,,1
+OPD-96E4EES6,5,General Medicine,0,,1
+OPD-BR46PS9G,3,General Surgery,0,,1
+OPD-7PJVTUS4,4,General Medicine,0,,1
+OPD-FQANMFWB,5,Ophthalmology,0,,1
+OPD-EZBFUY3P,4,General Medicine,0,,1
+OPD-T1YI392A,5,Psychiatry,0,,1
+OPD-712NTD19,5,General Medicine,0,,1
+OPD-WJRSNITY,5,Ophthalmology,0,,1
+OPD-36MFSQHY,4,General Medicine,0,,1
+OPD-LH5MY4UL,3,Paediatrics,0,,1
+OPD-MZ4G5M1U,3,General Medicine,0,,1
+OPD-WL4FISPH,4,Dental,0,,1
+OPD-EIHAPTYH,5,Orthopaedics,0,,1
+OPD-R5LB4VE5,3,General Surgery,0,,1
+OPD-RJ4UU7TE,4,General Medicine,0,,1
+OPD-7LD3UIH5,5,Orthopaedics,0,,1
+OPD-XTJ8ABDD,4,General Surgery,0,,1
+OPD-Z6HJANGY,3,General Medicine,0,,1
+OPD-4UM7HN03,4,General Medicine,0,,1
+OPD-UUM2XWRG,4,Orthopaedics,0,,1
+OPD-XGUKWFFJ,5,Ophthalmology,0,,1
+OPD-SH65CENN,5,Paediatrics,0,,1
+OPD-FXUQ9FMK,5,Dermatology,0,,1
+OPD-83J5JEN2,4,Paediatrics,0,,1
+OPD-W7ILPYNK,5,General Medicine,0,,1
+OPD-KXSAOEHD,5,ENT,0,,1
+OPD-QJ93HUD4,5,General Medicine,0,,1
+OPD-EZK0TZ40,4,General Medicine,0,,1
+OPD-6HRNKJYF,3,Pulmonology/Chest & TB,0,,1
+OPD-MD4LUUPN,5,General Medicine,0,,1
+OPD-96PCXS67,5,Dermatology,0,,1
+OPD-H97WQBO9,4,General Surgery,0,,1
+OPD-839OAE0Y,4,Orthopaedics,0,,1
+OPD-BW47I0OK,4,General Medicine,0,,1
+OPD-MEAHCO4O,5,Psychiatry,0,,1
+OPD-HCNN0NYA,4,General Medicine,0,,1
+OPD-K4484DWH,3,Pulmonology/Chest & TB,0,,1
+OPD-Y66E310E,5,General Medicine,0,,1
+OPD-RGLIGB6X,4,Dental,0,,1
+OPD-3P49EYWM,5,Dermatology,0,,1
+OPD-Z32LKFA7,5,ENT,0,,1
+OPD-HJ4Y5GS9,5,General Medicine,0,,1
+OPD-BB0Q4D9B,4,General Surgery,0,,1
+OPD-2HDY10HH,4,General Medicine,0,,1
+OPD-GVZ8B46B,4,Paediatrics,0,,1
+OPD-W64DX1DA,3,General Medicine,0,,1
+OPD-LFTLAZU1,3,Paediatrics,0,,1
+OPD-X84DXV39,5,General Medicine,0,,1
+OPD-685XJNIH,4,Dental,0,,1
+OPD-PL60VQC4,4,Paediatrics,0,,1
+OPD-E6JNL9JX,5,General Medicine,0,,1
+OPD-BWGTFXQR,3,Obstetrics & Gynaecology,0,,1
+OPD-V3VVE0IR,4,General Surgery,0,,1
+OPD-NP5ZB2G4,4,Pulmonology/Chest & TB,0,,1
+OPD-SET9A3N1,5,General Medicine,0,,1
+OPD-3WA53V3E,4,Paediatrics,0,,1
+OPD-NUL5FDGG,5,Orthopaedics,0,,1
+OPD-F22DFQS6,4,General Medicine,0,,1
+OPD-BIPYWY2L,3,Paediatrics,0,,1
+OPD-ODXAA3L1,4,General Medicine,0,,1
+OPD-ZPJ93SOE,4,General Surgery,0,,1
+OPD-W6LXD7PK,4,Paediatrics,0,,1
+OPD-O51Q5ROI,5,General Medicine,0,,1
+OPD-2C02RRR1,4,General Medicine,0,,1
+OPD-2AWRG1V2,5,ENT,0,,1
+OPD-6W91QBSO,4,General Medicine,0,,1
+OPD-JH85SYIX,5,Paediatrics,0,,1
+OPD-MI51E6DD,3,Obstetrics & Gynaecology,0,,1
+OPD-CQSUFLVU,4,General Medicine,0,,1
+OPD-C6X8AMNK,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEVERE_DEHYDRATION,1
+OPD-4EEVGGFH,5,General Surgery,0,,1
+OPD-SFXMO18Q,4,General Medicine,0,,1
+OPD-ACBIHGPJ,3,Pulmonology/Chest & TB,0,,1
+OPD-YO8EDAC6,4,Psychiatry,0,,1
+OPD-6J7YVOWC,4,General Medicine,0,,1
+OPD-Q1IPQCA4,5,ENT,0,,1
+OPD-OFIDEVRY,4,General Medicine,0,,1
+OPD-B3VREMS9,5,Dermatology,0,,1
+OPD-OAR961KD,5,Dental,0,,1
+OPD-FWT5XCKG,4,General Surgery,0,,1
+OPD-QXXXTFK1,5,Orthopaedics,0,,1
+OPD-H6PXAH31,4,General Medicine,0,,1
+OPD-SNVHJX9J,5,Obstetrics & Gynaecology,0,,1
+OPD-C8AM3QTP,4,Orthopaedics,0,,1
+OPD-1HOYSM91,5,Orthopaedics,0,,1
+OPD-SM1PHQX1,4,Obstetrics & Gynaecology,0,,1
+OPD-2Q6V721L,4,Orthopaedics,0,,1
+OPD-T4GYMB43,4,General Medicine,0,,1
+OPD-T11809KR,4,General Medicine,0,,1
+OPD-TPMHEBHJ,4,General Surgery,0,,0
+OPD-5LBRLW6R,5,Obstetrics & Gynaecology,0,,1
+OPD-FR0U1W4N,5,General Medicine,0,,1
+OPD-LMAX14G8,4,General Surgery,0,,1
+OPD-7V6S8Q0Q,5,Orthopaedics,0,,1
+OPD-WY7JOJFX,2,Emergency/Casualty,1,RF_POISONING,1
+OPD-6QE22CP5,5,Dental,0,,1
+OPD-R9VE9GPE,4,General Medicine,0,,1
+OPD-WX128H3H,5,General Surgery,0,,1
+OPD-S78IG27H,4,General Medicine,0,,1
+OPD-RNYD9RK6,4,General Medicine,0,,1
+OPD-DKLNSN6Y,2,Emergency/Casualty,1,RF_ACUTE_ABDOMEN,1
+OPD-CD7SSP49,3,General Medicine,0,,1
+OPD-BWZSYA1H,4,General Medicine,0,,1
+OPD-97R51B3N,3,Pulmonology/Chest & TB,0,,1
+OPD-TIE6YC2M,3,General Medicine,0,,1
+OPD-UTVEPHMG,3,Paediatrics,0,,1
+OPD-FHV7Y3OX,5,Dermatology,0,,1
+OPD-NG4LVZO3,2,Emergency/Casualty,1,RF_PREGNANCY_BLEEDING,1
+OPD-1VIT4VVU,4,General Medicine,0,,1
+OPD-DCVD25SH,4,Paediatrics,0,,1
+OPD-M9O4I5EK,5,Paediatrics,0,,1
+OPD-X91YVLAS,5,General Medicine,0,,1
+OPD-XA8Z3QBM,4,General Medicine,0,,1
+OPD-6IJ22OUT,4,General Medicine,0,,1
+OPD-BKD52MX1,5,Psychiatry,0,,1
+OPD-YJKAXDL2,4,General Medicine,0,,1
+OPD-XPR4FQ9S,5,General Medicine,0,,1
+OPD-UYWWEH8E,5,General Medicine,0,,1
+OPD-LUKJUIF9,4,General Surgery,0,,1
+OPD-N3ADGX48,4,General Medicine,0,,1
+OPD-BP4IDZWP,5,Dental,0,,1
+OPD-0ZO3IEM1,4,Paediatrics,0,,1
+OPD-WNU7FXDH,4,Paediatrics,0,,1
+OPD-OZQQ8Y9A,4,Orthopaedics,0,,1
+OPD-QKRZCOAB,5,General Medicine,0,,1
+OPD-LOKPD1XN,5,Ophthalmology,0,,1
+OPD-TFEA46UL,4,General Surgery,0,,1
+OPD-9LE3Y8AI,5,ENT,0,,1
+OPD-LX6DU5CU,4,General Surgery,0,,1
+OPD-N29QVOO0,3,General Medicine,0,,1
+OPD-O5ZIVNMK,5,General Medicine,0,,1
+OPD-PNZRL8E7,4,Orthopaedics,0,,1
+OPD-81I2BN8D,5,Obstetrics & Gynaecology,0,,1
+OPD-BIWC1JMA,3,General Medicine,0,,1
+OPD-3OCWGSA9,3,Paediatrics,0,,1
+OPD-ACRN59D0,3,Pulmonology/Chest & TB,0,,1
+OPD-9X1NNSRE,3,General Surgery,0,,1
+OPD-TQRBQDWP,4,General Medicine,0,,1
+OPD-26UWQNMD,4,Pulmonology/Chest & TB,0,,1
+OPD-JNZRWUH7,5,Obstetrics & Gynaecology,0,,1
+OPD-H61AGL9W,4,General Medicine,0,,1
+OPD-P12W7AYJ,5,General Medicine,0,,1
+OPD-Z7B12TDU,3,General Medicine,0,,1
+OPD-HVST6KZ5,4,General Surgery,0,,1
+OPD-PVYEH2QU,4,General Surgery,0,,1
+OPD-NQRPH1IL,4,General Medicine,0,,1
+OPD-BYY9GSXT,4,General Medicine,0,,1
+OPD-2JJ0L7QG,5,Paediatrics,0,,1
+OPD-CDHWWZVT,4,ENT,0,,1
+OPD-D448OCLS,4,General Medicine,0,,1
+OPD-6540CPQW,5,General Medicine,0,,1
+OPD-KUP6SMS7,4,General Medicine,0,,1
+OPD-XZEZ1FJA,4,Orthopaedics,0,,1
+OPD-TLJALT5O,4,General Medicine,0,,1
+OPD-FMLEQA10,4,General Medicine,0,,1
+OPD-LJFFTIFC,3,Paediatrics,0,,1
+OPD-5JP5ANDW,4,General Medicine,0,,1
+OPD-JVYY8UZQ,4,General Medicine,0,,1
+OPD-KFSRVA7I,3,General Medicine,0,,1
+OPD-CGFT8DE6,4,Paediatrics,0,,1
+OPD-SATNZW0B,5,Dental,0,,1
+OPD-13J9DTH2,5,Obstetrics & Gynaecology,0,,1
+OPD-CCVKERXH,4,General Medicine,0,,1
+OPD-HN9F3ELO,2,Emergency/Casualty,1,RF_SEIZURE;RF_TRAUMA_MAJOR,1
+OPD-IDA1AQKY,5,Orthopaedics,0,,1
+OPD-M8EWVCWI,4,Orthopaedics,0,,1
+OPD-E7A2RPQZ,2,Emergency/Casualty,1,,1
+OPD-FKO47CCO,5,General Medicine,0,,1
+OPD-HKCLOJ3B,4,General Medicine,0,,1
+OPD-TPWFODTC,3,General Medicine,0,,1
+OPD-PTTSDF6K,4,General Surgery,0,,1
+OPD-UIZJWY0V,3,General Medicine,0,,1
+OPD-0Q6E0THG,4,General Medicine,0,,1
+OPD-JFNQKC4D,5,Obstetrics & Gynaecology,0,,1
+OPD-W446M8XB,5,Ophthalmology,0,,1
+OPD-K5593W3C,3,Paediatrics,0,,1
+OPD-UL6A66VA,5,General Medicine,0,,1
+OPD-LWJ986MD,4,General Medicine,0,,1
+OPD-XTV5M7AZ,3,General Medicine,0,,1
+OPD-66U0YV2T,4,General Surgery,0,,1
+OPD-5KN6Q527,5,Dermatology,0,,1
+OPD-ZZH0VE2G,4,General Medicine,0,,1
+OPD-NQ5OFEXI,4,General Surgery,0,,1
+OPD-50R850AA,4,General Medicine,0,,1
+OPD-V430CTNL,4,General Medicine,0,,1
+OPD-Y85K4EKU,4,Paediatrics,0,,0
+OPD-0D9G83VN,4,General Medicine,0,,1
+OPD-WA1PVKUA,4,General Medicine,0,,1
+OPD-OCVRR4DD,4,Orthopaedics,0,,1
+OPD-T5QZ1W82,3,Paediatrics,0,,1
+OPD-XXO7X2YC,4,Pulmonology/Chest & TB,0,,1
+OPD-Q5WB29UT,5,Dermatology,0,,1
+OPD-46UIU0TD,2,Emergency/Casualty,1,,1
+OPD-JAK9GOOW,4,General Medicine,0,,1
+OPD-5RD29J06,4,General Medicine,0,,1
+OPD-LVOGK93U,5,Orthopaedics,0,,1
+OPD-KWIJRV3L,5,General Medicine,0,,1
+OPD-IUGP46JN,5,General Medicine,0,,1
+OPD-OVGOY4V8,4,ENT,0,,1
+OPD-FIHT36HR,4,Pulmonology/Chest & TB,0,,1
+OPD-AMUQV5LN,4,Orthopaedics,0,,1
+OPD-C9R9057X,5,General Medicine,0,,1
+OPD-ZWBEVPBR,5,Orthopaedics,0,,1
+OPD-E4IFD1ER,4,General Medicine,0,,1
+OPD-EE42E2ML,4,General Medicine,0,,1
+OPD-0KY2FFKY,3,General Medicine,0,,1
+OPD-H1VWLSBH,5,Obstetrics & Gynaecology,0,,1
+OPD-UQC98EGZ,5,Ophthalmology,0,,1
+OPD-60AU5OYW,4,Orthopaedics,0,,1
+OPD-GWKAJOVF,4,General Surgery,0,,1
+OPD-6BEXRIF3,5,Dental,0,,1
+OPD-EJTFSDM6,4,General Medicine,0,,1
+OPD-6JOUBE1H,5,Ophthalmology,0,,1
+OPD-0BIDGHJN,5,Orthopaedics,0,,1
+OPD-7N9KZ2E2,5,General Medicine,0,,1
+OPD-IAMSR4VK,4,General Medicine,0,,1
+OPD-PIW476XQ,5,Pulmonology/Chest & TB,0,,1
+OPD-68CERRWV,5,Ophthalmology,0,,1
+OPD-PBP4ZAM1,4,General Medicine,0,,1
+OPD-V4MGJTAR,3,Pulmonology/Chest & TB,0,,1
+OPD-ZV0DMXRU,5,Orthopaedics,0,,1
+OPD-6AIY777Q,5,Orthopaedics,0,,1
+OPD-Y7A0I7IG,4,General Surgery,0,,1
+OPD-XCOA3G6O,5,Dental,0,,1
+OPD-O7FPBCLH,4,General Surgery,0,,1
+OPD-QRGFC5G8,3,General Medicine,0,,1
+OPD-D2WY4CC0,5,Orthopaedics,0,,1
+OPD-Z9CLCR1T,4,General Medicine,0,,1
+OPD-RF15GFQU,4,General Medicine,0,,1
+OPD-0OY8RPH5,4,Paediatrics,0,,1
+OPD-3450CSZS,3,General Medicine,0,,1
+OPD-JFSTGAZ0,3,Paediatrics,0,,1
+OPD-QL1MMTMU,5,Paediatrics,0,,1
+OPD-S76JFCM7,3,General Medicine,0,,1
+OPD-MEY9IU50,5,Orthopaedics,0,,1
+OPD-CHETCP0M,3,General Surgery,0,,1
+OPD-DFJNJ08W,4,ENT,0,,1
+OPD-1CF5LU1Y,5,General Medicine,0,,1
+OPD-L0B6JT45,3,General Medicine,0,,1
+OPD-0BP5RQ39,5,Obstetrics & Gynaecology,0,,1
+OPD-ODPQ0AAO,5,Obstetrics & Gynaecology,0,,1
+OPD-P4IECNKE,4,Pulmonology/Chest & TB,0,,1
+OPD-IOLS1R4S,5,Dental,0,,1
+OPD-8PD11YNZ,3,General Surgery,0,,1
+OPD-MYWDUECF,4,General Surgery,0,,1
+OPD-GM7GMXNO,4,General Medicine,0,,1
+OPD-9K30MCBH,5,General Medicine,0,,1
+OPD-ZIOEPX7V,5,Orthopaedics,0,,1
+OPD-6R9LN7XB,4,Orthopaedics,0,,1
+OPD-8BH71NXS,3,General Surgery,0,,1
+OPD-RMNUW9LF,5,ENT,0,,1
+OPD-B2L7SGQZ,4,Psychiatry,0,,1
+OPD-C4UOC81Q,4,General Medicine,0,,1
+OPD-A9PQHW4C,4,General Medicine,0,,1
+OPD-SO0GG02B,4,Paediatrics,0,,1
+OPD-18C9M933,5,Orthopaedics,0,,1
+OPD-3V0KGNQ7,4,General Medicine,0,,1
+OPD-9GENC6V5,4,General Surgery,0,,1
+OPD-YPKH5621,4,General Medicine,0,,1
+OPD-NFEAR6SG,4,Orthopaedics,0,,1
+OPD-KTERKGWK,5,General Medicine,0,,1
+OPD-H9QLMMB0,4,Ophthalmology,0,,1
+OPD-KEXAR9PA,5,Dermatology,0,,1
+OPD-4LTCNDV3,4,General Medicine,0,,1
+OPD-EG0WJ8U4,5,ENT,0,,1
+OPD-DJCT06QD,5,Dermatology,0,,1
+OPD-QSFWALO3,3,Paediatrics,0,,1
+OPD-5IJ5Q9XI,2,Emergency/Casualty,1,RF_ACUTE_ABDOMEN,1
+OPD-NIWMTWHO,2,Emergency/Casualty,1,RF_ACUTE_ABDOMEN,1
+OPD-YKXQWNZU,5,General Medicine,0,,1
+OPD-R0OY2B4B,4,General Medicine,0,,1
+OPD-BPD3ER30,3,Obstetrics & Gynaecology,0,,1
+OPD-SEU16JF1,4,General Medicine,0,,1
+OPD-HFPZHT58,5,General Medicine,0,,1
+OPD-87AXJYYP,3,Pulmonology/Chest & TB,0,,1
+OPD-3NGMDHVM,4,General Medicine,0,,1
+OPD-7HZ0LOMH,5,Dental,0,,1
+OPD-M9Y125FK,4,General Surgery,0,,1
+OPD-6FQC9SBO,4,Orthopaedics,0,,1
+OPD-TWWYY5Y6,4,Dental,0,,1
+OPD-Q1X0GO0B,4,General Medicine,0,,1
+OPD-QEU6QYF7,3,General Medicine,0,,1
+OPD-EL077Q2Z,2,Emergency/Casualty,1,RF_DENGUE_WARNING,1
+OPD-2EMOXQ2D,5,Dermatology,0,,1
+OPD-9TLN8DVJ,4,Orthopaedics,0,,1
+OPD-XP0HA4QA,5,Obstetrics & Gynaecology,0,,1
+OPD-5IM5NCXE,4,General Medicine,0,,1
+OPD-1EC3LA3T,5,General Medicine,0,,1
+OPD-UH3HS78J,5,Pulmonology/Chest & TB,0,,1
+OPD-3XCCG5AT,4,General Surgery,0,,1
+OPD-HV95Q2BZ,3,Pulmonology/Chest & TB,0,,1
+OPD-3PATXJ6Y,4,General Surgery,0,,1
+OPD-ZKOZVPHJ,2,Emergency/Casualty,1,RF_EYE_EMERGENCY,1
+OPD-XNBFENOX,4,General Medicine,0,,1
+OPD-Q6UIPZF5,3,Pulmonology/Chest & TB,0,,1
+OPD-7LGBN8W3,5,Pulmonology/Chest & TB,0,,1
+OPD-ZZV2C4SZ,4,General Medicine,0,,1
+OPD-LKSOC31L,5,Ophthalmology,0,,1
+OPD-7UG07EH7,5,Paediatrics,0,,1
+OPD-528CNZXK,5,Pulmonology/Chest & TB,0,,1
+OPD-5IFB6ZB4,5,General Medicine,0,,1
+OPD-HM2WJDBX,3,Obstetrics & Gynaecology,0,,1
+OPD-LQNSZGYX,4,General Medicine,0,,1
+OPD-CLI93SOS,5,ENT,0,,1
+OPD-0MNM5KQV,4,Dental,0,,1
+OPD-KS5MP3N3,1,Emergency/Casualty,1,RF_ANAPHYLAXIS,1
+OPD-0P65HIHD,4,General Medicine,0,,1
+OPD-9T3ZSIAS,4,General Medicine,0,,1
+OPD-154AHK1U,3,General Surgery,0,,1
+OPD-LVUUOQO7,4,General Medicine,0,,1
+OPD-8HVAM5XG,5,Orthopaedics,0,,1
+OPD-QT626AOT,4,General Medicine,0,,1
+OPD-CMETZZWR,4,Paediatrics,0,,1
+OPD-TL0WTADM,4,General Medicine,0,,1
+OPD-QC6QLS29,4,Dental,0,,1
+OPD-RPLYTAXY,5,General Medicine,0,,1
+OPD-IQQB14S7,5,Psychiatry,0,,1
+OPD-R3RL6CXC,5,General Medicine,0,,1
+OPD-VWJ4T8YF,5,Ophthalmology,0,,1
+OPD-NQ9VLR2H,3,General Medicine,0,,1
+OPD-PBRGDEP1,4,General Medicine,0,,1
+OPD-KBLKOZUD,5,ENT,0,,1
+OPD-1K34XYRR,4,Orthopaedics,0,,1
+OPD-7ZJRCHXT,4,General Medicine,0,,1
+OPD-75LXX0EE,4,General Surgery,0,,1
+OPD-HE63Q9ZD,4,Pulmonology/Chest & TB,0,,1
+OPD-IDAPPYM7,4,Paediatrics,0,,1
+OPD-NM9DJZJT,5,Obstetrics & Gynaecology,0,,1
+OPD-634HMMFN,3,General Medicine,0,,1
+OPD-APGUB0W3,5,Obstetrics & Gynaecology,0,,1
+OPD-IG704E4I,5,Dental,0,,1
+OPD-GAYW58T7,4,General Medicine,0,,1
+OPD-61H5LZ9K,3,Pulmonology/Chest & TB,0,,1
+OPD-A3V9YLIA,4,General Medicine,0,,1
+OPD-G9JR7ZFL,5,General Medicine,0,,1
+OPD-RSQ4AL7T,4,Psychiatry,0,,1
+OPD-EUHD5AJ4,5,General Medicine,0,,1
+OPD-6780U37F,5,General Medicine,0,,1
+OPD-MFKFTHA8,5,Paediatrics,0,,1
+OPD-PFUCTSW9,4,General Medicine,0,,1
+OPD-QKITJF83,5,Dental,0,,1
+OPD-H3AWEQDM,5,Obstetrics & Gynaecology,0,,1
+OPD-YD5BPPOK,5,Psychiatry,0,,1
+OPD-KTG3R75N,5,Dental,0,,1
+OPD-DB79AEWN,5,General Medicine,0,,1
+OPD-T4BBDXMH,5,ENT,0,,1
+OPD-5MDPGFHD,5,Orthopaedics,0,,1
+OPD-2891TNYD,4,General Medicine,0,,1
+OPD-50NEY25E,3,Cardiology,0,,1
+OPD-JIA4PTYC,4,General Surgery,0,,1
+OPD-9NM91AI7,3,General Medicine,0,,1
+OPD-CA48TV1P,4,General Medicine,0,,1
+OPD-9PR2GP1I,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-QR7D3KNJ,3,General Medicine,0,,1
+OPD-11L2YDTU,3,General Medicine,0,,1
+OPD-VR1V7GVJ,5,Dental,0,,1
+OPD-A6BUJTAN,5,General Medicine,0,,1
+OPD-NN8V88SU,5,Orthopaedics,0,,1
+OPD-QA6DAMHV,5,Obstetrics & Gynaecology,0,,1
+OPD-UDZEFV5G,5,Dental,0,,1
+OPD-QUWA2M48,5,Obstetrics & Gynaecology,0,,1
+OPD-ISGUPMTE,4,General Surgery,0,,1
+OPD-PZMWUF4C,4,Pulmonology/Chest & TB,0,,1
+OPD-R7H87MKI,3,General Medicine,0,,1
+OPD-WNXZRZD2,3,Cardiology,0,,1
+OPD-77YMPKRI,5,Dental,0,,1
+OPD-Q74GOSH6,5,General Medicine,0,,1
+OPD-9NJ2T3SR,5,General Surgery,0,,1
+OPD-NGAFH4I1,5,ENT,0,,1
+OPD-KY075YY5,4,General Surgery,0,,1
+OPD-25GHRQJU,4,General Medicine,0,,1
+OPD-W4R9VNWS,3,Paediatrics,0,,1
+OPD-ZA48WB3M,4,General Medicine,0,,1
+OPD-P9ME7HS9,4,General Medicine,0,,1
+OPD-HQK8GXI1,3,General Surgery,0,,1
+OPD-Z507KOJ4,4,Orthopaedics,0,,1
+OPD-6JIVGXRF,5,Psychiatry,0,,1
+OPD-3TCFPEXY,4,General Surgery,0,,1
+OPD-KMRR8BTI,4,ENT,0,,1
+OPD-STNV69ZI,3,Pulmonology/Chest & TB,0,,1
+OPD-32V55FGY,4,Pulmonology/Chest & TB,0,,1
+OPD-4FRXMA4O,3,General Medicine,0,,1
+OPD-YDMM96Y4,4,Pulmonology/Chest & TB,0,,1
+OPD-0XEFHXPJ,4,Paediatrics,0,,1
+OPD-G2AK8D0Y,4,General Surgery,0,,1
+OPD-VUZ5JLEH,4,Pulmonology/Chest & TB,0,,1
+OPD-EKJM73X9,4,Paediatrics,0,,1
+OPD-LK40RONJ,4,Obstetrics & Gynaecology,0,,1
+OPD-DNWBZ2D1,2,Emergency/Casualty,1,,1
+OPD-N1PTMX79,5,Dermatology,0,,1
+OPD-6EE7GZN2,4,General Surgery,0,,1
+OPD-CCVIA6RI,4,General Surgery,0,,1
+OPD-5RT5A9UP,3,General Medicine,0,,1
+OPD-DXACBKHJ,3,Pulmonology/Chest & TB,0,,1
+OPD-840ILJ0B,4,General Medicine,0,,1
+OPD-8B85M4VO,4,General Medicine,0,,1
+OPD-PJNJ306E,5,Dental,0,,1
+OPD-QR0ZUNOH,5,General Medicine,0,,1
+OPD-JVCE5JJT,4,General Medicine,0,,1
+OPD-4AAQVM3W,4,General Medicine,0,,1
+OPD-SW471YMR,5,Orthopaedics,0,,1
+OPD-0Z6AICXB,5,Paediatrics,0,,1
+OPD-O8SQQJM3,5,Dermatology,0,,1
+OPD-U8MM3MYK,4,Pulmonology/Chest & TB,0,,1
+OPD-OW6N4L1G,3,General Medicine,0,,1
+OPD-DRJM3RDN,4,General Medicine,0,,1
+OPD-1HA9NQLS,3,General Medicine,0,,1
+OPD-WILJT296,4,Paediatrics,0,,1
+OPD-8LSWAAR9,4,ENT,0,,1
+OPD-RPI6IDNP,5,Ophthalmology,0,,1
+OPD-SCK85H7S,4,General Medicine,0,,1
+OPD-N1AKVQ09,5,Dental,0,,1
+OPD-ZDMFFAQ3,5,General Medicine,0,,1
+OPD-IF9VDS8D,5,Ophthalmology,0,,1
+OPD-SWL1XPR7,3,General Medicine,0,,1
+OPD-JPEMWWL3,4,General Medicine,0,,1
+OPD-QWUOO59U,5,Paediatrics,0,,1
+OPD-DDXDC02D,4,ENT,0,,1
+OPD-5FSVR792,4,General Medicine,0,,1
+OPD-J6LEZUTZ,5,General Medicine,0,,1
+OPD-SOQ1WIVD,4,Paediatrics,0,,1
+OPD-8KD0553Q,3,General Medicine,0,,1
+OPD-ML3AROEF,5,Orthopaedics,0,,1
+OPD-2AU2OVUJ,4,Paediatrics,0,,1
+OPD-VMXAT7PY,5,ENT,0,,1
+OPD-DKC065WB,2,Emergency/Casualty,1,RF_RESP_DISTRESS,1
+OPD-JHUFUBS0,3,Pulmonology/Chest & TB,0,,1
+OPD-AADFTRHP,4,Orthopaedics,0,,1
+OPD-VV4Y4OG1,5,Obstetrics & Gynaecology,0,,1
+OPD-ATTIDOZ7,5,Dental,0,,1
+OPD-OTBF3YZR,4,General Medicine,0,,1
+OPD-HT7WHOK8,3,General Medicine,0,,1
+OPD-RTCIJHYK,4,General Surgery,0,,1
+OPD-EPX9ZRJG,4,General Surgery,0,,1
+OPD-MGACIQ6Q,4,General Medicine,0,,1
+OPD-85SZX1BR,5,Dental,0,,1
+OPD-PFHXK9M8,5,Orthopaedics,0,,1
+OPD-F0M4G4BQ,5,General Medicine,0,,1
+OPD-074JI6RQ,4,Dental,0,,1
+OPD-4ARJS43T,5,Ophthalmology,0,,1
+OPD-J5F0GO8K,3,General Medicine,0,,1
+OPD-R73I5JKK,3,General Medicine,0,,1
+OPD-U9LQO36C,5,Obstetrics & Gynaecology,0,,1
+OPD-IYG9X4SL,3,General Medicine,0,,1
+OPD-ZV2AAHQ6,4,General Surgery,0,,1
+OPD-Z0EQ7RE0,4,Pulmonology/Chest & TB,0,,1
+OPD-EHZCLDM5,5,General Medicine,0,,1
+OPD-QHB5RJLP,4,Paediatrics,0,,1
+OPD-9F100VLO,5,Obstetrics & Gynaecology,0,,1
+OPD-AGSFUGKW,3,Obstetrics & Gynaecology,0,,1
+OPD-VKQ5CFHK,2,Emergency/Casualty,1,RF_PREGNANCY_BLEEDING,0
+OPD-NR2OV3G5,5,Dental,0,,1
+OPD-LAN2QTZ3,5,General Medicine,0,,1
+OPD-UOXU78WG,5,General Medicine,0,,1
+OPD-IAFX1IPC,2,Emergency/Casualty,1,,1
+OPD-KJR87ICI,5,General Medicine,0,,1
+OPD-CRKYV6SJ,5,Dermatology,0,,1
+OPD-16CO3SJZ,4,Orthopaedics,0,,1
+OPD-AD1Y9MWI,5,ENT,0,,1
+OPD-SVQ7XDXC,5,Dermatology,0,,1
+OPD-NJ03OG97,5,General Medicine,0,,1
+OPD-AZ4AQEZ9,4,General Medicine,0,,1
+OPD-RCDD7WK3,4,Orthopaedics,0,,1
+OPD-J1XQ801Z,5,General Medicine,0,,1
+OPD-MY4NXQXM,5,Dermatology,0,,1
+OPD-INZKGMF5,5,Obstetrics & Gynaecology,0,,1
+OPD-E07EPRWZ,5,General Medicine,0,,1
+OPD-5DUAJGHI,3,General Medicine,0,,1
+OPD-IOBGBLYL,4,Orthopaedics,0,,1
+OPD-RJHXWYHE,5,ENT,0,,1
+OPD-B0MLBDIA,3,Paediatrics,0,,1
+OPD-DJRQ4R2H,4,General Medicine,0,,1
+OPD-KA6QZ93R,4,Paediatrics,0,,1
+OPD-1SYK2KF9,3,General Medicine,0,,1
+OPD-DX9NBIEG,4,General Medicine,0,,1
+OPD-WRU43TNB,5,ENT,0,,1
+OPD-89N8ZP82,5,General Medicine,0,,1
+OPD-4AD2IVN3,4,General Medicine,0,,1
+OPD-VLRT2F6Y,4,General Surgery,0,,1
+OPD-E8RDDMWX,5,General Medicine,0,,1
+OPD-MQ1940HQ,3,General Medicine,0,,1
+OPD-XA5YRPDH,4,ENT,0,,1
+OPD-763U7X8G,2,Emergency/Casualty,1,RF_POISONING,1
+OPD-FAV8Z0YO,4,General Medicine,0,,1
+OPD-KPT5WWFJ,3,Paediatrics,0,,1
+OPD-J3CY66XW,3,General Surgery,0,,1
+OPD-MQ6JLE5D,4,General Surgery,0,,1
+OPD-3EHBE17O,5,Dermatology,0,,1
+OPD-EWTQANZN,4,General Medicine,0,,1
+OPD-A6CEWWK2,4,General Medicine,0,,1
+OPD-QVTMGYRM,4,Paediatrics,0,,1
+OPD-THOXD1RM,4,General Medicine,0,,1
+OPD-JOF52R6Z,4,General Medicine,0,,1
+OPD-7YRNLWEJ,4,General Medicine,0,,1
+OPD-T8LVBA6D,3,General Medicine,0,,1
+OPD-UVRG7SRB,4,General Medicine,0,,1
+OPD-WMBLWYQ1,4,General Medicine,0,,1
+OPD-CYMIL7L2,4,General Medicine,0,,1
+OPD-SO6D3AXZ,4,General Medicine,0,,1
+OPD-H8YGQDLV,4,Obstetrics & Gynaecology,0,,1
+OPD-2SJXKL4V,2,Emergency/Casualty,1,,1
+OPD-CPPN528I,5,Orthopaedics,0,,1
+OPD-MTHHY45Y,3,Pulmonology/Chest & TB,0,,1
+OPD-4AUI143S,4,General Medicine,0,,1
+OPD-QMICWFN1,4,Dental,0,,1
+OPD-9SYHTGV7,4,General Medicine,0,,1
+OPD-47953ZJB,4,General Medicine,0,,1
+OPD-7DGI3RTL,5,General Medicine,0,,1
+OPD-MLUBN8A9,4,General Medicine,0,,1
+OPD-L0EU9DFW,3,General Medicine,0,,1
+OPD-JFXMEL4M,4,Orthopaedics,0,,1
+OPD-H7C8UMP0,4,General Medicine,0,,1
+OPD-4BUE8DJP,4,General Medicine,0,,1
+OPD-NRAMTWPB,1,Emergency/Casualty,1,RF_POISONING,1
+OPD-LA29SU32,4,General Surgery,0,,1
+OPD-UTS7FM49,4,General Medicine,0,,1
+OPD-FZ7C8VLS,4,General Surgery,0,,1
+OPD-CCGHMG3F,4,Pulmonology/Chest & TB,0,,1
+OPD-7RE0OVK9,4,General Medicine,0,,1
+OPD-21LD86NF,5,General Medicine,0,,1
+OPD-ZXVMK9AL,5,Dental,0,,1
+OPD-KENKFVZC,4,General Medicine,0,,1
+OPD-09V1GOYL,3,General Medicine,0,,1
+OPD-CGVFI867,3,Obstetrics & Gynaecology,0,,1
+OPD-K0L95FMB,3,General Medicine,0,,1
+OPD-V18AL0BI,4,ENT,0,,1
+OPD-OOFFDC0F,4,General Medicine,0,,1
+OPD-H47L00UU,5,Ophthalmology,0,,1
+OPD-LH8Y86DJ,5,Dermatology,0,,1
+OPD-XK0G71MR,4,Ophthalmology,0,,1
+OPD-8Y39YV1G,4,Orthopaedics,0,,1
+OPD-W6YRE5WG,3,General Surgery,0,,1
+OPD-E1TEN5B5,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-Z37DCFKC,5,Ophthalmology,0,,1
+OPD-HLWVM30V,5,Obstetrics & Gynaecology,0,,1
+OPD-BLX3LA02,3,General Medicine,0,,1
+OPD-TMDNVGJT,4,Orthopaedics,0,,1
+OPD-DMY44P1G,4,Dental,0,,1
+OPD-ROWJ6C0M,4,Dental,0,,1
+OPD-TJKAHGCC,4,Dental,0,,1
+OPD-TXW0OOOR,4,Paediatrics,0,,1
+OPD-0RDKAGEU,2,Emergency/Casualty,1,,1
+OPD-394PXPT5,5,Paediatrics,0,,1
+OPD-7PRQYFRR,5,Dental,0,,1
+OPD-R8A4EESZ,4,General Medicine,0,,1
+OPD-MGV72MB7,4,Paediatrics,0,,1
+OPD-2DUB42W8,5,Psychiatry,0,,1
+OPD-60ATFC4C,4,Orthopaedics,0,,1
+OPD-4FPTHEZI,5,General Medicine,0,,1
+OPD-W5JBGM94,4,Psychiatry,0,,1
+OPD-IN89AEIM,5,General Medicine,0,,1
+OPD-WSEYEJBF,3,General Surgery,0,,1
+OPD-IGBR6FIH,4,Paediatrics,0,,1
+OPD-ZBC27TNW,5,Psychiatry,0,,1
+OPD-YV1211BU,4,General Surgery,0,,1
+OPD-8QY1XDJI,5,Paediatrics,0,,1
+OPD-UN12OH4Z,5,General Medicine,0,,1
+OPD-TX6Y2D0T,4,General Surgery,0,,1
+OPD-FJNRWPY4,3,General Medicine,0,,1
+OPD-0AG3EZK0,3,General Medicine,0,,1
+OPD-AJ2WLSUL,5,ENT,0,,1
+OPD-INQNBHN5,3,General Surgery,0,,1
+OPD-OD2LU14H,3,Pulmonology/Chest & TB,0,,1
+OPD-MKHP80P4,3,General Medicine,0,,1
+OPD-3HXOED7X,3,General Surgery,0,,1
+OPD-N47RX237,5,Obstetrics & Gynaecology,0,,1
+OPD-E2J4JO06,4,General Medicine,0,,1
+OPD-2ZOKPZ8M,5,General Medicine,0,,1
+OPD-QM5UL20N,4,General Medicine,0,,1
+OPD-PFQ13W7Y,4,General Medicine,0,,1
+OPD-XBFM14TX,4,Orthopaedics,0,,1
+OPD-AZZUOEK5,4,Orthopaedics,0,,1
+OPD-NSBAXGGS,2,Emergency/Casualty,1,RF_DKA_SIGNS,1
+OPD-GYLSTN52,5,Paediatrics,0,,1
+OPD-1T664QQQ,3,General Medicine,0,,1
+OPD-2KBFYXDN,4,General Medicine,0,,1
+OPD-BXX08ZQ5,5,Ophthalmology,0,,1
+OPD-UTBV82W7,3,General Surgery,0,,1
+OPD-HU6ACJRS,5,General Medicine,0,,1
+OPD-I8SVWV48,4,General Surgery,0,,1
+OPD-CPLWC8M7,3,General Medicine,0,,1
+OPD-7S2FWDWI,3,General Medicine,0,,1
+OPD-5H3O658O,4,Paediatrics,0,,1
+OPD-SDTZK8Q9,5,General Medicine,0,,1
+OPD-D09YRXVD,4,Orthopaedics,0,,1
+OPD-K213VD9B,5,General Medicine,0,,1
+OPD-WG3FPET5,3,General Surgery,0,,1
+OPD-J77MH0AT,4,General Medicine,0,,1
+OPD-HV4Z4P0B,4,Paediatrics,0,,1
+OPD-7RLBE8QT,4,General Surgery,0,,1
+OPD-EWEYAL4K,4,General Surgery,0,,1
+OPD-TOC6VL5M,4,General Surgery,0,,1
+OPD-2PH6MHEZ,4,General Medicine,0,,1
+OPD-8JK59U8K,5,Dental,0,,1
+OPD-WZ5T0B5P,4,General Medicine,0,,1
+OPD-D7DJCB8M,5,General Medicine,0,,1
+OPD-DXLLJIBU,4,General Medicine,0,,1
+OPD-9NL23P2H,5,General Medicine,0,,1
+OPD-61O9KTME,4,General Medicine,0,,1
+OPD-JMCSWJKT,4,Pulmonology/Chest & TB,0,,1
+OPD-J5EH4ED7,3,General Surgery,0,,1
+OPD-0BYQQ2MH,5,General Medicine,0,,1
+OPD-UN5OT0B1,4,Ophthalmology,0,,1
+OPD-NMQEF9CC,4,General Medicine,0,,1
+OPD-9RFQEN3C,5,General Surgery,0,,1
+OPD-ET2LBBVM,3,General Medicine,0,,1
+OPD-U0DLLWW6,4,General Medicine,0,,1
+OPD-HK75SCES,4,General Medicine,0,,1
+OPD-4G3WPCCN,4,General Medicine,0,,1
+OPD-43F87S5H,5,Pulmonology/Chest & TB,0,,1
+OPD-V23C50BU,5,General Medicine,0,,1
+OPD-YRWMQNQM,4,General Medicine,0,,1
+OPD-4JWX1NBG,5,Ophthalmology,0,,1
+OPD-YVYK0BEC,4,General Medicine,0,,1
+OPD-KPGR538U,4,General Medicine,0,,1
+OPD-LRJYWNXV,3,Paediatrics,0,,1
+OPD-I2OWB2MZ,2,Emergency/Casualty,1,RF_DENGUE_WARNING,1
+OPD-OTROZOJF,5,General Surgery,0,,1
+OPD-6ZFER539,4,General Surgery,0,,1
+OPD-MSR5UDMJ,5,General Medicine,0,,1
+OPD-KPE1GOYF,5,Obstetrics & Gynaecology,0,,1
+OPD-8655LSBE,4,General Medicine,0,,1
+OPD-FIL2BJ3D,4,Paediatrics,0,,1
+OPD-B24BS61L,5,General Medicine,0,,1
+OPD-NSXYM5KY,3,General Medicine,0,,1
+OPD-DN31LJ3O,3,Obstetrics & Gynaecology,0,,1
+OPD-L0CLOTFT,4,General Medicine,0,,1
+OPD-1UBI06MV,5,Dermatology,0,,1
+OPD-Z70TZDVT,3,Orthopaedics,0,,1
+OPD-NQFG5QTO,3,General Surgery,0,,1
+OPD-CLXNTH3F,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEVERE_DEHYDRATION,1
+OPD-6Q1GRN4H,3,General Medicine,0,,1
+OPD-KGF9O4RW,5,General Surgery,0,,1
+OPD-5CKCFW5U,4,General Medicine,0,,1
+OPD-73GE288M,5,General Medicine,0,,1
+OPD-IV7CGCPP,4,General Medicine,0,,1
+OPD-SN4W3E5I,4,General Medicine,0,,1
+OPD-62WMIGK4,4,General Medicine,0,,1
+OPD-KEZW8QW9,5,Dermatology,0,,1
+OPD-H6YQV4RW,4,Paediatrics,0,,1
+OPD-YZPXFRIO,5,General Medicine,0,,1
+OPD-E8HZ35MG,4,Orthopaedics,0,,1
+OPD-74E16VDH,5,Ophthalmology,0,,1
+OPD-LB5PX23E,5,General Medicine,0,,1
+OPD-5SW42UG2,3,General Medicine,0,,1
+OPD-BMU5WWAS,2,Emergency/Casualty,1,RF_THUNDERCLAP_HEADACHE,1
+OPD-9SGPLU3T,3,General Medicine,0,,1
+OPD-FOJPM785,3,General Surgery,0,,1
+OPD-BZ4T9BBD,4,General Surgery,0,,1
+OPD-A407KNNE,4,Orthopaedics,0,,1
+OPD-ETAJI7OS,4,General Medicine,0,,1
+OPD-JFDINL3T,4,General Medicine,0,,1
+OPD-MNRP7LHZ,3,Pulmonology/Chest & TB,0,,1
+OPD-56T3XIU5,3,General Medicine,0,,1
+OPD-VU7T2JC7,4,Pulmonology/Chest & TB,0,,1
+OPD-L8A58K2S,5,General Medicine,0,,1
+OPD-2E46NX9D,4,General Surgery,0,,1
+OPD-KJAFOMA9,4,ENT,0,,1
+OPD-Z9A7VAOE,4,General Medicine,0,,1
+OPD-K8MF34QL,4,General Medicine,0,,1
+OPD-S0UC4ABH,4,General Medicine,0,,1
+OPD-TMCETUDP,4,Psychiatry,0,,1
+OPD-1LFQDXXP,4,Orthopaedics,0,,1
+OPD-H6CVC2PI,4,General Medicine,0,,1
+OPD-WCEUY66A,4,Orthopaedics,0,,1
+OPD-RGUYNRID,4,Orthopaedics,0,,1
+OPD-RVCUJ1XX,5,General Medicine,0,,1
+OPD-DL61P0PE,3,General Medicine,0,,1
+OPD-S6T3WJIU,5,Orthopaedics,0,,1
+OPD-PELTDYC6,5,Ophthalmology,0,,1
+OPD-7WDSPK2K,5,Orthopaedics,0,,1
+OPD-865YQAA0,4,General Medicine,0,,1
+OPD-QNGVX0UX,4,Paediatrics,0,,1
+OPD-06HKZB6V,4,Obstetrics & Gynaecology,0,,0
+OPD-O7USL3MJ,3,General Surgery,0,,1
+OPD-0X2Y2LGK,5,General Medicine,0,,1
+OPD-Y7FTBGEU,5,ENT,0,,1
+OPD-YPR5A6P1,4,General Medicine,0,,1
+OPD-5HEN69AM,5,Dental,0,,1
+OPD-B80MDAKX,5,Dental,0,,1
+OPD-5A8QVUTA,5,Paediatrics,0,,1
+OPD-4INGIDIW,4,General Medicine,0,,1
+OPD-4LDRXVX5,4,Paediatrics,0,,1
+OPD-0TQ85EVB,5,Paediatrics,0,,1
+OPD-NIC4SYAW,4,Paediatrics,0,,1
+OPD-0GVVDRO4,4,Dental,0,,1
+OPD-4JST4RD5,5,General Medicine,0,,1
+OPD-73X6O3HE,5,Dermatology,0,,1
+OPD-3FTHHF7J,5,Paediatrics,0,,1
+OPD-J6HCOLLP,3,Obstetrics & Gynaecology,0,,1
+OPD-2GIYPML5,4,General Medicine,0,,1
+OPD-HYTBOV4W,4,General Medicine,0,,1
+OPD-B6NZ491T,3,Pulmonology/Chest & TB,0,,1
+OPD-N661Z2DO,5,Dermatology,0,,1
+OPD-4QVQR03B,3,Orthopaedics,0,,1
+OPD-PL00UFNB,5,General Medicine,0,,1
+OPD-TNLMYPKU,5,Paediatrics,0,,1
+OPD-21D7F8QE,4,Orthopaedics,0,,1
+OPD-3HNQH8PR,4,Orthopaedics,0,,1
+OPD-7HIU0YK4,3,Cardiology,0,,1
+OPD-25TX2BBZ,4,Orthopaedics,0,,1
+OPD-74990SPT,4,General Medicine,0,,1
+OPD-I93X6393,5,Dermatology,0,,0
+OPD-WZ93GO2C,4,General Surgery,0,,1
+OPD-FXETW75M,5,Dental,0,,1
+OPD-S8P0VKSY,5,Obstetrics & Gynaecology,0,,1
+OPD-TRPHSHE5,4,Paediatrics,0,,1
+OPD-A4T43HVV,4,General Medicine,0,,1
+OPD-0RPULLMR,4,Pulmonology/Chest & TB,0,,1
+OPD-47RNW9VP,4,General Medicine,0,,1
+OPD-VNVZ9GDI,3,General Medicine,0,,1
+OPD-T7C3EEOG,5,Obstetrics & Gynaecology,0,,1
+OPD-GI65KGON,3,Paediatrics,0,,1
+OPD-SMTT5T36,4,General Medicine,0,,1
+OPD-RU1UE0J4,5,General Medicine,0,,1
+OPD-NOO1SHL5,4,Orthopaedics,0,,1
+OPD-KWU0KFM3,5,General Medicine,0,,1
+OPD-VSFQ8HGV,5,Ophthalmology,0,,1
+OPD-MEHMA41N,5,Obstetrics & Gynaecology,0,,1
+OPD-ODGGKTOR,4,General Surgery,0,,1
+OPD-LPZAP413,3,Orthopaedics,0,,1
+OPD-NGHBOQOI,4,General Medicine,0,,1
+OPD-WTHHJXD3,4,General Medicine,0,,1
+OPD-NEPZEOLI,3,General Medicine,0,,1
+OPD-6VRN2F6G,5,ENT,0,,1
+OPD-RWTYYONP,5,General Medicine,0,,1
+OPD-KI9ITYA9,4,General Medicine,0,,1
+OPD-T824QAXM,4,General Medicine,0,,1
+OPD-V0PSGUUA,4,General Medicine,0,,1
+OPD-GS918T2K,4,General Surgery,0,,1
+OPD-3VM5UXAG,5,Dental,0,,1
+OPD-ITQNB5BI,5,General Medicine,0,,1
+OPD-RRHUWVNH,4,General Medicine,0,,1
+OPD-ILHD5V70,4,General Medicine,0,,1
+OPD-TE72DPGP,4,Pulmonology/Chest & TB,0,,1
+OPD-YDE6JHXG,4,General Surgery,0,,1
+OPD-9XZSFPO8,4,General Medicine,0,,1
+OPD-PFQ0EHHW,4,General Medicine,0,,1
+OPD-SKL6E1WB,5,General Medicine,0,,1
+OPD-41UW5YA2,4,General Medicine,0,,1
+OPD-PMVMZWP0,4,Pulmonology/Chest & TB,0,,1
+OPD-L0ATT3QM,5,General Medicine,0,,1
+OPD-LX1ZTGS4,5,General Surgery,0,,1
+OPD-IKQWK94H,5,Orthopaedics,0,,1
+OPD-L8NF3VOV,5,Ophthalmology,0,,1
+OPD-QVG3YBMV,5,Dental,0,,1
+OPD-6H9L0RMS,4,General Surgery,0,,1
+OPD-7ZK9QXBC,4,Ophthalmology,0,,1
+OPD-PBD6O2CZ,4,General Medicine,0,,1
+OPD-SDUGMPH2,4,Orthopaedics,0,,1
+OPD-2T0FPATS,4,General Medicine,0,,1
+OPD-PK58OS33,5,Dermatology,0,,1
+OPD-ZP1WSCMD,4,General Medicine,0,,1
+OPD-PWND7R6P,4,Orthopaedics,0,,1
+OPD-YOGRBH1G,5,Ophthalmology,0,,1
+OPD-K6IRC2UQ,5,General Medicine,0,,0
+OPD-8F70EOYD,2,Emergency/Casualty,1,,1
+OPD-BDDO6CZF,4,General Medicine,0,,1
+OPD-M4W0KI4R,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEVERE_DEHYDRATION,1
+OPD-1DDEAV70,4,General Medicine,0,,1
+OPD-NCPYJG6Y,4,Orthopaedics,0,,1
+OPD-SL95W2W5,5,General Medicine,0,,1
+OPD-IJ4EY8SI,3,Cardiology,0,,1
+OPD-X99J080D,3,General Medicine,0,,1
+OPD-IMYJLHRG,4,Paediatrics,0,,1
+OPD-7YIYZG2T,4,Paediatrics,0,,1
+OPD-AN5R335J,5,Ophthalmology,0,,1
+OPD-MMA1AYKF,4,General Surgery,0,,1
+OPD-1W5LOF8C,5,General Medicine,0,,1
+OPD-57PB3M1U,4,Paediatrics,0,,1
+OPD-ON9AIG7J,4,Paediatrics,0,,1
+OPD-LYFMI716,4,General Medicine,0,,1
+OPD-PPXGC8P1,5,Obstetrics & Gynaecology,0,,1
+OPD-71E5H8GC,4,Obstetrics & Gynaecology,0,,1
+OPD-0F01MKJL,5,General Medicine,0,,1
+OPD-V8J43DLY,5,ENT,0,,0
+OPD-X5IXNH3H,5,Paediatrics,0,,1
+OPD-HZWLDIWU,4,General Surgery,0,,1
+OPD-1EP7X9YI,5,General Medicine,0,,1
+OPD-WWH77ZQD,3,Pulmonology/Chest & TB,0,,1
+OPD-J1238SGO,4,Psychiatry,0,,1
+OPD-A114G5GM,2,Emergency/Casualty,1,RF_ECLAMPSIA_SIGNS,1
+OPD-VJ34PHNI,5,Orthopaedics,0,,1
+OPD-LRNUT5D9,4,General Medicine,0,,1
+OPD-5CAVGYQB,5,General Medicine,0,,1
+OPD-IMQQV9LJ,4,General Surgery,0,,1
+OPD-L86H69C0,5,General Medicine,0,,1
+OPD-Y0O2TM12,5,Pulmonology/Chest & TB,0,,1
+OPD-8BL0V8S7,4,Ophthalmology,0,,1
+OPD-6X38XSK6,4,General Medicine,0,,1
+OPD-NTIDY1A4,4,General Medicine,0,,1
+OPD-8K0WSPGP,4,Orthopaedics,0,,1
+OPD-16WGWV89,5,Orthopaedics,0,,1
+OPD-HJ8WFHUE,5,General Medicine,0,,1
+OPD-9PQV1THY,5,Paediatrics,0,,1
+OPD-3YB0XXME,4,Orthopaedics,0,,1
+OPD-91K2UG6N,4,Orthopaedics,0,,1
+OPD-1IXU0PG9,5,Orthopaedics,0,,1
+OPD-4X5EMT5P,4,Paediatrics,0,,1
+OPD-7TBANEIN,4,Pulmonology/Chest & TB,0,,1
+OPD-LLMOBQTQ,4,General Medicine,0,,1
+OPD-DZV2R7OQ,4,Orthopaedics,0,,1
+OPD-QC2CU4MW,5,General Medicine,0,,1
+OPD-JP9M5HDK,3,General Surgery,0,,1
+OPD-1IHVVORA,5,Dental,0,,1
+OPD-R5ZNIHZ1,5,Dermatology,0,,1
+OPD-PRAJHQ79,4,Dental,0,,0
+OPD-3ARQP74W,5,Paediatrics,0,,0
+OPD-48FE8UGK,4,Obstetrics & Gynaecology,0,,1
+OPD-ZAYMWZYL,4,General Surgery,0,,1
+OPD-1HOMNS5Q,5,General Medicine,0,,1
+OPD-T9O52BMY,4,General Medicine,0,,1
+OPD-TTBRA7HC,3,General Medicine,0,,1
+OPD-07RX2Q7V,5,General Medicine,0,,1
+OPD-USZGRCID,4,General Medicine,0,,1
+OPD-O8P9Q6GI,5,Orthopaedics,0,,1
+OPD-3EJQLG49,3,General Surgery,0,,1
+OPD-WH6QLF8R,5,General Medicine,0,,1
+OPD-6MITR8QG,5,Obstetrics & Gynaecology,0,,1
+OPD-5CV27ZER,5,Ophthalmology,0,,1
+OPD-B8EW70YE,5,Obstetrics & Gynaecology,0,,1
+OPD-7L45RNE2,3,General Medicine,0,,1
+OPD-9Q7EEHAK,5,Dental,0,,1
+OPD-1VGMNDHO,4,Paediatrics,0,,1
+OPD-X7KUFRVB,4,General Medicine,0,,1
+OPD-JDZZG361,5,General Medicine,0,,1
+OPD-N3NWGP99,4,General Surgery,0,,1
+OPD-NOLL31D1,4,ENT,0,,1
+OPD-UXSBVXO1,5,Ophthalmology,0,,1
+OPD-LE9IQKBN,3,General Medicine,0,,1
+OPD-Y9LUWTCE,3,General Medicine,0,,1
+OPD-BNJ4GEIH,3,General Medicine,0,,1
+OPD-F4FE3H49,4,General Surgery,0,,1
+OPD-5EW50CMC,4,General Medicine,0,,1
+OPD-CWNINZJN,5,Dermatology,0,,1
+OPD-ETBTK5MF,5,General Medicine,0,,1
+OPD-VALE6LQI,5,Dermatology,0,,1
+OPD-OLD5RWFB,3,General Medicine,0,,1
+OPD-0R64TIIT,5,General Medicine,0,,1
+OPD-WO49ZQ4R,3,Obstetrics & Gynaecology,0,,1
+OPD-KD00FTLF,4,Dental,0,,1
+OPD-PYBBSXWH,5,General Medicine,0,,1
+OPD-52IGZDM4,5,ENT,0,,1
+OPD-5PK6BCFZ,5,General Medicine,0,,1
+OPD-J72XJ4HX,4,General Medicine,0,,1
+OPD-WHRTXGBS,4,General Medicine,0,,1
+OPD-LQ6E037H,4,General Surgery,0,,1
+OPD-BHTFOAYQ,4,General Medicine,0,,1
+OPD-B8F0OG57,4,Orthopaedics,0,,1
+OPD-1THJ3QNT,4,General Medicine,0,,1
+OPD-RL6THDAT,5,General Medicine,0,,1
+OPD-07BXHF24,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-TQNKZGOV,5,General Medicine,0,,1
+OPD-QGFVJD7X,3,General Surgery,0,,1
+OPD-AR8MPW12,5,ENT,0,,1
+OPD-CXO081VO,3,Pulmonology/Chest & TB,0,,1
+OPD-T36VRDWA,3,Paediatrics,0,,1
+OPD-KLZCLX55,5,ENT,0,,1
+OPD-E7O84115,4,General Medicine,0,,1
+OPD-U0WF2CW0,5,Obstetrics & Gynaecology,0,,1
+OPD-70D1QGAN,4,General Medicine,0,,1
+OPD-1EMM1KUK,3,General Medicine,0,,1
+OPD-JPJLHDQZ,4,Paediatrics,0,,1
+OPD-MWRSYT6J,4,Orthopaedics,0,,1
+OPD-KV122HHG,4,General Medicine,0,,1
+OPD-208T4TDY,4,General Medicine,0,,1
+OPD-4WA3OZR6,4,General Medicine,0,,1
+OPD-7O9VTJ0O,4,General Surgery,0,,1
+OPD-7STFFZIB,4,Pulmonology/Chest & TB,0,,1
+OPD-257YZ2J4,4,General Surgery,0,,1
+OPD-TLEBC8LJ,4,Paediatrics,0,,1
+OPD-JC7FRYUL,5,Orthopaedics,0,,1
+OPD-LHQHQ6DG,4,General Medicine,0,,1
+OPD-IUTYN7FQ,4,General Medicine,0,,1
+OPD-EECJWIM7,4,Obstetrics & Gynaecology,0,,1
+OPD-FLKIY20Y,3,General Medicine,0,,1
+OPD-8OL29PUJ,4,General Medicine,0,,1
+OPD-U5HN2MM7,4,Paediatrics,0,,1
+OPD-G8R1Y06O,3,Paediatrics,0,,1
+OPD-9O0TB79M,4,General Medicine,0,,1
+OPD-Z3OSVWY1,5,Dental,0,,1
+OPD-SPXOGQVI,5,Paediatrics,0,,1
+OPD-X5N57VO2,4,General Medicine,0,,1
+OPD-WINVYS1O,3,General Medicine,0,,1
+OPD-8LDEIQQN,4,General Medicine,0,,1
+OPD-B2QT3SFJ,5,Orthopaedics,0,,1
+OPD-5UQ3FY05,4,General Medicine,0,,1
+OPD-XIQ80G56,4,General Medicine,0,,1
+OPD-XW8X46TW,4,General Surgery,0,,1
+OPD-R7EJOPJ6,5,Dental,0,,1
+OPD-M7UWZBSD,3,Pulmonology/Chest & TB,0,,1
+OPD-ONSJUD21,1,Emergency/Casualty,1,RF_DENGUE_WARNING;RF_SEPSIS_SIGNS,1
+OPD-ERQRU9PT,5,General Medicine,0,,1
+OPD-NXBYD0QP,4,General Medicine,0,,1
+OPD-0WH9D11S,3,Pulmonology/Chest & TB,0,,1
+OPD-A0DHMH9G,4,Pulmonology/Chest & TB,0,,1
+OPD-C0YORUHP,5,ENT,0,,1
+OPD-NUF1E4B0,4,General Medicine,0,,1
+OPD-GUXVR0LJ,2,Emergency/Casualty,1,RF_SNAKEBITE,1
+OPD-GLWXIDUL,5,General Medicine,0,,1
+OPD-I7LWWL84,4,General Medicine,0,,1
+OPD-JUPS59ZY,3,General Medicine,0,,1
+OPD-BKY20IR5,5,General Surgery,0,,1
+OPD-PF1XOIWP,5,General Surgery,0,,1
+OPD-HG84V3HN,4,Paediatrics,0,,1
+OPD-HVO03Z0K,3,Paediatrics,0,,1
+OPD-YBLLTET2,4,General Medicine,0,,1
+OPD-4U3RQNQH,5,General Medicine,0,,1
+OPD-MV81BXKW,4,ENT,0,,1
+OPD-QRC04IMF,5,Pulmonology/Chest & TB,0,,1
+OPD-8LO9WRPY,3,General Medicine,0,,1
+OPD-I3TPCO7B,4,General Surgery,0,,1
+OPD-IHHWJXDY,4,General Surgery,0,,1
+OPD-4MJPQM6Y,3,Cardiology,0,,1
+OPD-DVIVP24E,4,Orthopaedics,0,,1
+OPD-GG4Q28Y5,5,Dermatology,0,,1
+OPD-B5OTI3IE,5,General Medicine,0,,1
+OPD-9VBNIWE1,4,General Medicine,0,,1
+OPD-5IECCS2I,4,General Medicine,0,,1
+OPD-SKE4IUOU,4,General Medicine,0,,1
+OPD-UO3R34FQ,4,General Medicine,0,,1
+OPD-2BRYQ225,4,General Medicine,0,,1
+OPD-IG5HN56X,4,General Medicine,0,,1
+OPD-WZFF8G9X,4,General Medicine,0,,1
+OPD-O64L6953,5,General Medicine,0,,1
+OPD-J2FJQGJP,5,Ophthalmology,0,,1
+OPD-QZ3LI39V,4,General Medicine,0,,1
+OPD-CZATM1DU,4,Paediatrics,0,,1
+OPD-UJ1Y9LQM,4,General Medicine,0,,1
+OPD-V0UF3I1L,4,Paediatrics,0,,1
+OPD-3HVZZEBE,5,General Medicine,0,,1
+OPD-2JQHY9OO,5,General Medicine,0,,1
+OPD-J8N3QM04,3,General Medicine,0,,1
+OPD-AAM5BBNN,3,General Medicine,0,,1
+OPD-QXU0SP9F,5,Ophthalmology,0,,1
+OPD-4NA4LKQP,4,Paediatrics,0,,1
+OPD-TL397HB5,4,General Surgery,0,,1
+OPD-D0FY0WO7,2,Emergency/Casualty,1,RF_PREGNANCY_BLEEDING,1
+OPD-T49W8WKM,4,General Medicine,0,,1
+OPD-CIRJP85R,3,Orthopaedics,0,,1
+OPD-3MXAQ60V,3,General Surgery,0,,1
+OPD-O46GH1L5,3,General Surgery,0,,1
+OPD-1V3CXAF7,3,General Surgery,0,,1
+OPD-1HNMR0SZ,4,ENT,0,,1
+OPD-LBP8MIUH,3,General Medicine,0,,1
+OPD-SCQ7DDF0,4,General Medicine,0,,1
+OPD-LW8RIMSL,4,Paediatrics,0,,1
+OPD-64X2LAZI,5,Orthopaedics,0,,1
+OPD-M6WUQ7HR,5,General Medicine,0,,1
+OPD-140EWYBT,5,Dermatology,0,,1
+OPD-LZUIYSKE,3,General Surgery,0,,1
+OPD-KMTCP3B5,4,General Medicine,0,,1
+OPD-WF8DRG6M,5,Dermatology,0,,1
+OPD-J3G7PWQA,5,General Medicine,0,,1
+OPD-C1MT6JJJ,4,General Medicine,0,,1
+OPD-N5UMC8O9,5,Obstetrics & Gynaecology,0,,1
+OPD-M0UT8GXN,4,General Medicine,0,,1
+OPD-UW85DIPD,4,General Medicine,0,,1
+OPD-MYJTZ772,4,General Medicine,0,,1
+OPD-TCHEPKER,5,General Medicine,0,,1
+OPD-Z3CFUR4H,3,General Medicine,0,,1
+OPD-ZM6QEXQD,2,Emergency/Casualty,1,RF_HYPOGLYCAEMIA,1
+OPD-QSFF02HL,4,Orthopaedics,0,,1
+OPD-LUVHQWL9,5,General Medicine,0,,1
+OPD-IB14URN2,4,General Medicine,0,,1
+OPD-RGHXURGX,4,General Medicine,0,,1
+OPD-TQUJ65QN,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEVERE_DEHYDRATION,1
+OPD-S2GWZJH4,3,General Medicine,0,,1
+OPD-1G5390G5,3,Obstetrics & Gynaecology,0,,1
+OPD-PRNMVTJG,5,General Medicine,0,,1
+OPD-Q7J8HTZP,4,General Medicine,0,,1
+OPD-TBLGDL2C,5,ENT,0,,1
+OPD-Q84M32Q2,4,General Medicine,0,,1
+OPD-00BAM190,4,General Medicine,0,,1
+OPD-D76ZANI5,3,General Medicine,0,,1
+OPD-0X9TDPEK,4,General Medicine,0,,1
+OPD-STWF5RIW,3,General Medicine,0,,1
+OPD-XADFFA3W,4,Orthopaedics,0,,1
+OPD-FD6B3UIC,5,Dental,0,,1
+OPD-YSWR2YW1,5,General Medicine,0,,1
+OPD-F2AM25E0,5,ENT,0,,1
+OPD-BGD8F66K,5,Ophthalmology,0,,1
+OPD-YEQTK5PB,4,General Medicine,0,,1
+OPD-HRPWA4WW,2,Emergency/Casualty,1,,1
+OPD-Z2HPVB6J,2,Emergency/Casualty,1,,1
+OPD-SPEB0MT3,3,General Surgery,0,,1
+OPD-RHW19R0Y,5,ENT,0,,1
+OPD-5WPJC036,5,General Medicine,0,,1
+OPD-EWSAJ5W6,4,Paediatrics,0,,1
+OPD-CLBCCS4L,3,General Medicine,0,,0
+OPD-3GJ56008,2,Emergency/Casualty,1,RF_BURNS_MAJOR,1
+OPD-KNPAAMU3,4,Paediatrics,0,,1
+OPD-MERVFSVG,5,Psychiatry,0,,1
+OPD-QKMRMN38,5,Dermatology,0,,0
+OPD-CY3VCAIY,5,General Medicine,0,,1
+OPD-7E210O6K,4,General Medicine,0,,1
+OPD-GGDNA8EI,4,General Medicine,0,,1
+OPD-ODX1J43R,5,General Medicine,0,,1
+OPD-ZF1ECN0S,4,General Medicine,0,,1
+OPD-MOW225E0,4,General Medicine,0,,1
+OPD-XDHNYD1P,5,Orthopaedics,0,,1
+OPD-K2AD6YCY,4,General Medicine,0,,1
+OPD-JKSJQKWZ,4,General Medicine,0,,1
+OPD-UQVXDU93,4,General Medicine,0,,1
+OPD-LQKTREYK,5,General Surgery,0,,1
+OPD-CM1GV3E9,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-IQM0V08G,5,General Medicine,0,,1
+OPD-XFFQD29A,3,General Surgery,0,,1
+OPD-7TMSDGCS,4,General Medicine,0,,1
+OPD-I9W5VNRY,4,General Medicine,0,,1
+OPD-6SU1SN2U,4,Pulmonology/Chest & TB,0,,1
+OPD-A6R3F8J1,3,Pulmonology/Chest & TB,0,,1
+OPD-30S5AG6F,3,General Medicine,0,,1
+OPD-EWNXPNIB,4,General Medicine,0,,1
+OPD-ZB4ODKSY,4,General Medicine,0,,1
+OPD-5Q854VUR,4,General Medicine,0,,1
+OPD-3073Z7BL,4,General Medicine,0,,1
+OPD-3NLKZNFT,4,Paediatrics,0,,1
+OPD-UEV8O9DA,4,General Medicine,0,,1
+OPD-CKR1M0Q5,4,General Surgery,0,,1
+OPD-IYE0F9XH,3,General Medicine,0,,1
+OPD-FGC871IE,4,Paediatrics,0,,1
+OPD-JT1YFPKP,3,General Medicine,0,,1
+OPD-HARN8DXU,3,General Surgery,0,,1
+OPD-YWY0DV03,4,General Medicine,0,,1
+OPD-173ZHBA3,4,General Medicine,0,,1
+OPD-P6CEAMFP,3,Obstetrics & Gynaecology,0,,1
+OPD-H3JHTWQ0,4,Paediatrics,0,,1
+OPD-0UVRFAFN,5,General Medicine,0,,1
+OPD-EUFAO097,5,Paediatrics,0,,1
+OPD-WCYP8QZC,5,General Medicine,0,,1
+OPD-7A1CYJH5,5,Dental,0,,1
+OPD-UK89FZPX,4,General Medicine,0,,1
+OPD-6AJYDDFJ,3,Orthopaedics,0,,1
+OPD-Z07QIY7Q,5,Orthopaedics,0,,0
+OPD-L8VPN51A,4,General Medicine,0,,1
+OPD-EEKXB0F3,5,ENT,0,,1
+OPD-QK51Q70Y,3,General Medicine,0,,1
+OPD-EJ99RWF3,4,General Medicine,0,,1
+OPD-S8KHJBAQ,4,General Medicine,0,,1
+OPD-3GHFEST8,5,General Medicine,0,,1
+OPD-Y6HN4TUH,4,Paediatrics,0,,1
+OPD-7DXMFD7Y,4,General Medicine,0,,1
+OPD-A9BOAHUF,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_SEPSIS_SIGNS,1
+OPD-OOVNADLW,4,Paediatrics,0,,1
+OPD-TMG0G6JU,3,Cardiology,0,,1
+OPD-HD592AJD,4,General Medicine,0,,1
+OPD-TR0CJXJA,3,General Surgery,0,,1
+OPD-96CVP3M5,5,General Medicine,0,,1
+OPD-6F2OXGHM,4,General Medicine,0,,1
+OPD-SPMCPGMY,3,Pulmonology/Chest & TB,0,,1
+OPD-8V6CXH9I,3,General Surgery,0,,1
+OPD-UCO2E43X,1,Emergency/Casualty,1,RF_ANAPHYLAXIS,1
+OPD-830T17FE,5,General Medicine,0,,1
+OPD-BFL6R8GW,5,Ophthalmology,0,,1
+OPD-AVXUPCTR,4,General Medicine,0,,1
+OPD-BRGQORAM,4,Dental,0,,1
+OPD-LDDLXW2T,5,Dental,0,,1
+OPD-E4LIV5R0,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_TRAUMA_MAJOR,1
+OPD-QMAYNKUA,3,General Medicine,0,,1
+OPD-O9F5S872,4,General Medicine,0,,1
+OPD-YYL2YABS,4,General Medicine,0,,1
+OPD-2CTZEEMP,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-NR4J2IAZ,4,Dental,0,,1
+OPD-XFQ1TFSG,4,Paediatrics,0,,1
+OPD-LSHAJOFO,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-7JKDCM2S,4,Paediatrics,0,,1
+OPD-VGJHODSL,5,General Surgery,0,,1
+OPD-09HQ24BL,4,General Medicine,0,,1
+OPD-2JR70G72,3,Paediatrics,0,,1
+OPD-LV57Z6AV,2,Emergency/Casualty,1,RF_STROKE_SIGNS,1
+OPD-N22B1XL7,3,General Medicine,0,,1
+OPD-MLDPQZBI,4,General Medicine,0,,1
+OPD-SEAFEIU1,3,Obstetrics & Gynaecology,0,,1
+OPD-R5ECHXFL,4,General Medicine,0,,1
+OPD-IAYK8YXN,5,Dermatology,0,,1
+OPD-SKLP5UYV,5,General Medicine,0,,1
+OPD-P0JOFGMO,5,ENT,0,,1
+OPD-74S2FY1R,5,Orthopaedics,0,,1
+OPD-WL6GU5WB,3,Orthopaedics,0,,1
+OPD-6VQRL1XJ,5,General Medicine,0,,1
+OPD-2FDEDDTM,3,General Medicine,0,,1
+OPD-K9IZMGCO,5,General Medicine,0,,1
+OPD-MMRYFMOY,4,General Medicine,0,,1
+OPD-ZSGK34N0,4,General Surgery,0,,1
+OPD-V6LY4B8K,5,Dental,0,,1
+OPD-PMLTSIVF,4,Ophthalmology,0,,1
+OPD-APPVDKJK,4,General Surgery,0,,1
+OPD-70YLI8DG,5,Dental,0,,1
+OPD-U0YI1TBO,5,Obstetrics & Gynaecology,0,,1
+OPD-R1H9WHAJ,4,Paediatrics,0,,1
+OPD-OVWVGMRO,4,Paediatrics,0,,1
+OPD-ITYWS8Y0,5,ENT,0,,1
+OPD-H08CIQAH,3,General Surgery,0,,1
+OPD-OTGDQS7V,2,Emergency/Casualty,1,RF_DENGUE_WARNING,1
+OPD-D5X5IN0M,5,Dental,0,,1
+OPD-0X6XR8RC,4,Paediatrics,0,,0
+OPD-FQ4W8L1L,4,General Medicine,0,,1
+OPD-A5Z6YL1G,4,Paediatrics,0,,1
+OPD-6XKF6RWB,4,Orthopaedics,0,,1
+OPD-XK73AK03,4,General Medicine,0,,1
+OPD-4KN630ND,3,General Surgery,0,,1
+OPD-KM0BJUTH,5,Ophthalmology,0,,1
+OPD-O0J0I8ZW,3,General Medicine,0,,1
+OPD-S799ZMK8,5,Dermatology,0,,1
+OPD-58AD32QL,3,General Medicine,0,,1
+OPD-M4OHMHJR,4,Psychiatry,0,,1
+OPD-1OJWN8M8,5,General Surgery,0,,1
+OPD-XBIQD499,5,General Medicine,0,,1
+OPD-I6ZOILRK,4,General Medicine,0,,1
+OPD-WBFKQZFB,5,General Medicine,0,,1
+OPD-IHOEIPB3,3,General Medicine,0,,1
+OPD-FI0JAKHR,4,General Medicine,0,,1
+OPD-ILMG3X6K,5,General Medicine,0,,1
+OPD-Q25PI81Z,4,Paediatrics,0,,1
+OPD-BZUU7BNC,4,General Medicine,0,,1
+OPD-SXC920EC,5,Dermatology,0,,1
+OPD-SQ5JUXGD,4,Paediatrics,0,,1
+OPD-J42HP8MY,3,Pulmonology/Chest & TB,0,,1
+OPD-PSQRIDF8,5,General Medicine,0,,1
+OPD-TEM2XPGW,5,Orthopaedics,0,,1
+OPD-OHZB3LYZ,5,Paediatrics,0,,1
+OPD-SYIO2H3C,4,Orthopaedics,0,,1
+OPD-LTS4WY4U,5,Pulmonology/Chest & TB,0,,1
+OPD-JPSCJDBB,3,General Surgery,0,,1
+OPD-NROSJCWE,3,Pulmonology/Chest & TB,0,,1
+OPD-OZDGCG8E,4,General Medicine,0,,1
+OPD-XH31LGC9,4,General Medicine,0,,1
+OPD-LLE30GC8,5,Psychiatry,0,,1
+OPD-TZ5GT9NT,4,General Medicine,0,,1
+OPD-KW6K40R8,4,General Medicine,0,,1
+OPD-7NWCUK22,5,Ophthalmology,0,,1
+OPD-2DTVARJW,4,General Surgery,0,,1
+OPD-64W0PVQT,3,General Medicine,0,,1
+OPD-W1ORLPNH,4,General Medicine,0,,1
+OPD-H6LKT259,3,General Medicine,0,,1
+OPD-949XZ1ON,5,Obstetrics & Gynaecology,0,,1
+OPD-LMF52FHY,5,ENT,0,,1
+OPD-ZA7X6YJI,5,Pulmonology/Chest & TB,0,,1
+OPD-0UUXSWTL,4,Psychiatry,0,,1
+OPD-I7AV3IY0,4,General Medicine,0,,1
+OPD-IJQ04NIS,4,Ophthalmology,0,,1
+OPD-6R8J9H62,4,Pulmonology/Chest & TB,0,,1
+OPD-OK6Q7PR8,4,General Medicine,0,,1
+OPD-F0VROU59,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-4CBQ5T61,3,Cardiology,0,,1
+OPD-054N5IES,5,General Medicine,0,,1
+OPD-IEHB3ZA6,5,General Medicine,0,,1
+OPD-1FPJ611I,5,ENT,0,,1
+OPD-V1VTNKBS,4,General Medicine,0,,1
+OPD-0M3V1SRS,3,Cardiology,0,,1
+OPD-HLX3ZDU9,4,General Medicine,0,,1
+OPD-W1N4JMTC,5,General Medicine,0,,1
+OPD-7MAWGRHY,5,General Medicine,0,,1
+OPD-2UE0IV89,4,General Medicine,0,,1
+OPD-QFUPVO2X,4,General Medicine,0,,1
+OPD-11D8HBFT,5,Dermatology,0,,1
+OPD-N8WIK6OJ,5,Psychiatry,0,,1
+OPD-BJQJE23F,4,General Medicine,0,,0
+OPD-0R6A1FKP,5,Orthopaedics,0,,1
+OPD-TA8PFEAH,5,Dental,0,,1
+OPD-N8MD5P6O,5,Ophthalmology,0,,1
+OPD-MA0X3WQT,4,Orthopaedics,0,,0
+OPD-IHRP9O4Z,4,General Surgery,0,,1
+OPD-8HSVEXDQ,5,Dermatology,0,,0
+OPD-XYJF1C09,5,ENT,0,,1
+OPD-PMVHG2TT,5,Orthopaedics,0,,1
+OPD-CSXG47IR,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_SEPSIS_SIGNS,1
+OPD-NCHNCJMA,4,General Medicine,0,,1
+OPD-4FD8P4RM,4,General Medicine,0,,1
+OPD-ZTW84R6D,5,ENT,0,,1
+OPD-0RRLB1EJ,4,Paediatrics,0,,1
+OPD-N87FZG6N,3,Orthopaedics,0,,1
+OPD-YNMMXPEO,3,Pulmonology/Chest & TB,0,,1
+OPD-ARA402LL,5,General Medicine,0,,1
+OPD-D2KHYISD,5,General Medicine,0,,1
+OPD-7MX2GBIG,4,General Medicine,0,,1
+OPD-SPTQWNGL,3,General Medicine,0,,1
+OPD-5M1E9P80,4,General Surgery,0,,1
+OPD-5MTV46SW,4,General Medicine,0,,1
+OPD-1H56XUB7,2,Emergency/Casualty,1,RF_ACUTE_ABDOMEN,1
+OPD-8CMZ3JFT,4,General Medicine,0,,1
+OPD-J04A0A1D,5,General Medicine,0,,1
+OPD-NB0ZTPQS,4,General Surgery,0,,1
+OPD-G1C2TFZD,4,General Medicine,0,,1
+OPD-J9JFDSZK,4,Paediatrics,0,,1
+OPD-XQNVW8O4,4,General Medicine,0,,1
+OPD-W80FOX42,5,General Medicine,0,,1
+OPD-K4CGCT8K,4,Dental,0,,1
+OPD-69AKNYHZ,5,General Medicine,0,,1
+OPD-C526PZT8,3,Paediatrics,0,,1
+OPD-PQZTL4HZ,4,General Medicine,0,,1
+OPD-WJBLPW56,5,Dermatology,0,,1
+OPD-S26G81SG,5,Ophthalmology,0,,0
+OPD-8I51XC2W,5,Dermatology,0,,1
+OPD-4AGO1UD7,4,General Medicine,0,,1
+OPD-WIH1JCO3,3,General Medicine,0,,1
+OPD-C51UDPFU,5,General Medicine,0,,1
+OPD-GNO5PS5M,5,Dermatology,0,,1
+OPD-0MYRMG2G,3,Pulmonology/Chest & TB,0,,1
+OPD-MODKJGB9,4,Orthopaedics,0,,1
+OPD-U0Q1Q68T,3,General Surgery,0,,1
+OPD-AP4D2N75,3,General Medicine,0,,1
+OPD-DJIQEDAO,3,General Surgery,0,,1
+OPD-7WG5NP3C,5,General Medicine,0,,1
+OPD-8O00OYNF,5,Obstetrics & Gynaecology,0,,1
+OPD-OHKHQAYH,4,General Medicine,0,,1
+OPD-V36ETY6P,3,General Medicine,0,,1
+OPD-5Z2VEURI,4,Obstetrics & Gynaecology,0,,1
+OPD-20OI9IOJ,5,Dermatology,0,,1
+OPD-7TRTOPIW,3,Obstetrics & Gynaecology,0,,1
+OPD-SPVA7VRL,3,General Medicine,0,,1
+OPD-BXVB4KWM,4,General Surgery,0,,1
+OPD-0ZB6OB75,5,Dermatology,0,,1
+OPD-9TF35E4E,4,Paediatrics,0,,1
+OPD-19IW6JUH,5,Dermatology,0,,1
+OPD-0Y0W3F11,3,Paediatrics,0,,1
+OPD-KFMJ4V7D,4,General Medicine,0,,1
+OPD-VWTW0TIN,4,Paediatrics,0,,1
+OPD-DHE1Q9SL,4,General Surgery,0,,1
+OPD-IIM9GN3J,4,General Medicine,0,,1
+OPD-95EPWRDN,4,General Medicine,0,,1
+OPD-NG5UNZDW,4,General Medicine,0,,1
+OPD-JQTPI6XI,5,Orthopaedics,0,,1
+OPD-TYZ8XTSU,5,Obstetrics & Gynaecology,0,,1
+OPD-1NO5H7II,4,General Medicine,0,,1
+OPD-R9ZD6BYH,4,General Medicine,0,,1
+OPD-SE3JW6M5,3,Orthopaedics,0,,1
+OPD-X7SGXGJD,4,General Medicine,0,,1
+OPD-OLPFT1R7,4,General Surgery,0,,1
+OPD-UIAXK2EC,3,General Surgery,0,,1
+OPD-P0DA66QP,4,General Surgery,0,,1
+OPD-ZDKSRIXQ,4,General Medicine,0,,1
+OPD-MKMC2LQ6,4,General Medicine,0,,1
+OPD-YQ3LIJ1A,4,General Medicine,0,,1
+OPD-7ZEP2MGG,3,General Medicine,0,,1
+OPD-YT2P3JR3,5,Ophthalmology,0,,1
+OPD-JFHFCE15,4,General Medicine,0,,1
+OPD-ZKJ5J5IN,5,General Medicine,0,,1
+OPD-3XHYPBYD,3,General Medicine,0,,1
+OPD-UKY8D21L,4,ENT,0,,1
+OPD-IU25L8AQ,5,Paediatrics,0,,1
+OPD-V1YPIKTY,4,General Medicine,0,,1
+OPD-VQKY7QL7,5,General Medicine,0,,1
+OPD-EOB63AWE,4,Orthopaedics,0,,1
+OPD-0MDGPVDJ,3,General Medicine,0,,0
+OPD-2O5AD7XR,4,General Surgery,0,,1
+OPD-H1KQ4MUG,5,ENT,0,,1
+OPD-FGSLTHTC,5,Obstetrics & Gynaecology,0,,1
+OPD-R627NXWE,4,Paediatrics,0,,1
+OPD-PNEKG6CR,4,Orthopaedics,0,,1
+OPD-W995T9UB,4,General Medicine,0,,1
+OPD-X7ZV5F9U,5,Obstetrics & Gynaecology,0,,1
+OPD-HFFEAALX,3,Paediatrics,0,,1
+OPD-G67BS6OT,4,Paediatrics,0,,1
+OPD-T7BQAN3U,5,General Medicine,0,,1
+OPD-HP3TSBZR,5,General Medicine,0,,1
+OPD-GZLWP9KN,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-CUS4HWI4,3,Orthopaedics,0,,1
+OPD-90CSZ6KD,4,Pulmonology/Chest & TB,0,,1
+OPD-U6DA7TZ6,3,Paediatrics,0,,1
+OPD-ZSVAXPUY,4,General Medicine,0,,1
+OPD-SQF4OFKZ,4,General Medicine,0,,1
+OPD-H60A4Z67,3,Pulmonology/Chest & TB,0,,1
+OPD-UB4VD36N,3,Obstetrics & Gynaecology,0,,1
+OPD-F04K2BS0,4,Paediatrics,0,,1
+OPD-XBRN8QHL,3,Obstetrics & Gynaecology,0,,1
+OPD-TEX3IPKQ,2,Emergency/Casualty,1,,1
+OPD-Q4QNKLJK,4,General Medicine,0,,1
+OPD-RXLY747N,3,Paediatrics,0,,1
+OPD-7AFOTBKX,3,General Medicine,0,,1
+OPD-GMLK8R3T,4,General Surgery,0,,1
+OPD-LFVXWTVL,5,Ophthalmology,0,,1
+OPD-6ZUQHCHU,5,ENT,0,,1
+OPD-V8KDSDVN,3,Paediatrics,0,,1
+OPD-7OODAY8E,3,Paediatrics,0,,1
+OPD-CAUPZS0J,5,Dental,0,,1
+OPD-BHR2M607,5,ENT,0,,1
+OPD-HPJDJTNY,5,General Medicine,0,,1
+OPD-I8CETH7W,5,Orthopaedics,0,,1
+OPD-FLWTNIPH,3,General Medicine,0,,1
+OPD-IC58DUJD,4,General Medicine,0,,1
+OPD-YYGNCWOV,5,Obstetrics & Gynaecology,0,,1
+OPD-AOTJEP1T,3,General Medicine,0,,1
+OPD-SM36NZ1H,5,Dermatology,0,,1
+OPD-LN0WIE63,5,General Medicine,0,,1
+OPD-D3VFX6WU,4,General Medicine,0,,1
+OPD-4BMKVNSN,4,General Medicine,0,,1
+OPD-EHKTSKU6,4,General Medicine,0,,1
+OPD-2QQN28HO,5,General Medicine,0,,1
+OPD-I0TJUUOX,3,Cardiology,0,,1
+OPD-SX0OVH3C,4,Pulmonology/Chest & TB,0,,1
+OPD-D9UQD5YE,4,General Medicine,0,,1
+OPD-V0AWPAXJ,3,Orthopaedics,0,,1
+OPD-XRV0VFMV,4,General Medicine,0,,1
+OPD-BOFFV4ZB,4,Ophthalmology,0,,1
+OPD-0AX83AZM,3,General Medicine,0,,1
+OPD-WMCVKR19,4,ENT,0,,1
+OPD-QJAZ2TH8,5,General Medicine,0,,1
+OPD-Z0ZHYW1Z,4,General Surgery,0,,1
+OPD-BDX67AZ2,5,Orthopaedics,0,,1
+OPD-0FXZTJVW,5,Ophthalmology,0,,1
+OPD-9WR9WCG2,4,General Medicine,0,,1
+OPD-PJW1DWPK,3,General Surgery,0,,1
+OPD-SCGPU5QU,5,Obstetrics & Gynaecology,0,,1
+OPD-FZ2BUPS7,5,Ophthalmology,0,,1
+OPD-OM5ZD34S,4,General Surgery,0,,1
+OPD-RQTXMZ9C,3,Pulmonology/Chest & TB,0,,1
+OPD-F0FNUM6D,4,Paediatrics,0,,1
+OPD-35DGT547,4,General Medicine,0,,1
+OPD-C62KMA75,5,General Medicine,0,,1
+OPD-OBLNXAKE,5,General Medicine,0,,1
+OPD-Z3NE53TX,3,General Medicine,0,,1
+OPD-FVQREA6K,4,Paediatrics,0,,1
+OPD-4NBYFW75,5,General Medicine,0,,0
+OPD-4K8L9TF3,5,Dental,0,,1
+OPD-YFX2E0TG,4,General Medicine,0,,1
+OPD-Y0FFCSJZ,5,Ophthalmology,0,,1
+OPD-GL2Q1LD3,4,General Medicine,0,,1
+OPD-3D54LERO,4,General Medicine,0,,1
+OPD-B3II0CBK,4,General Surgery,0,,1
+OPD-N4KSWPTO,4,General Medicine,0,,1
+OPD-HG68GBVK,4,General Surgery,0,,1
+OPD-0AFZOIS4,5,General Medicine,0,,1
+OPD-PWSN6QY6,4,General Surgery,0,,1
+OPD-ASH4C8XQ,4,General Medicine,0,,1
+OPD-AOZXBF3B,4,General Medicine,0,,1
+OPD-6LOP0NW6,5,Pulmonology/Chest & TB,0,,1
+OPD-SGIH9MJN,3,Orthopaedics,0,,1
+OPD-BKV0UPK6,4,Obstetrics & Gynaecology,0,,1
+OPD-EJY0PGTH,5,General Medicine,0,,1
+OPD-XHYAHAPR,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-OA5R0RW7,4,Paediatrics,0,,1
+OPD-87O0948C,4,General Medicine,0,,1
+OPD-5DQSICEM,5,ENT,0,,1
+OPD-GLYD3MB8,5,Ophthalmology,0,,1
+OPD-XC3HOWD2,3,Cardiology,0,,1
+OPD-DD846O4D,4,General Medicine,0,,1
+OPD-PNS7R4J3,4,Orthopaedics,0,,1
+OPD-VYWP9A5O,5,Psychiatry,0,,1
+OPD-01CPLPJC,3,General Medicine,0,,1
+OPD-5MHM2V8Z,4,General Medicine,0,,1
+OPD-Y4LU85LQ,4,General Medicine,0,,1
+OPD-FPTLSDU4,3,General Surgery,0,,1
+OPD-LNQROYQI,3,General Medicine,0,,1
+OPD-TC1FP0OJ,3,Paediatrics,0,,1
+OPD-5PB5F6DP,4,General Medicine,0,,1
+OPD-C9R0IU1D,4,General Medicine,0,,1
+OPD-Q0533ENK,4,General Medicine,0,,1
+OPD-PZ50ZHW2,4,General Surgery,0,,1
+OPD-D97TEHYK,3,General Surgery,0,,1
+OPD-CWWI6EGA,3,General Medicine,0,,1
+OPD-HPJB353V,5,Dental,0,,1
+OPD-K1YUXVRQ,4,Psychiatry,0,,1
+OPD-13HDV51M,4,General Surgery,0,,1
+OPD-ZUZAJ2RT,4,General Medicine,0,,1
+OPD-AGY244NR,4,General Surgery,0,,1
+OPD-V7SD8TN2,5,General Medicine,0,,1
+OPD-IO8CPS24,4,General Medicine,0,,1
+OPD-FVLLSZ91,5,Dermatology,0,,1
+OPD-ZLADBFRH,4,General Medicine,0,,1
+OPD-RLU424WS,5,Obstetrics & Gynaecology,0,,1
+OPD-LUWUKLOH,4,General Medicine,0,,1
+OPD-Y2X1WNS9,4,General Surgery,0,,1
+OPD-0OUXOCVG,3,General Medicine,0,,1
+OPD-4YGSUN03,3,General Medicine,0,,1
+OPD-W11MBHF7,5,Orthopaedics,0,,1
+OPD-DXKETUG9,4,General Surgery,0,,1
+OPD-9G7VCERR,5,General Medicine,0,,1
+OPD-XV0IJSV4,3,Orthopaedics,0,,1
+OPD-WFCOPUAX,4,Paediatrics,0,,1
+OPD-YGGGCI87,4,Orthopaedics,0,,1
+OPD-9R9ICU8O,5,General Medicine,0,,1
+OPD-XQGKA5VW,4,General Surgery,0,,1
+OPD-9SU5BZ9Y,3,General Surgery,0,,1
+OPD-2GUAM4K2,4,General Surgery,0,,1
+OPD-EFTYPKBR,5,General Medicine,0,,1
+OPD-MBVUQH2T,4,General Surgery,0,,1
+OPD-LECPT6RK,2,Emergency/Casualty,1,RF_SEIZURE,1
+OPD-5NT9VHW4,4,General Surgery,0,,1
+OPD-GYMXQ9V2,4,General Medicine,0,,1
+OPD-80J0SX53,4,General Surgery,0,,1
+OPD-78SM56FV,5,Obstetrics & Gynaecology,0,,1
+OPD-I31F7MIM,5,Ophthalmology,0,,1
+OPD-10CTW5OE,4,General Medicine,0,,1
+OPD-G3JT9IS6,5,General Medicine,0,,1
+OPD-CZU7RGQF,4,Orthopaedics,0,,1
+OPD-ZNY6CZCI,3,General Medicine,0,,1
+OPD-7FPMUMEY,4,Paediatrics,0,,1
+OPD-FGEHSUIV,4,Orthopaedics,0,,1
+OPD-PYTFVBXZ,4,Paediatrics,0,,1
+OPD-V2ZD9K1M,5,Ophthalmology,0,,1
+OPD-C3FGZKG3,5,Psychiatry,0,,0
+OPD-SK9QR5P5,4,General Medicine,0,,1
+OPD-3DO43WV2,2,Emergency/Casualty,1,RF_STROKE_SIGNS,1
+OPD-9ECVJP2T,4,Paediatrics,0,,1
+OPD-MXYPK46C,5,Dermatology,0,,1
+OPD-YW49W59Z,5,ENT,0,,1
+OPD-8QZ0XZE3,5,Orthopaedics,0,,1
+OPD-J5LQ01TZ,4,Orthopaedics,0,,1
+OPD-RNB8D38R,4,General Medicine,0,,1
+OPD-88R8IPXP,4,General Medicine,0,,1
+OPD-KLPD2IID,5,General Medicine,0,,1
+OPD-L5WHD019,3,Obstetrics & Gynaecology,0,,1
+OPD-291ITA4T,3,General Surgery,0,,1
+OPD-AA96E6F6,4,Paediatrics,0,,1
+OPD-FPMEUKRW,3,Pulmonology/Chest & TB,0,,1
+OPD-94YPVRSF,5,Paediatrics,0,,1
+OPD-ZEO5XPXJ,4,General Surgery,0,,1
+OPD-0NVSLAKY,5,General Medicine,0,,1
+OPD-QN106EFZ,3,General Medicine,0,,1
+OPD-BOYQJH46,4,Orthopaedics,0,,1
+OPD-SX4T9UIQ,5,Obstetrics & Gynaecology,0,,1
+OPD-39OMAXIC,5,Orthopaedics,0,,1
+OPD-IY65ZMCG,3,General Medicine,0,,1
+OPD-505X0BC3,5,General Medicine,0,,1
+OPD-H1DTCGJR,4,General Medicine,0,,1
+OPD-JGRULDLO,2,Emergency/Casualty,1,RF_RESP_DISTRESS,1
+OPD-R1KJFLJ1,3,General Medicine,0,,1
+OPD-U2L5AH1M,2,Emergency/Casualty,1,RF_SNAKEBITE,1
+OPD-RIV1VPA1,4,General Medicine,0,,1
+OPD-Y0KI731U,4,General Medicine,0,,1
+OPD-AH958GDF,4,Paediatrics,0,,1
+OPD-5MSRPVGY,5,Obstetrics & Gynaecology,0,,1
+OPD-4MYK4W2S,3,General Medicine,0,,1
+OPD-4Z6BH4OV,4,General Medicine,0,,1
+OPD-PK9QZG8A,3,General Medicine,0,,1
+OPD-UYX9UG2D,3,General Medicine,0,,1
+OPD-HJ9MPITK,5,ENT,0,,1
+OPD-J84Z6EF5,4,General Medicine,0,,1
+OPD-WA516AW8,4,Paediatrics,0,,1
+OPD-ADS2U0SY,5,Paediatrics,0,,1
+OPD-HE6U7C5M,5,General Medicine,0,,1
+OPD-4G725IVK,5,Pulmonology/Chest & TB,0,,1
+OPD-74FUZ53M,4,General Surgery,0,,1
+OPD-2C2UVIL9,5,Dermatology,0,,1
+OPD-D46EVBL5,4,Paediatrics,0,,1
+OPD-4WRC52TD,4,General Medicine,0,,1
+OPD-IDKBV6N6,3,General Medicine,0,,1
+OPD-XRD58MXR,5,Dermatology,0,,1
+OPD-DGK65147,4,Paediatrics,0,,1
+OPD-UI04VBJ5,5,General Medicine,0,,1
+OPD-OVV5QY3H,5,Ophthalmology,0,,1
+OPD-MJGKM1NC,4,General Medicine,0,,1
+OPD-066SVJM0,5,Orthopaedics,0,,1
+OPD-5K6GC7ID,4,Dental,0,,1
+OPD-TFCD1743,4,ENT,0,,1
+OPD-PGJ8BCO3,5,Obstetrics & Gynaecology,0,,1
+OPD-OGL074OP,3,General Medicine,0,,1
+OPD-LJUR7KLI,4,General Medicine,0,,0
+OPD-MWPOZSZC,5,Dental,0,,1
+OPD-U0U6KBXS,5,Obstetrics & Gynaecology,0,,1
+OPD-FJROHD4R,4,Obstetrics & Gynaecology,0,,1
+OPD-29R6F08D,4,General Medicine,0,,1
+OPD-6MKQ8A0M,1,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_POISONING,1
+OPD-OUN6KY5Q,5,General Medicine,0,,1
+OPD-ZCUGEC33,5,Obstetrics & Gynaecology,0,,1
+OPD-JEMWOQ7V,5,Obstetrics & Gynaecology,0,,1
+OPD-95435BP4,4,Paediatrics,0,,1
+OPD-2DB0IY79,3,Pulmonology/Chest & TB,0,,1
+OPD-AAN0RVKF,4,General Medicine,0,,1
+OPD-3KJSYIG4,4,Paediatrics,0,,1
+OPD-18GZOJDV,4,Orthopaedics,0,,1
+OPD-RJTK3GJU,4,Orthopaedics,0,,1
+OPD-JD9QCM5W,5,Orthopaedics,0,,1
+OPD-4H0W85RI,4,Pulmonology/Chest & TB,0,,1
+OPD-A5T1AAXL,4,General Surgery,0,,1
+OPD-GR54TWE2,5,General Medicine,0,,1
+OPD-ECIJA6JV,3,Pulmonology/Chest & TB,0,,1
+OPD-9VFCTQF8,4,Obstetrics & Gynaecology,0,,1
+OPD-54PZCZ40,3,General Medicine,0,,1
+OPD-YRM4GQWX,4,Orthopaedics,0,,1
+OPD-H7NXSK2C,4,General Surgery,0,,1
+OPD-QAI4PLCJ,4,Paediatrics,0,,1
+OPD-ERJ5T2ZP,5,General Medicine,0,,1
+OPD-H73JMIMW,5,Orthopaedics,0,,1
+OPD-DRNHLYY0,4,General Surgery,0,,1
+OPD-J7VPEKZH,5,General Surgery,0,,1
+OPD-NOAUGDM0,5,General Medicine,0,,1
+OPD-FKNAEGIT,3,General Medicine,0,,1
+OPD-JXTBTH1A,5,ENT,0,,0
+OPD-G021PG0H,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-4VY5N87C,4,General Medicine,0,,1
+OPD-PHQAHRKW,5,General Medicine,0,,1
+OPD-MPS7LR53,3,Paediatrics,0,,1
+OPD-99XKM8RT,3,Pulmonology/Chest & TB,0,,1
+OPD-POIXROY1,4,General Medicine,0,,1
+OPD-5RM6QZJ2,5,Orthopaedics,0,,1
+OPD-J9RIM7WL,5,General Medicine,0,,1
+OPD-6KPO8P14,5,Dental,0,,1
+OPD-2MSL3B3J,4,Paediatrics,0,,1
+OPD-DJ7N1162,4,General Medicine,0,,1
+OPD-307BFLD8,5,ENT,0,,1
+OPD-FRK8KGPY,4,General Medicine,0,,1
+OPD-S5EJSKZX,3,General Medicine,0,,1
+OPD-H5KB7MC8,3,General Surgery,0,,1
+OPD-W00GPPCI,4,Paediatrics,0,,1
+OPD-39WXE993,4,General Medicine,0,,1
+OPD-CHNCPP46,4,General Medicine,0,,1
+OPD-V7WB7P5I,5,General Medicine,0,,0
+OPD-I6TK2TT2,4,General Surgery,0,,1
+OPD-X2931LZ5,3,General Surgery,0,,1
+OPD-LGJY5IJI,2,Emergency/Casualty,1,RF_DENGUE_WARNING,1
+OPD-OKRZ9Q7K,4,General Medicine,0,,1
+OPD-LPV18QFA,5,General Medicine,0,,1
+OPD-Z387A08M,4,General Medicine,0,,1
+OPD-M3R26CPO,4,Pulmonology/Chest & TB,0,,1
+OPD-GK0LZXUI,3,General Surgery,0,,1
+OPD-4GU4C5CT,4,General Surgery,0,,1
+OPD-80H624QE,3,Orthopaedics,0,,1
+OPD-UA9SX52J,4,General Medicine,0,,1
+OPD-DKOTU8SA,5,Orthopaedics,0,,1
+OPD-3DKCMUDU,5,General Medicine,0,,0
+OPD-3YIL0B7E,4,General Medicine,0,,1
+OPD-YDAOBST9,4,General Medicine,0,,1
+OPD-3SKNOLF8,2,Emergency/Casualty,1,RF_RESP_DISTRESS,1
+OPD-O82VVPXO,5,Orthopaedics,0,,1
+OPD-I4UF34OA,5,General Medicine,0,,1
+OPD-186SRH7N,4,General Medicine,0,,1
+OPD-NY81T8CC,1,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_POISONING,1
+OPD-CJBXQTOS,5,General Medicine,0,,1
+OPD-ROCHR2M3,4,General Medicine,0,,1
+OPD-UAE6TLTG,5,Dental,0,,1
+OPD-I1DH59YI,5,General Medicine,0,,1
+OPD-3CGUV86D,5,General Medicine,0,,1
+OPD-35NKFFGT,5,General Medicine,0,,1
+OPD-I1VSPDX8,5,Paediatrics,0,,1
+OPD-0X3VWHAY,4,Orthopaedics,0,,1
+OPD-YM1Y9ZFA,4,Dental,0,,1
+OPD-E7HAZWSP,5,General Medicine,0,,1
+OPD-6QWP0EF6,5,Ophthalmology,0,,1
+OPD-4PZIGQS4,4,General Medicine,0,,1
+OPD-3IM94NR2,4,Obstetrics & Gynaecology,0,,1
+OPD-BNGHQYGJ,4,General Surgery,0,,1
+OPD-4E80XEXL,4,Psychiatry,0,,1
+OPD-2F3LGBJT,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEVERE_DEHYDRATION,1
+OPD-MFR5FCZM,4,General Surgery,0,,1
+OPD-MAD3LFWP,4,General Medicine,0,,1
+OPD-ID3X1O64,3,General Medicine,0,,1
+OPD-VC09O0PH,4,Paediatrics,0,,1
+OPD-QMT8DTJB,4,General Surgery,0,,1
+OPD-ZGMEQCQQ,4,General Medicine,0,,1
+OPD-0D9X9GXA,5,Dermatology,0,,1
+OPD-BJTHW0BL,4,Dental,0,,1
+OPD-MFNWMY86,2,Emergency/Casualty,1,RF_DKA_SIGNS,1
+OPD-AJ1JQLKV,5,Ophthalmology,0,,1
+OPD-M62Z6KJZ,3,General Surgery,0,,1
+OPD-8B9QUU16,5,Ophthalmology,0,,1
+OPD-OPQX9FMU,4,General Medicine,0,,1
+OPD-ANKVQXYT,5,Dental,0,,1
+OPD-MVQT640S,4,General Medicine,0,,0
+OPD-0GY8UL14,4,Paediatrics,0,,1
+OPD-U0AVRQDP,3,General Surgery,0,,1
+OPD-Z32OXLX7,5,ENT,0,,1
+OPD-W80ZY9E1,5,General Medicine,0,,1
+OPD-6N0QNHMJ,4,General Medicine,0,,1
+OPD-VJ4LYNI3,3,General Medicine,0,,1
+OPD-JC691TB2,5,Ophthalmology,0,,1
+OPD-85BFLZ0O,5,Psychiatry,0,,1
+OPD-8SJQKZ61,5,Orthopaedics,0,,1
+OPD-IJ9C1UO8,3,General Medicine,0,,1
+OPD-JXECIX1J,4,General Medicine,0,,1
+OPD-0SD1SD9C,3,Paediatrics,0,,1
+OPD-F2RGC436,5,General Surgery,0,,1
+OPD-DNT47ZSO,4,General Medicine,0,,1
+OPD-EGZ635F4,4,Orthopaedics,0,,1
+OPD-P9MBITNM,3,General Medicine,0,,1
+OPD-ZJPWG8YK,4,General Medicine,0,,1
+OPD-EQ8BIZFS,3,General Surgery,0,,1
+OPD-CXC5TP51,3,General Surgery,0,,1
+OPD-HBST2T1V,3,Cardiology,0,,1
+OPD-V4T3RB5A,4,Paediatrics,0,,1
+OPD-1MC6O0OJ,4,General Surgery,0,,1
+OPD-4RKOVBVA,5,Orthopaedics,0,,1
+OPD-77OUICQW,5,Orthopaedics,0,,1
+OPD-UHSF0TKN,5,Orthopaedics,0,,1
+OPD-AZ85KEM3,3,General Surgery,0,,1
+OPD-7ZLGWLWM,5,General Medicine,0,,1
+OPD-4V25ATLC,4,Paediatrics,0,,1
+OPD-AX6FCVZD,5,Obstetrics & Gynaecology,0,,1
+OPD-OW2W80Q6,4,General Medicine,0,,1
+OPD-VHRJMJJD,4,Dental,0,,1
+OPD-7V6IZGRL,4,General Medicine,0,,1
+OPD-5R7QJU11,4,Paediatrics,0,,1
+OPD-Z6NWNVSB,4,Paediatrics,0,,1
+OPD-JBJJQLYN,4,Paediatrics,0,,1
+OPD-PLMVM0FE,2,Emergency/Casualty,1,RF_TRAUMA_MAJOR,1
+OPD-YXMQI44L,5,General Medicine,0,,1
+OPD-I9QUPF95,4,General Medicine,0,,1
+OPD-VF45YHIA,2,Emergency/Casualty,1,RF_RESP_DISTRESS,1
+OPD-KLVQDR3Z,3,Pulmonology/Chest & TB,0,,1
+OPD-IJFTYTWG,2,Emergency/Casualty,1,RF_POISONING;RF_SUICIDAL,1
+OPD-3X1CIDHJ,4,Paediatrics,0,,1
+OPD-V50N57YP,5,Obstetrics & Gynaecology,0,,1
+OPD-SJUYG63A,4,Orthopaedics,0,,1
+OPD-VWNZ4I0Y,3,Cardiology,0,,1
+OPD-PBCL9K7V,4,General Medicine,0,,1
+OPD-3A8JY2WE,3,General Medicine,0,,1
+OPD-QCWTE19N,5,General Medicine,0,,1
+OPD-K9KKQ86B,3,General Surgery,0,,1
+OPD-U1IDZ3PO,4,General Surgery,0,,1
+OPD-H5A00X4R,5,General Medicine,0,,1
+OPD-UU37SXX9,3,General Medicine,0,,1
+OPD-BUIPVO4N,4,General Medicine,0,,1
+OPD-QQBHW5J6,4,General Medicine,0,,1
+OPD-76EMXS5A,3,General Medicine,0,,1
+OPD-6S8UGFDL,5,General Medicine,0,,1
+OPD-96L9I7QW,4,Paediatrics,0,,1
+OPD-2SNAAJWU,5,General Medicine,0,,1
+OPD-JY1LYZX3,5,General Medicine,0,,1
+OPD-9G59IHNW,5,Orthopaedics,0,,1
+OPD-55E5RZUK,4,General Medicine,0,,1
+OPD-AZDWL2BD,3,Paediatrics,0,,1
+OPD-HILZD8I6,5,Ophthalmology,0,,1
+OPD-QH9ABPBM,5,General Medicine,0,,1
+OPD-EPQKRL6H,4,General Medicine,0,,1
+OPD-FK5ZP7N5,5,Dermatology,0,,1
+OPD-BIXRPAI5,4,General Medicine,0,,1
+OPD-W8PAEYLS,5,Ophthalmology,0,,1
+OPD-VRJCW28A,5,Ophthalmology,0,,1
+OPD-V24DRS0R,5,General Medicine,0,,1
+OPD-LKPK4PNM,4,Orthopaedics,0,,1
+OPD-EB9EN14Q,4,Paediatrics,0,,1
+OPD-30X997Z5,4,General Medicine,0,,1
+OPD-XV2YKRW1,4,General Surgery,0,,1
+OPD-VAID32TB,5,Ophthalmology,0,,1
+OPD-TYM6NVVO,4,Paediatrics,0,,1
+OPD-SHHG9GY2,5,Paediatrics,0,,0
+OPD-ZA2T81D1,4,General Medicine,0,,1
+OPD-8CEPFWYQ,3,General Surgery,0,,1
+OPD-5CBIPTGW,4,Dental,0,,1
+OPD-D9K08Y2L,5,General Medicine,0,,1
+OPD-H6EE6DSH,4,General Surgery,0,,1
+OPD-T5YTZI8M,3,General Medicine,0,,1
+OPD-G25ETVR4,4,General Medicine,0,,0
+OPD-M9I2AM3B,4,ENT,0,,1
+OPD-EBGPDWRV,3,General Surgery,0,,1
+OPD-F7OSV9O8,3,General Medicine,0,,1
+OPD-RV16JHNE,4,General Medicine,0,,1
+OPD-0FL9K3ZJ,3,General Surgery,0,,0
+OPD-XXY6U0JK,4,Pulmonology/Chest & TB,0,,1
+OPD-JDA3EX17,3,Obstetrics & Gynaecology,0,,1
+OPD-9J8EAC9L,5,General Medicine,0,,1
+OPD-ICRKLXAD,5,General Medicine,0,,1
+OPD-4GYGAPHJ,5,Ophthalmology,0,,1
+OPD-2TWP31OS,3,General Medicine,0,,1
+OPD-X78MKB8L,4,Paediatrics,0,,1
+OPD-CVWHR5BP,3,General Medicine,0,,1
+OPD-XKN4NAZ9,4,General Medicine,0,,1
+OPD-8UBXHMAW,5,General Medicine,0,,1
+OPD-UBSFMBBR,5,Obstetrics & Gynaecology,0,,0
+OPD-3TRJN768,3,General Medicine,0,,1
+OPD-25RDWPRW,5,Pulmonology/Chest & TB,0,,1
+OPD-JLEA7FYY,4,Orthopaedics,0,,1
+OPD-JD78ADVM,5,General Medicine,0,,1
+OPD-3M62JEA7,2,Emergency/Casualty,1,,1
+OPD-ANZ5QZCI,5,General Medicine,0,,1
+OPD-8OGNRBE7,4,General Medicine,0,,1
+OPD-BXYJ9XBM,5,Dental,0,,1
+OPD-XGXVDARO,5,General Medicine,0,,1
+OPD-PEAAG6R2,5,General Medicine,0,,1
+OPD-UXVDDNZW,5,Dermatology,0,,1
+OPD-FFLA4J93,5,Dental,0,,1
+OPD-HDRT8D8E,4,General Surgery,0,,1
+OPD-OGHVD76T,5,General Medicine,0,,1
+OPD-SD405QEH,5,General Medicine,0,,1
+OPD-3W8JAHXP,3,Cardiology,0,,1
+OPD-QTPW9YJS,5,Dermatology,0,,1
+OPD-FBGPO76P,4,Obstetrics & Gynaecology,0,,1
+OPD-6D80EUCP,5,Orthopaedics,0,,1
+OPD-888M29HG,3,Obstetrics & Gynaecology,0,,1
+OPD-FAIDQCIL,5,Pulmonology/Chest & TB,0,,1
+OPD-EUC0XTP5,5,Dermatology,0,,1
+OPD-UGF0Y04V,5,Orthopaedics,0,,1
+OPD-W1ZVCWD8,4,General Medicine,0,,1
+OPD-6FYA6BFM,4,Paediatrics,0,,1
+OPD-TU8IXH8P,3,Orthopaedics,0,,1
+OPD-BB6JZ1K5,5,General Medicine,0,,1
+OPD-12OLPNU7,5,Obstetrics & Gynaecology,0,,1
+OPD-IDMKSTSV,4,General Medicine,0,,1
+OPD-7GPM4IHY,4,Psychiatry,0,,1
+OPD-5W5R670Q,4,General Surgery,0,,1
+OPD-DR0B7RVK,5,Orthopaedics,0,,1
+OPD-2RBD8APJ,4,General Medicine,0,,1
+OPD-AZ0MTFQH,4,General Medicine,0,,1
+OPD-WP1LXD1F,5,General Medicine,0,,1
+OPD-2WLWHVQT,5,Obstetrics & Gynaecology,0,,1
+OPD-OFQBYN5P,3,Pulmonology/Chest & TB,0,,1
+OPD-TQJSQOJR,4,Paediatrics,0,,1
+OPD-I3WK8A76,5,Obstetrics & Gynaecology,0,,1
+OPD-O2SF3V41,4,Paediatrics,0,,1
+OPD-CE8GOO37,5,ENT,0,,1
+OPD-RQPUR974,4,General Medicine,0,,1
+OPD-VJGAZXJJ,5,Ophthalmology,0,,1
+OPD-HML0Q35M,5,General Medicine,0,,1
+OPD-KE2X0NRD,5,ENT,0,,1
+OPD-936RXTCE,4,Paediatrics,0,,1
+OPD-GDAYSTXO,5,General Medicine,0,,1
+OPD-GZ8T2MV0,1,Emergency/Casualty,1,RF_SEVERE_BLEEDING;RF_TRAUMA_MAJOR,1
+OPD-1QJ8HB9L,5,General Surgery,0,,1
+OPD-Y0TPKWF3,5,Psychiatry,0,,1
+OPD-P4HG37ZF,5,Orthopaedics,0,,1
+OPD-THIZ1TLM,2,Emergency/Casualty,1,RF_TESTICULAR_TORSION,1
+OPD-VI9ER6O3,4,General Surgery,0,,1
+OPD-8IDY774H,3,Obstetrics & Gynaecology,0,,1
+OPD-T1Z9U7U7,4,Paediatrics,0,,1
+OPD-6LMI9NV8,5,General Medicine,0,,1
+OPD-K9JDACPG,4,General Medicine,0,,1
+OPD-8YS127TI,4,Dental,0,,1
+OPD-5ORTNTPR,5,Psychiatry,0,,1
+OPD-E2R4XPFE,3,General Medicine,0,,1
+OPD-FFIQJSKY,4,General Medicine,0,,1
+OPD-BSLSLXBI,5,General Medicine,0,,1
+OPD-FA4PR5US,4,General Surgery,0,,1
+OPD-7VUB5K3C,4,General Medicine,0,,1
+OPD-4N3MOZS3,4,General Medicine,0,,1
+OPD-0XP4O3O1,4,General Medicine,0,,1
+OPD-6GKM99B3,4,General Medicine,0,,1
+OPD-H2QIL6W0,3,General Surgery,0,,0
+OPD-K8HUJWA2,5,Obstetrics & Gynaecology,0,,1
+OPD-N7CJ20SZ,4,General Medicine,0,,1
+OPD-DOMU0ZEO,4,General Medicine,0,,1
+OPD-U6ZWB46L,5,General Surgery,0,,1
+OPD-7DXC6Q8H,3,General Medicine,0,,1
+OPD-VUXFMGZ4,4,Orthopaedics,0,,1
+OPD-L2PU04RB,3,General Medicine,0,,1
+OPD-6Z243KGB,5,General Medicine,0,,1
+OPD-ZVUVVIYG,4,General Medicine,0,,1
+OPD-H1GP3MMB,4,Orthopaedics,0,,1
+OPD-BH6BOHEA,5,General Medicine,0,,1
+OPD-6KGTG0JA,4,General Medicine,0,,1
+OPD-TM4G9HQJ,4,General Surgery,0,,1
+OPD-DOZ8PIQY,2,Emergency/Casualty,1,,1
+OPD-94VGRESW,5,Dermatology,0,,1
+OPD-TANA2NDM,4,Orthopaedics,0,,1
+OPD-19ZUL6J4,5,Dental,0,,1
+OPD-C6ENC0OR,5,Orthopaedics,0,,1
+OPD-U84KMICR,5,Psychiatry,0,,1
+OPD-L7YEXTHC,3,Pulmonology/Chest & TB,0,,1
+OPD-HPWNYIMC,3,General Surgery,0,,1
+OPD-IZG5KGG1,4,Orthopaedics,0,,1
+OPD-1CNCMDBB,3,General Medicine,0,,1
+OPD-X99GG4F9,3,Orthopaedics,0,,1
+OPD-EIEL8WQW,5,General Medicine,0,,1
+OPD-9OP6XFFB,4,General Medicine,0,,1
+OPD-REQHI704,5,General Medicine,0,,1
+OPD-ZXVKXVM4,4,Psychiatry,0,,1
+OPD-EZND7O60,5,General Medicine,0,,1
+OPD-C55IONRH,5,Pulmonology/Chest & TB,0,,1
+OPD-IRLH49V8,5,Orthopaedics,0,,1
+OPD-5CGIZMXX,5,Dental,0,,1
+OPD-4FHEWO34,4,ENT,0,,1
+OPD-E8LMT5Y1,5,General Medicine,0,,1
+OPD-CNTS156B,5,Paediatrics,0,,1
+OPD-Z3G7NLX6,4,Paediatrics,0,,1
+OPD-9C47RCJK,4,General Medicine,0,,1
+OPD-WKOFLICZ,3,General Medicine,0,,1
+OPD-MHOPIJBG,5,General Medicine,0,,1
+OPD-EE42RPC4,4,Ophthalmology,0,,1
+OPD-LVXZFQZS,4,General Medicine,0,,1
+OPD-ZU939K7A,4,General Surgery,0,,1
+OPD-AJ3E8YIG,4,General Medicine,0,,1
+OPD-7OG7ZLWO,4,General Surgery,0,,1
+OPD-MU5B8XS2,4,General Medicine,0,,1
+OPD-7ZFNI6Q2,4,General Medicine,0,,1
+OPD-6IKZRYDV,5,Dermatology,0,,1
+OPD-HXKT3N1W,4,Obstetrics & Gynaecology,0,,1
+OPD-0RMY03MH,4,General Medicine,0,,1
+OPD-KK4R6M0F,4,General Medicine,0,,1
+OPD-DKY1CI0M,4,Pulmonology/Chest & TB,0,,1
+OPD-7O3S1HGC,5,Ophthalmology,0,,1
+OPD-O9Y33Q89,4,Paediatrics,0,,1
+OPD-TGPZQOU6,3,General Medicine,0,,1
+OPD-MU7JE2A3,2,Emergency/Casualty,1,RF_ECLAMPSIA_SIGNS,1
+OPD-UXE1JTRI,5,Obstetrics & Gynaecology,0,,1
+OPD-1AAE7E0I,5,Dermatology,0,,1
+OPD-1WBY3KZY,4,Ophthalmology,0,,1
+OPD-JIEWCWXJ,4,Paediatrics,0,,1
+OPD-SXT94XNB,4,General Medicine,0,,1
+OPD-BOOZTXDZ,3,General Medicine,0,,1
+OPD-Y8ND26EQ,4,Orthopaedics,0,,1
+OPD-6US1C084,3,Pulmonology/Chest & TB,0,,1
+OPD-Q284EJ5Q,4,General Medicine,0,,1
+OPD-ASDL21A1,3,General Medicine,0,,1
+OPD-9JZXAYSC,4,General Medicine,0,,1
+OPD-4KBKF6S7,4,Paediatrics,0,,1
+OPD-PTCF7Z0B,2,Emergency/Casualty,1,RF_EYE_EMERGENCY,1
+OPD-AH7RAUK3,5,Paediatrics,0,,1
+OPD-RJR2G9SI,3,General Surgery,0,,1
+OPD-ITYQ7RCG,4,General Medicine,0,,1
+OPD-400RCA2M,5,General Medicine,0,,1
+OPD-WSP49BGI,4,General Medicine,0,,1
+OPD-O7Z9EEWC,4,General Medicine,0,,1
+OPD-ZN1BB49Q,5,Ophthalmology,0,,1
+OPD-0DRYS9CM,5,General Medicine,0,,1
+OPD-6KP7DA5Z,4,General Medicine,0,,1
+OPD-VB2EV6FB,4,Paediatrics,0,,1
+OPD-7R676TEV,3,Paediatrics,0,,1
+OPD-37MW89PL,2,Emergency/Casualty,1,RF_POISONING;RF_SUICIDAL,1
+OPD-MHRQJJM3,5,General Medicine,0,,1
+OPD-14BHYT0P,4,Paediatrics,0,,1
+OPD-RV8GMBOC,3,General Medicine,0,,1
+OPD-I5ZGDHPL,5,General Medicine,0,,1
+OPD-NYL52GSD,4,General Medicine,0,,1
+OPD-QEADQ5GS,5,General Medicine,0,,1
+OPD-808LIBO6,5,Dermatology,0,,1
+OPD-LRQEZTUK,4,General Medicine,0,,1
+OPD-W3RT7N53,5,Paediatrics,0,,1
+OPD-EJ44T8ZL,4,General Medicine,0,,1
+OPD-XXKNAQWQ,5,Ophthalmology,0,,1
+OPD-JD2HYE4B,4,Paediatrics,0,,1
+OPD-LXQHIDO6,5,General Medicine,0,,1
+OPD-GCHC58JR,4,General Surgery,0,,1
+OPD-KI9VDUOE,4,Dental,0,,1
+OPD-DYLF1IA6,4,General Medicine,0,,1
+OPD-545NAJ2O,4,Orthopaedics,0,,1
+OPD-07LDWX8C,5,General Medicine,0,,0
+OPD-HB7WZOAI,5,Dental,0,,1
+OPD-03HWB2QA,5,General Medicine,0,,1
+OPD-Q1W30UVQ,5,General Medicine,0,,1
+OPD-TESIAOS4,5,General Medicine,0,,1
+OPD-LH720J6O,4,ENT,0,,1
+OPD-9Q4H3LJZ,4,General Medicine,0,,1
+OPD-IE8PS7WT,4,General Medicine,0,,1
+OPD-98VOLNRD,3,Orthopaedics,0,,1
+OPD-51O8OYL3,5,Orthopaedics,0,,1
+OPD-E6XVXSTD,3,General Surgery,0,,1
+OPD-2KOJSLZU,4,General Medicine,0,,1
+OPD-R78RY767,3,Pulmonology/Chest & TB,0,,1
+OPD-VWYF424E,3,Pulmonology/Chest & TB,0,,1
+OPD-QU3L56YX,4,General Medicine,0,,1
+OPD-KDJUHGZ8,4,General Medicine,0,,1
+OPD-S8SN7L72,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-X4KS0T8Q,4,Paediatrics,0,,0
+OPD-RT8AUTZN,5,Psychiatry,0,,1
+OPD-6O921XVO,4,Paediatrics,0,,1
+OPD-X1RZC2PF,4,General Medicine,0,,1
+OPD-9DZ7APHV,4,General Surgery,0,,1
+OPD-2OXC54YJ,4,Pulmonology/Chest & TB,0,,1
+OPD-USNG1L1Y,5,Orthopaedics,0,,1
+OPD-AVFLGFTL,4,ENT,0,,1
+OPD-WTGVNJ3I,5,Pulmonology/Chest & TB,0,,1
+OPD-WFOFQUX2,5,Paediatrics,0,,1
+OPD-EVJXPMD7,5,General Medicine,0,,1
+OPD-K7EVR9GE,3,General Surgery,0,,1
+OPD-UGAKPUOV,4,Obstetrics & Gynaecology,0,,1
+OPD-XEHL2MPS,4,Orthopaedics,0,,1
+OPD-Y7CK5Y3K,5,Dental,0,,1
+OPD-0TQ7VN17,4,General Surgery,0,,1
+OPD-9NRZP28I,4,Paediatrics,0,,1
+OPD-FPJLMS0L,4,Dental,0,,1
+OPD-YAYXC6M5,5,Dermatology,0,,1
+OPD-Q46MDZN0,4,General Medicine,0,,1
+OPD-MZDSXH8K,3,General Surgery,0,,0
+OPD-NYS2DLP0,5,General Medicine,0,,1
+OPD-TQCSMYIJ,5,Dental,0,,1
+OPD-QFY4D0OG,3,Orthopaedics,0,,1
+OPD-JMB0MMYY,4,General Medicine,0,,1
+OPD-E9XPVSAU,3,General Medicine,0,,1
+OPD-SQMJNUN6,4,Dental,0,,1
+OPD-FK0HXRWS,5,Orthopaedics,0,,1
+OPD-BGFZL68S,5,General Medicine,0,,1
+OPD-J8XS5PG1,3,Pulmonology/Chest & TB,0,,1
+OPD-1C48RHSQ,5,General Medicine,0,,1
+OPD-ZX9WA5IB,5,Paediatrics,0,,1
+OPD-H7SX00OZ,4,General Medicine,0,,1
+OPD-8H3XFZRN,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-XZVJDHD6,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEVERE_DEHYDRATION,1
+OPD-EOFIT3DO,4,General Surgery,0,,1
+OPD-LBJ8W8Z7,4,General Medicine,0,,1
+OPD-UPYLE273,5,Obstetrics & Gynaecology,0,,1
+OPD-MBJZ7OYQ,5,Dental,0,,1
+OPD-TXBWZLYF,3,Pulmonology/Chest & TB,0,,1
+OPD-14SIQ0SI,5,ENT,0,,1
+OPD-RD6T32O3,5,Dental,0,,1
+OPD-XC5BK1CC,4,General Medicine,0,,1
+OPD-XX97FWUN,3,Pulmonology/Chest & TB,0,,1
+OPD-E8RO065Q,5,Ophthalmology,0,,1
+OPD-GT6UCD93,4,Orthopaedics,0,,1
+OPD-9AOI4DIM,4,General Medicine,0,,1
+OPD-N9MN4Q94,4,General Medicine,0,,1
+OPD-81XVDTAS,5,General Surgery,0,,1
+OPD-9LZOUMM2,4,General Medicine,0,,1
+OPD-B6WMC5R2,4,Paediatrics,0,,1
+OPD-DSYU9MQ4,3,Pulmonology/Chest & TB,0,,1
+OPD-17MNE6IX,5,Obstetrics & Gynaecology,0,,1
+OPD-FLJO3TQZ,4,Obstetrics & Gynaecology,0,,1
+OPD-018VOMZG,3,General Medicine,0,,1
+OPD-M02A1FT7,5,General Medicine,0,,1
+OPD-GOAI51EP,5,ENT,0,,1
+OPD-02WM3TQI,5,Obstetrics & Gynaecology,0,,1
+OPD-06ZMCXS4,3,General Medicine,0,,1
+OPD-8CN0KAOH,5,Dermatology,0,,1
+OPD-OMQJKJFR,4,General Medicine,0,,1
+OPD-HRUP6H26,4,General Medicine,0,,1
+OPD-KLAMJWM5,3,Obstetrics & Gynaecology,0,,1
+OPD-JCGG8WY7,4,General Medicine,0,,1
+OPD-VN8VL1FX,4,General Medicine,0,,1
+OPD-03GM0QBL,4,General Medicine,0,,1
+OPD-AI171TXS,4,Orthopaedics,0,,1
+OPD-XHESYHRU,4,General Medicine,0,,1
+OPD-DVKVLEND,5,General Medicine,0,,1
+OPD-AM1DHDUX,4,Paediatrics,0,,1
+OPD-7CTQ9C37,4,General Medicine,0,,1
+OPD-EVCD60TH,4,General Medicine,0,,1
+OPD-45H0XI6R,5,General Surgery,0,,1
+OPD-25VZ172R,4,General Medicine,0,,1
+OPD-PX9CIMWZ,4,General Medicine,0,,1
+OPD-QQ1LCA69,3,Paediatrics,0,,1
+OPD-ONK0CE52,3,Pulmonology/Chest & TB,0,,1
+OPD-QMDJB8U4,3,General Surgery,0,,1
+OPD-OI5Y97LN,2,Emergency/Casualty,1,RF_SUICIDAL,1
+OPD-88GPA811,2,Emergency/Casualty,1,RF_DENGUE_WARNING,1
+OPD-6CQJ5X4P,5,Ophthalmology,0,,1
+OPD-TY0CQY0E,5,Orthopaedics,0,,1
+OPD-LK01CH55,5,Ophthalmology,0,,1
+OPD-5RMPDM10,5,Ophthalmology,0,,1
+OPD-VW8VWL7Z,4,General Medicine,0,,0
+OPD-RA3ASRRN,3,General Surgery,0,,1
+OPD-YV04NE1G,3,Pulmonology/Chest & TB,0,,1
+OPD-VSYRUJ9F,3,General Medicine,0,,1
+OPD-KPJJREO8,4,General Medicine,0,,1
+OPD-EH7YW2YZ,5,General Medicine,0,,1
+OPD-94OG4IPK,5,Paediatrics,0,,1
+OPD-VZ1WJ95P,4,General Medicine,0,,1
+OPD-V8SMTQU7,3,General Medicine,0,,1
+OPD-FFSLTUDK,5,Dermatology,0,,1
+OPD-FX4DDCOL,4,General Medicine,0,,1
+OPD-4ZWI0Y47,3,General Medicine,0,,1
+OPD-G4JM5JLX,3,General Medicine,0,,1
+OPD-XD4FPK98,2,Emergency/Casualty,1,RF_PREGNANCY_BLEEDING,1
+OPD-T2GZGWC0,3,General Medicine,0,,1
+OPD-I20IWVAX,5,General Surgery,0,,1
+OPD-UIBJI5Z9,4,Pulmonology/Chest & TB,0,,1
+OPD-8FWQK7FN,4,General Surgery,0,,1
+OPD-VUJPH7SW,4,General Medicine,0,,1
+OPD-U3I22W41,5,ENT,0,,1
+OPD-KALX6ZLV,5,Paediatrics,0,,1
+OPD-J5PG8XHR,5,Paediatrics,0,,1
+OPD-TZGWYWNF,5,Pulmonology/Chest & TB,0,,1
+OPD-MPMWRHOG,4,General Medicine,0,,1
+OPD-0KOGK6BB,3,Paediatrics,0,,1
+OPD-3919I311,4,General Surgery,0,,1
+OPD-HI6KWVAP,5,General Medicine,0,,1
+OPD-F38F64Z2,3,General Surgery,0,,1
+OPD-I5I8K003,5,Dental,0,,1
+OPD-F405OH0B,3,Pulmonology/Chest & TB,0,,1
+OPD-KIRMS1QN,4,General Medicine,0,,1
+OPD-KPCAPUSW,5,Dermatology,0,,1
+OPD-84H6VCT6,3,General Medicine,0,,1
+OPD-0HWMPK31,3,General Medicine,0,,1
+OPD-SO8VBM4T,4,General Medicine,0,,0
+OPD-CBBQKAKV,5,Obstetrics & Gynaecology,0,,1
+OPD-P7W38I2Z,5,Orthopaedics,0,,1
+OPD-77H770A8,3,General Surgery,0,,1
+OPD-P9A1K361,5,General Medicine,0,,1
+OPD-HMRM02QT,3,General Medicine,0,,1
+OPD-ILNLWVWF,2,Emergency/Casualty,1,RF_HIGH_FEVER_INFANT,1
+OPD-ZVKTX3XQ,4,Paediatrics,0,,1
+OPD-PAW3U6V5,4,Paediatrics,0,,1
+OPD-KW1KDU9G,4,Obstetrics & Gynaecology,0,,1
+OPD-QEKOY53B,5,General Medicine,0,,1
+OPD-3IFV4CEL,4,General Medicine,0,,1
+OPD-GKU1H9WY,3,Obstetrics & Gynaecology,0,,1
+OPD-AC2PVJ3O,4,Dental,0,,1
+OPD-I7TEC3NT,5,General Medicine,0,,1
+OPD-31KIHGXA,4,Orthopaedics,0,,1
+OPD-JC0Q8RIJ,4,General Medicine,0,,1
+OPD-P14IU4XZ,4,General Medicine,0,,1
+OPD-98UGXESC,3,Pulmonology/Chest & TB,0,,1
+OPD-SUD1PNUC,4,Paediatrics,0,,1
+OPD-CLTYNIIC,4,General Medicine,0,,1
+OPD-TANZAS7N,3,General Medicine,0,,1
+OPD-VMW0WTJP,3,General Surgery,0,,1
+OPD-AYTO9RXB,5,General Medicine,0,,1
+OPD-8ILIWWRW,4,General Medicine,0,,1
+OPD-7INO9IT7,5,Orthopaedics,0,,1
+OPD-82FSY5XG,3,General Medicine,0,,1
+OPD-XCPVPPXR,5,General Medicine,0,,1
+OPD-Z17IXXLG,4,Obstetrics & Gynaecology,0,,1
+OPD-PHSUKO4R,4,General Medicine,0,,1
+OPD-XFJ7WWMA,3,Paediatrics,0,,1
+OPD-JN4S36ZC,5,General Medicine,0,,1
+OPD-AT7BTTNG,5,Dermatology,0,,1
+OPD-JBW7EE6D,4,General Surgery,0,,1
+OPD-PG7QSL3A,4,Paediatrics,0,,1
+OPD-ZGWN6X90,4,General Medicine,0,,1
+OPD-MSXVC9H5,5,Dermatology,0,,1
+OPD-0VX8KUPH,4,Dental,0,,1
+OPD-DOGCFGSF,4,ENT,0,,1
+OPD-UA3H79R1,5,General Medicine,0,,1
+OPD-IP088K7R,3,General Medicine,0,,1
+OPD-KB9GPATV,5,Dermatology,0,,1
+OPD-M8B6048T,5,Orthopaedics,0,,1
+OPD-A49N01YW,4,General Medicine,0,,1
+OPD-ALACMMU2,4,General Medicine,0,,1
+OPD-00YKASWD,3,General Medicine,0,,1
+OPD-0VUECQIY,5,General Surgery,0,,1
+OPD-XRAM8VMM,4,Orthopaedics,0,,1
+OPD-N1RZP7BF,2,Emergency/Casualty,1,RF_SNAKEBITE,1
+OPD-FHMD1L37,4,General Medicine,0,,1
+OPD-D6AAIPVV,4,Paediatrics,0,,1
+OPD-8IJ2SODK,4,General Medicine,0,,1
+OPD-PQ43ZD8M,3,General Medicine,0,,1
+OPD-IZ4F3GOS,4,General Medicine,0,,1
+OPD-BD9LZSHM,5,General Medicine,0,,1
+OPD-RZ7WCC8Q,5,General Medicine,0,,1
+OPD-FHCZ20ZW,4,General Medicine,0,,1
+OPD-7IU95NXZ,4,General Medicine,0,,1
+OPD-X9EKMOZA,3,Paediatrics,0,,1
+OPD-1CIMRZV7,3,General Surgery,0,,1
+OPD-O1AM1BHT,4,General Medicine,0,,1
+OPD-4D74UZAO,3,Pulmonology/Chest & TB,0,,1
+OPD-5Z4C4MG9,5,General Medicine,0,,1
+OPD-6QCP2IBV,4,General Medicine,0,,1
+OPD-QHR25N81,4,General Medicine,0,,0
+OPD-A5K5ZZ2O,5,Dental,0,,1
+OPD-EL5FZ16K,4,Paediatrics,0,,1
+OPD-CDDSNO12,3,General Surgery,0,,1
+OPD-QPNFKTIB,4,General Medicine,0,,1
+OPD-W7AJMO7R,4,General Surgery,0,,1
+OPD-K6HRTTO9,4,ENT,0,,1
+OPD-U8G5JOL0,5,Dental,0,,1
+OPD-DVCINWQJ,5,General Medicine,0,,1
+OPD-A14U17TR,4,General Medicine,0,,1
+OPD-UXXW0EUN,4,Orthopaedics,0,,1
+OPD-IZ4UCVRP,4,General Medicine,0,,1
+OPD-ZWF7QVFQ,5,Dermatology,0,,1
+OPD-OQNFPXEO,4,General Surgery,0,,1
+OPD-M7N1YK4E,4,Paediatrics,0,,1
+OPD-8FYGZBI6,4,Pulmonology/Chest & TB,0,,1
+OPD-YC81VZ8V,4,General Medicine,0,,1
+OPD-4DL9PNC6,4,General Medicine,0,,1
+OPD-OW039TK0,4,General Medicine,0,,0
+OPD-B2XY1ZOS,5,ENT,0,,1
+OPD-ZCU75CDS,4,ENT,0,,1
+OPD-JEE7NOJJ,4,General Medicine,0,,1
+OPD-DGOG0LTL,5,General Medicine,0,,1
+OPD-IZL50SFN,4,Paediatrics,0,,1
+OPD-F7YXLV3L,5,Obstetrics & Gynaecology,0,,1
+OPD-FWZA41JU,5,Dental,0,,1
+OPD-OQDSTT66,4,Orthopaedics,0,,1
+OPD-JASQV2A7,3,General Surgery,0,,1
+OPD-UVIWX7MW,3,Pulmonology/Chest & TB,0,,1
+OPD-1TFSSVAN,4,General Medicine,0,,1
+OPD-G77P7FW7,4,General Surgery,0,,1
+OPD-UFYO8PC2,4,General Medicine,0,,1
+OPD-EQ8672AH,4,ENT,0,,1
+OPD-NOH138XZ,4,General Surgery,0,,1
+OPD-72M50RS7,3,Pulmonology/Chest & TB,0,,1
+OPD-OPSG8QFZ,4,General Medicine,0,,1
+OPD-97X7F20S,4,General Surgery,0,,1
+OPD-1VAVS4EQ,4,Paediatrics,0,,1
+OPD-4LRJ9CAP,4,General Medicine,0,,1
+OPD-TCZ720MZ,4,General Medicine,0,,1
+OPD-0RP3KDX2,4,Paediatrics,0,,1
+OPD-I7ZEOFQV,4,General Medicine,0,,1
+OPD-J1BI4L7L,4,General Surgery,0,,1
+OPD-YSCL74EB,4,General Medicine,0,,1
+OPD-GZUM7NV9,4,Orthopaedics,0,,1
+OPD-KP9NA3RI,4,Orthopaedics,0,,1
+OPD-9U6MYQJX,5,General Medicine,0,,1
+OPD-SVYLII8I,4,Paediatrics,0,,1
+OPD-TQSY0XYB,5,Obstetrics & Gynaecology,0,,1
+OPD-YWF2YJS4,4,General Medicine,0,,0
+OPD-OHHJBZDW,3,Cardiology,0,,1
+OPD-6CNV8HWO,5,General Medicine,0,,1
+OPD-WF4MUORY,5,General Medicine,0,,1
+OPD-8MSG1P8I,4,General Surgery,0,,1
+OPD-CLO4O85F,3,Obstetrics & Gynaecology,0,,1
+OPD-QI9FKK8X,4,Ophthalmology,0,,1
+OPD-T7ECCRPZ,5,General Medicine,0,,1
+OPD-GFFBJUT7,3,General Surgery,0,,1
+OPD-A82NU77F,4,Paediatrics,0,,1
+OPD-AB5HYXBQ,4,Pulmonology/Chest & TB,0,,1
+OPD-VY9BKPSW,3,General Surgery,0,,1
+OPD-I5PP7SSX,4,ENT,0,,1
+OPD-JPNZZ2YX,2,Emergency/Casualty,1,RF_TRAUMA_MAJOR,1
+OPD-96XMY5R7,5,General Medicine,0,,1
+OPD-3H64K8AZ,5,Obstetrics & Gynaecology,0,,1
+OPD-GYWRMW4H,2,Emergency/Casualty,1,RF_ACUTE_ABDOMEN,1
+OPD-1R7NY0TV,4,General Medicine,0,,1
+OPD-USDV69Y1,5,General Medicine,0,,1
+OPD-OQWDSTFO,4,General Medicine,0,,1
+OPD-6JGYKJX3,3,Obstetrics & Gynaecology,0,,1
+OPD-NG8AD5J5,4,General Medicine,0,,1
+OPD-EKRU0TSC,5,Orthopaedics,0,,1
+OPD-7OEPC650,4,Paediatrics,0,,1
+OPD-9852GH5M,5,ENT,0,,1
+OPD-LSQ5ULCE,4,General Medicine,0,,1
+OPD-1EFFAFPS,5,Pulmonology/Chest & TB,0,,1
+OPD-E0NBQFNU,4,General Medicine,0,,1
+OPD-63SZ7IHR,4,General Surgery,0,,1
+OPD-8P2MLWYX,4,General Medicine,0,,1
+OPD-Y9A58CG0,4,Ophthalmology,0,,1
+OPD-DDWHTDZ4,3,Paediatrics,0,,1
+OPD-NR2UD0G2,5,General Medicine,0,,1
+OPD-PF8N1Y7G,4,ENT,0,,1
+OPD-EA4CWGJM,4,Pulmonology/Chest & TB,0,,1
+OPD-RKFW5YPV,3,General Medicine,0,,1
+OPD-USP1ZJHH,4,General Medicine,0,,1
+OPD-NA9GRTT3,4,General Medicine,0,,1
+OPD-QEX1AQ0T,3,Cardiology,0,,1
+OPD-JT9H1ST0,5,General Medicine,0,,1
+OPD-JTNZU1CS,4,General Medicine,0,,1
+OPD-SNOGFC0V,4,General Medicine,0,,1
+OPD-OUGTY5L0,2,Emergency/Casualty,1,RF_SNAKEBITE,0
+OPD-QV8QBK4N,3,Pulmonology/Chest & TB,0,,1
+OPD-NPWW9N75,4,Psychiatry,0,,1
+OPD-KJYREM2K,4,Paediatrics,0,,1
+OPD-OY342FX3,5,Paediatrics,0,,1
+OPD-CFKN2CEA,5,Orthopaedics,0,,1
+OPD-EOFPIKN5,4,General Medicine,0,,1
+OPD-GD75U3D1,4,General Medicine,0,,1
+OPD-OYA3HK2G,4,Orthopaedics,0,,1
+OPD-WSTP5HGK,4,General Medicine,0,,1
+OPD-BL8SCRNT,4,Pulmonology/Chest & TB,0,,1
+OPD-N29HOJS1,4,General Medicine,0,,1
+OPD-1AGUXAC3,4,General Medicine,0,,1
+OPD-2CB56CHS,5,Paediatrics,0,,1
+OPD-0ZD9K7LR,4,General Medicine,0,,1
+OPD-XD9KZ5G1,5,Dermatology,0,,1
+OPD-PFUTZ5IL,3,General Surgery,0,,1
+OPD-97YBE9FZ,2,Emergency/Casualty,1,RF_RESP_DISTRESS,1
+OPD-UC3EBBNI,4,General Medicine,0,,1
+OPD-ZYYYAZ7A,3,General Surgery,0,,1
+OPD-294Q017U,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-JQSS9YI7,4,Ophthalmology,0,,1
+OPD-4SJA2RX5,3,General Surgery,0,,1
+OPD-SU87XBE5,4,General Medicine,0,,1
+OPD-3CP9B277,4,General Medicine,0,,1
+OPD-H2ZC5BAG,4,Paediatrics,0,,1
+OPD-QENWVXXO,4,Paediatrics,0,,1
+OPD-T7U7QSWQ,5,General Medicine,0,,1
+OPD-XJM3CRBD,5,Ophthalmology,0,,1
+OPD-3QCI0ODW,3,Pulmonology/Chest & TB,0,,1
+OPD-TE1X25HB,5,General Medicine,0,,1
+OPD-2PNU2YQ6,4,Paediatrics,0,,1
+OPD-AQJX8MHO,3,Pulmonology/Chest & TB,0,,1
+OPD-HZNME1LT,4,General Medicine,0,,1
+OPD-L42ORP21,4,General Medicine,0,,1
+OPD-SCTBU1WO,3,General Surgery,0,,1
+OPD-ND7JD0C0,4,General Medicine,0,,1
+OPD-2F9USUKP,4,Orthopaedics,0,,1
+OPD-Q2Y1RDN8,4,Pulmonology/Chest & TB,0,,1
+OPD-IDHM5ONW,3,Pulmonology/Chest & TB,0,,1
+OPD-H8O9R3IY,4,General Medicine,0,,1
+OPD-LLTXGWQ2,4,General Medicine,0,,1
+OPD-4R3HTWY9,5,General Medicine,0,,1
+OPD-9YL2FHGD,5,ENT,0,,1
+OPD-02RSBHR0,4,General Medicine,0,,1
+OPD-FW9OWK66,4,General Medicine,0,,1
+OPD-J7TIAUGN,3,General Medicine,0,,1
+OPD-A2SADFV3,4,General Surgery,0,,1
+OPD-LXEBBHF8,4,Orthopaedics,0,,1
+OPD-Z3AD3IBD,4,General Medicine,0,,1
+OPD-22VDS3H8,3,General Surgery,0,,1
+OPD-PKDEKFRM,4,General Surgery,0,,1
+OPD-K9L4HYWV,4,Paediatrics,0,,1
+OPD-J8JH1HL8,5,ENT,0,,1
+OPD-D5B74IAO,3,General Medicine,0,,1
+OPD-8R0QG0BN,4,General Medicine,0,,1
+OPD-R2V88D0G,5,Dermatology,0,,1
+OPD-ZPR3QYBG,4,General Medicine,0,,1
+OPD-IIM5004J,5,Paediatrics,0,,1
+OPD-V4VV7LBJ,4,General Medicine,0,,1
+OPD-OPXG1G5V,4,General Medicine,0,,1
+OPD-7PUSUCKD,3,Obstetrics & Gynaecology,0,,1
+OPD-GJ0B782R,4,General Surgery,0,,1
+OPD-ARUQYQBH,5,Dermatology,0,,1
+OPD-LUCTJ88W,4,General Surgery,0,,1
+OPD-K8C70EAZ,5,General Medicine,0,,1
+OPD-PH4SXZ1V,4,General Medicine,0,,1
+OPD-58OKOJIF,4,General Medicine,0,,1
+OPD-9AJA7KYD,5,General Medicine,0,,1
+OPD-662DOLZW,4,Orthopaedics,0,,1
+OPD-K2FK4LEX,3,Pulmonology/Chest & TB,0,,1
+OPD-52P0GBCI,5,Pulmonology/Chest & TB,0,,1
+OPD-XOOLS3DZ,5,Dental,0,,1
+OPD-UYR3XKHN,3,Pulmonology/Chest & TB,0,,1
+OPD-QAXWAWWF,4,General Medicine,0,,1
+OPD-OAG9A8ZY,3,General Medicine,0,,1
+OPD-1FVRVA7H,3,General Medicine,0,,1
+OPD-DWB7WJWR,5,General Medicine,0,,1
+OPD-KG2T0TDM,5,Obstetrics & Gynaecology,0,,1
+OPD-1EVHIYVE,5,Ophthalmology,0,,1
+OPD-CMP1NFXF,3,General Medicine,0,,1
+OPD-20DT5K0C,5,Orthopaedics,0,,1
+OPD-JANUIUNN,3,Cardiology,0,,1
+OPD-SQMMA1BP,5,Dermatology,0,,1
+OPD-5OILU2YZ,3,Obstetrics & Gynaecology,0,,1
+OPD-GVTWS1CM,3,General Medicine,0,,1
+OPD-LVVHGDN8,5,Obstetrics & Gynaecology,0,,1
+OPD-W34ZRL7S,5,Dental,0,,1
+OPD-K1H67IHM,4,General Medicine,0,,1
+OPD-C4MGGSBJ,4,Orthopaedics,0,,1
+OPD-CVIQ81L1,5,General Medicine,0,,1
+OPD-UPTGP3GH,3,Paediatrics,0,,1
+OPD-F4G9N6DT,3,General Medicine,0,,1
+OPD-LICP07FA,3,General Medicine,0,,1
+OPD-973Q60AK,4,General Medicine,0,,1
+OPD-ESMHBV3Y,3,General Medicine,0,,1
+OPD-CK5DMZH7,5,Paediatrics,0,,1
+OPD-9ZM1KHZH,4,General Surgery,0,,1
+OPD-R9K13D5Z,5,General Medicine,0,,1
+OPD-90IQ0ER4,5,General Medicine,0,,1
+OPD-IGRSTU4S,5,Orthopaedics,0,,1
+OPD-91OVF9FF,5,Dermatology,0,,1
+OPD-JJSYPSW0,4,Pulmonology/Chest & TB,0,,1
+OPD-KGWTR2FU,4,Orthopaedics,0,,1
+OPD-W4PQLXS7,4,Psychiatry,0,,1
+OPD-ATIEUR4Z,3,General Medicine,0,,1
+OPD-S0HTS1M4,3,Obstetrics & Gynaecology,0,,1
+OPD-3IL4F20X,3,General Medicine,0,,1
+OPD-QNJFUOY8,5,General Medicine,0,,1
+OPD-2DBN49SH,3,Paediatrics,0,,1
+OPD-U0J0IPH9,5,General Medicine,0,,1
+OPD-6VM98C67,3,General Medicine,0,,1
+OPD-3CA5CWHD,3,General Medicine,0,,1
+OPD-JPE1N95M,5,General Medicine,0,,1
+OPD-6WK0053Z,4,General Medicine,0,,1
+OPD-UVRI0AWW,4,Paediatrics,0,,1
+OPD-H30AR4KA,5,Pulmonology/Chest & TB,0,,1
+OPD-6Y2MGUB4,5,Dental,0,,1
+OPD-CU3ZAKRG,5,Dermatology,0,,1
+OPD-O4COMUJB,4,Paediatrics,0,,1
+OPD-CL1X0NPW,4,General Medicine,0,,0
+OPD-A9J9SXXR,4,General Medicine,0,,1
+OPD-QDA6U81J,5,General Surgery,0,,1
+OPD-G5UJUV85,4,General Medicine,0,,1
+OPD-RVYJXV9H,5,Obstetrics & Gynaecology,0,,1
+OPD-LSI3RAKN,4,General Medicine,0,,1
+OPD-1NCLYYLN,5,General Medicine,0,,1
+OPD-9WJGOGNZ,5,General Medicine,0,,1
+OPD-1QX9RF2H,5,General Medicine,0,,1
+OPD-WL4C0Y7F,5,Pulmonology/Chest & TB,0,,1
+OPD-IHPHCA3I,4,General Medicine,0,,1
+OPD-F7I7JNZ9,4,General Medicine,0,,1
+OPD-1QK6ZZYZ,4,General Medicine,0,,1
+OPD-UWC6JFE1,5,Dental,0,,1
+OPD-R0F2MM7Q,5,Dental,0,,1
+OPD-LZ9BFBSD,5,General Medicine,0,,1
+OPD-MUH1JEKG,4,Paediatrics,0,,1
+OPD-VUH0AQVX,5,General Surgery,0,,1
+OPD-3F4MZOJU,5,Psychiatry,0,,1
+OPD-KFOYZUNV,3,Pulmonology/Chest & TB,0,,1
+OPD-11KTJC0C,5,ENT,0,,1
+OPD-B02PB3EK,5,Obstetrics & Gynaecology,0,,1
+OPD-B6NESXH8,4,General Medicine,0,,1
+OPD-J733T4PH,5,Orthopaedics,0,,1
+OPD-S19LM0NS,5,General Medicine,0,,1
+OPD-WZN0POA8,2,Emergency/Casualty,1,RF_TESTICULAR_TORSION,1
+OPD-ZVAMWTLM,3,General Medicine,0,,1
+OPD-S9KPXJIJ,3,Pulmonology/Chest & TB,0,,1
+OPD-AH3GNXWE,3,General Medicine,0,,1
+OPD-IS27BVI3,4,General Medicine,0,,1
+OPD-0GUYTCDD,3,General Medicine,0,,1
+OPD-HRH0V4Y0,4,General Medicine,0,,1
+OPD-31J45SG9,4,Paediatrics,0,,1
+OPD-FDTNVAOL,3,General Surgery,0,,1
+OPD-SQD3H967,5,Paediatrics,0,,1
+OPD-6CPFTFB8,5,Dental,0,,1
+OPD-CSU2KZQR,4,General Medicine,0,,1
+OPD-3HF6JN1G,5,Ophthalmology,0,,1
+OPD-HXAE47RU,4,General Medicine,0,,1
+OPD-BDGABX30,5,Obstetrics & Gynaecology,0,,1
+OPD-508O9B9Z,3,Pulmonology/Chest & TB,0,,1
+OPD-N39S5O6G,3,General Medicine,0,,1
+OPD-LMPBYFLV,4,General Surgery,0,,1
+OPD-OF5OAL0Y,3,Orthopaedics,0,,1
+OPD-WH7CLKKR,4,Paediatrics,0,,1
+OPD-YEWBZFUJ,3,General Medicine,0,,1
+OPD-Q6FXS98S,4,General Surgery,0,,1
+OPD-44WLR3WZ,5,General Medicine,0,,1
+OPD-B0AQRTT2,4,General Surgery,0,,1
+OPD-1QK5ZRIW,4,General Surgery,0,,1
+OPD-SF2BS1ZB,3,Pulmonology/Chest & TB,0,,1
+OPD-XTIC9RIN,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-DYOFOBYS,4,General Medicine,0,,1
+OPD-34SV45IA,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_TRAUMA_MAJOR,1
+OPD-R0Z1OQLA,5,Dermatology,0,,1
+OPD-ZOUCIFP1,3,General Surgery,0,,1
+OPD-HVFB2954,4,General Medicine,0,,1
+OPD-HX2BEY71,5,General Medicine,0,,1
+OPD-T45QK73S,3,General Medicine,0,,1
+OPD-TB6Q9IJR,4,General Medicine,0,,1
+OPD-SH9XP5DB,5,General Medicine,0,,1
+OPD-8ESPE0E9,5,Ophthalmology,0,,1
+OPD-GRLRBA35,4,General Medicine,0,,1
+OPD-BO92OAZS,5,Pulmonology/Chest & TB,0,,1
+OPD-EURH5POM,5,General Medicine,0,,1
+OPD-8VPOKU5Y,4,General Medicine,0,,1
+OPD-VKLPBDH0,4,Dental,0,,1
+OPD-8XQJBRVU,3,General Medicine,0,,1
+OPD-Y762HCYH,3,General Medicine,0,,1
+OPD-D896EG9P,4,General Medicine,0,,1
+OPD-DZYTRS6P,3,General Surgery,0,,1
+OPD-ES4HGK2P,2,Emergency/Casualty,1,,1
+OPD-ORYELBKL,4,Paediatrics,0,,1
+OPD-1RUROFVS,4,General Medicine,0,,1
+OPD-3DAGTZ0M,3,Paediatrics,0,,1
+OPD-HR5CTCHR,4,General Surgery,0,,1
+OPD-W0KZPWG6,4,Dental,0,,1
+OPD-KS1WYMCS,4,General Medicine,0,,1
+OPD-QHNWP2CO,5,Obstetrics & Gynaecology,0,,1
+OPD-QH8DVKXF,4,General Surgery,0,,1
+OPD-X93DQSNC,3,General Medicine,0,,1
+OPD-ELM9YUSK,5,Paediatrics,0,,1
+OPD-BZ2TGH12,4,General Medicine,0,,1
+OPD-2YUQT6L4,3,General Medicine,0,,1
+OPD-8W2B9NEI,4,General Medicine,0,,1
+OPD-6D72AMEI,4,General Medicine,0,,1
+OPD-ENV08FUA,4,General Surgery,0,,1
+OPD-AAUQK4H3,3,General Surgery,0,,1
+OPD-FKWU69TY,4,Obstetrics & Gynaecology,0,,1
+OPD-TJ6B8JH9,3,General Medicine,0,,1
+OPD-B32Y34GC,5,General Medicine,0,,1
+OPD-4W30PNTX,3,General Surgery,0,,1
+OPD-CVB9HLO7,5,General Medicine,0,,1
+OPD-OBII2KA6,4,General Medicine,0,,1
+OPD-Y7INNL09,4,General Medicine,0,,1
+OPD-JGQHB4TP,2,Emergency/Casualty,1,RF_SNAKEBITE,1
+OPD-DPYALSDF,4,Ophthalmology,0,,1
+OPD-B4KJ0XOH,4,Orthopaedics,0,,1
+OPD-NCWBRZ5D,5,General Medicine,0,,1
+OPD-AHH5IZ78,5,Obstetrics & Gynaecology,0,,1
+OPD-LSDO6TOK,4,General Medicine,0,,1
+OPD-VMZOWNXR,3,General Surgery,0,,1
+OPD-CYUHTNOU,5,ENT,0,,1
+OPD-PMDOLVFW,4,General Medicine,0,,1
+OPD-BK2QSG0F,4,General Medicine,0,,1
+OPD-5CTEXIE9,3,Pulmonology/Chest & TB,0,,1
+OPD-JVZ4WMLZ,2,Emergency/Casualty,1,RF_STROKE_SIGNS,1
+OPD-1XJ9R8QV,5,ENT,0,,1
+OPD-38IZJCH9,5,Obstetrics & Gynaecology,0,,1
+OPD-WYDMQ504,4,General Medicine,0,,1
+OPD-G4X9RSI9,5,General Medicine,0,,1
+OPD-25WKZ9HQ,5,Paediatrics,0,,1
+OPD-PWNL6VNK,4,Paediatrics,0,,1
+OPD-VWNFJFFH,4,General Medicine,0,,1
+OPD-00DET5TR,4,General Medicine,0,,1
+OPD-R7Y80N9Z,3,General Surgery,0,,1
+OPD-SHZJKCAB,4,Psychiatry,0,,1
+OPD-TM1TZIF4,3,Pulmonology/Chest & TB,0,,1
+OPD-T0Z50WJY,4,General Medicine,0,,1
+OPD-ZAP3H3GI,4,Obstetrics & Gynaecology,0,,1
+OPD-KX8R75VU,3,Pulmonology/Chest & TB,0,,1
+OPD-C99MDT3F,4,General Surgery,0,,1
+OPD-7CF8FJ9S,3,General Surgery,0,,1
+OPD-M65CAWEY,4,General Medicine,0,,1
+OPD-4V32HIDO,3,Paediatrics,0,,1
+OPD-Y9YHJ04A,5,Dermatology,0,,1
+OPD-FMG0W21M,4,General Medicine,0,,1
+OPD-D57AYNKQ,3,General Medicine,0,,1
+OPD-UII37EAY,3,General Medicine,0,,1
+OPD-JFHR3IT3,5,Orthopaedics,0,,1
+OPD-IUMSBPOR,4,General Medicine,0,,1
+OPD-R4NTRVC0,4,General Medicine,0,,1
+OPD-AA31ZL9L,4,Pulmonology/Chest & TB,0,,1
+OPD-8XGZ9DOE,5,General Surgery,0,,1
+OPD-R8Z52M3P,4,General Medicine,0,,1
+OPD-UA98UK9G,3,Cardiology,0,,1
+OPD-1KFS5USS,4,ENT,0,,1
+OPD-RV4279K7,3,Orthopaedics,0,,1
+OPD-HOB25XMX,4,General Medicine,0,,1
+OPD-0EPEAKC3,4,General Medicine,0,,1
+OPD-W2H51LXP,4,General Surgery,0,,1
+OPD-3MFNSMO9,4,General Medicine,0,,1
+OPD-6EWKHDD8,4,Dental,0,,1
+OPD-J9IM6PEI,1,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-4UDPU3NJ,5,Orthopaedics,0,,1
+OPD-AO9Q1J9R,4,Orthopaedics,0,,1
+OPD-PRP8ON3J,5,General Medicine,0,,1
+OPD-C72B2MGF,4,General Medicine,0,,1
+OPD-VY4GUY8L,4,General Medicine,0,,1
+OPD-8D2PKROV,4,General Medicine,0,,1
+OPD-UF8LVPM1,3,General Medicine,0,,1
+OPD-U2UR3HY4,4,General Surgery,0,,1
+OPD-RCIQUWHX,3,General Surgery,0,,1
+OPD-9NDRF5UG,4,General Medicine,0,,1
+OPD-BZB7E21A,4,General Medicine,0,,1
+OPD-6TWAKS12,4,Orthopaedics,0,,1
+OPD-IN8RZP4J,4,Paediatrics,0,,1
+OPD-G3JVP1Q1,4,Orthopaedics,0,,1
+OPD-EA62UT5J,3,General Medicine,0,,1
+OPD-RLWOD3IY,4,General Medicine,0,,1
+OPD-5KAQT38L,3,Paediatrics,0,,1
+OPD-20GDI805,5,Orthopaedics,0,,1
+OPD-9SB21RHX,4,General Medicine,0,,1
+OPD-VAA5H6JD,3,Pulmonology/Chest & TB,0,,1
+OPD-SDG3DIPB,4,Paediatrics,0,,1
+OPD-OBJA2NE5,4,General Medicine,0,,1
+OPD-032OD5E8,3,General Surgery,0,,1
+OPD-PC4LFBWV,3,General Surgery,0,,1
+OPD-KO18HWPK,4,Paediatrics,0,,1
+OPD-Q0EL72QJ,3,General Medicine,0,,1
+OPD-GYF5OBT0,3,General Surgery,0,,1
+OPD-51PJBPBK,5,Paediatrics,0,,1
+OPD-FVOZV72X,3,General Surgery,0,,1
+OPD-9EUXLM9Q,3,General Medicine,0,,1
+OPD-D0GCSPHQ,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_RESP_DISTRESS,1
+OPD-2N09F5Q0,5,General Medicine,0,,1
+OPD-6AR8PZG0,3,Orthopaedics,0,,1
+OPD-5S6MA0EX,3,General Medicine,0,,1
+OPD-BTDSZYNG,2,Emergency/Casualty,1,RF_SNAKEBITE,1
+OPD-ZFLIP6ZD,4,General Surgery,0,,1
+OPD-OAFSXQLY,5,Ophthalmology,0,,1
+OPD-3CSIC7I5,3,General Surgery,0,,1
+OPD-D2IPJM17,4,Dental,0,,1
+OPD-R3LCJ1HG,4,General Medicine,0,,1
+OPD-2ETR77ZB,5,General Medicine,0,,1
+OPD-T9FP1P4Q,4,General Medicine,0,,1
+OPD-XFI58OD3,4,Orthopaedics,0,,1
+OPD-6F4ZTM0B,4,Paediatrics,0,,1
+OPD-EO9KBROA,4,General Medicine,0,,1
+OPD-8I7OVP01,4,Orthopaedics,0,,1
+OPD-JI57NIRV,4,Obstetrics & Gynaecology,0,,1
+OPD-KUOSFZVG,5,Paediatrics,0,,1
+OPD-4HY8RC1U,4,General Medicine,0,,1
+OPD-OD79LTNL,4,General Medicine,0,,1
+OPD-DBGL54DX,5,General Medicine,0,,1
+OPD-X1N7N4DI,5,Obstetrics & Gynaecology,0,,1
+OPD-HLK1N0EW,5,Ophthalmology,0,,1
+OPD-CPWGVBXV,5,General Medicine,0,,1
+OPD-9N1C8HY9,4,General Surgery,0,,1
+OPD-ZXQZNMBA,5,Paediatrics,0,,1
+OPD-4KV63QP2,4,Paediatrics,0,,1
+OPD-63C2CD46,4,Pulmonology/Chest & TB,0,,1
+OPD-DH9KH10R,5,Orthopaedics,0,,1
+OPD-HQ7GSHFJ,4,Paediatrics,0,,1
+OPD-LR7YHU2T,4,General Surgery,0,,1
+OPD-YC9G20IG,5,Obstetrics & Gynaecology,0,,1
+OPD-W9U2MN6H,4,General Surgery,0,,1
+OPD-P181ZYTE,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-80Y20EUG,5,Dermatology,0,,1
+OPD-8XFJ5OHB,5,Ophthalmology,0,,1
+OPD-V0E3M5PE,3,Paediatrics,0,,1
+OPD-2FQ789KC,3,General Medicine,0,,1
+OPD-IFS9N3XD,5,Dermatology,0,,1
+OPD-1Z0G8ZI0,4,Paediatrics,0,,1
+OPD-0NBSXC4V,4,General Surgery,0,,1
+OPD-E6QGPBFD,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_HEAT_STROKE,1
+OPD-O2RZQU99,4,General Medicine,0,,1
+OPD-9J1SKDWW,4,General Surgery,0,,1
+OPD-FUIUZY1B,5,General Medicine,0,,1
+OPD-0XWJ274R,4,General Surgery,0,,1
+OPD-1GU1STBY,4,General Medicine,0,,1
+OPD-L8K69Y6X,4,General Medicine,0,,1
+OPD-YCDNZKQY,3,General Medicine,0,,1
+OPD-TYJCIH0J,4,General Medicine,0,,1
+OPD-N19B7BNY,5,Dermatology,0,,1
+OPD-LNNH7ZJG,4,General Medicine,0,,1
+OPD-4734ZZCR,4,Orthopaedics,0,,1
+OPD-EVAOBR0K,5,Ophthalmology,0,,1
+OPD-P5I7G0M2,3,Cardiology,0,,1
+OPD-VIA53FO7,4,General Medicine,0,,1
+OPD-1UWJVLLM,4,General Medicine,0,,1
+OPD-6IZ4WYAM,5,General Medicine,0,,1
+OPD-3589GN39,5,Dermatology,0,,1
+OPD-G8OIRNUX,5,General Medicine,0,,1
+OPD-K6BC5VWR,5,Dermatology,0,,1
+OPD-EA74G1YG,4,Paediatrics,0,,1
+OPD-X5D5RMAH,5,Dermatology,0,,1
+OPD-I9OZPD8V,5,Ophthalmology,0,,1
+OPD-TOVFKRCT,3,Pulmonology/Chest & TB,0,,1
+OPD-6ULO9XAE,5,Ophthalmology,0,,1
+OPD-EKEDUE5P,4,General Medicine,0,,1
+OPD-MQAJP58P,3,Pulmonology/Chest & TB,0,,0
+OPD-GZKX7MUD,5,Paediatrics,0,,1
+OPD-5BQJMNJM,4,General Medicine,0,,1
+OPD-9BE85EM3,3,Obstetrics & Gynaecology,0,,1
+OPD-PQT9N1PG,5,General Medicine,0,,1
+OPD-7SP1V0M1,5,Ophthalmology,0,,1
+OPD-2DIV5E9D,4,Orthopaedics,0,,1
+OPD-XQ84DA8K,4,General Medicine,0,,1
+OPD-PBJ8ABJZ,5,Dental,0,,1
+OPD-6MZ7SHGN,4,General Medicine,0,,1
+OPD-020PXRF4,4,General Surgery,0,,0
+OPD-9RUTMJ9Z,3,General Medicine,0,,1
+OPD-WGCVIURH,5,ENT,0,,1
+OPD-NCORYWHV,2,Emergency/Casualty,1,RF_DKA_SIGNS,1
+OPD-6X0PPKZH,3,General Medicine,0,,1
+OPD-1SU3GW71,3,General Medicine,0,,1
+OPD-VAZSNLNB,4,General Medicine,0,,1
+OPD-95NDUAQP,4,Paediatrics,0,,1
+OPD-46IBY8H0,4,General Medicine,0,,1
+OPD-B11UB1KI,5,Obstetrics & Gynaecology,0,,1
+OPD-C504JIT6,5,General Medicine,0,,1
+OPD-IZ1JM4YU,5,Dermatology,0,,1
+OPD-DTT04375,5,Paediatrics,0,,1
+OPD-E0DGZEBR,4,Orthopaedics,0,,1
+OPD-104SOZ0C,4,General Medicine,0,,1
+OPD-9CYMTX1K,5,Paediatrics,0,,1
+OPD-1V98WJ4G,3,General Medicine,0,,1
+OPD-HU5ARUI1,2,Emergency/Casualty,1,RF_RESP_DISTRESS,1
+OPD-AOCLC9PA,3,Paediatrics,0,,1
+OPD-5T8LPKKI,4,Dental,0,,1
+OPD-VLZ4HM7H,3,General Surgery,0,,1
+OPD-2REN9K07,5,Paediatrics,0,,1
+OPD-2EI767Q0,4,Orthopaedics,0,,1
+OPD-9S66UWB4,5,Dental,0,,1
+OPD-FSHEJMTC,4,Orthopaedics,0,,1
+OPD-SGJT50OW,5,Dermatology,0,,1
+OPD-EGPZ94CD,3,General Medicine,0,,1
+OPD-153WQECJ,4,General Medicine,0,,1
+OPD-T2SMQVSF,4,Ophthalmology,0,,1
+OPD-U67ORJWB,5,Ophthalmology,0,,1
+OPD-K8J9XTD9,5,Ophthalmology,0,,1
+OPD-MZPT9PNN,3,General Medicine,0,,1
+OPD-FF6PX84G,5,Obstetrics & Gynaecology,0,,1
+OPD-GLHZJ3KV,4,Paediatrics,0,,1
+OPD-3HG628HB,4,General Medicine,0,,1
+OPD-W2AXB28L,4,Paediatrics,0,,1
+OPD-TZDL0A1Y,5,Dermatology,0,,1
+OPD-L0LQS3LC,5,Obstetrics & Gynaecology,0,,1
+OPD-WK70LJNZ,4,General Medicine,0,,1
+OPD-4F1EB4MB,4,General Medicine,0,,1
+OPD-JT6R3GKI,5,General Medicine,0,,1
+OPD-IJIIE5WV,3,Paediatrics,0,,1
+OPD-W2A03183,3,Paediatrics,0,,1
+OPD-AIEJ9PCR,5,Orthopaedics,0,,1
+OPD-DIW1PZIN,4,General Medicine,0,,1
+OPD-E99MCF7P,3,Pulmonology/Chest & TB,0,,1
+OPD-EJ59M4N1,5,Obstetrics & Gynaecology,0,,1
+OPD-XCD3XECF,1,Emergency/Casualty,1,RF_ANAPHYLAXIS,1
+OPD-8ZI6Q9UE,3,General Medicine,0,,1
+OPD-QGE5SMBP,4,General Surgery,0,,1
+OPD-XZK71YSY,3,Cardiology,0,,1
+OPD-4OU4X052,4,General Medicine,0,,1
+OPD-YSAUEBHL,4,General Surgery,0,,1
+OPD-LNSR5MNO,5,ENT,0,,1
+OPD-NTQORGVJ,5,Dermatology,0,,1
+OPD-N2UQCSTR,3,Cardiology,0,,1
+OPD-ZVNYE0AH,4,General Surgery,0,,1
+OPD-HU18HCRU,4,General Medicine,0,,1
+OPD-RO5PPF06,5,Psychiatry,0,,1
+OPD-WT0HTQU2,3,General Surgery,0,,1
+OPD-46S18P1I,5,ENT,0,,1
+OPD-MPUCIQHQ,4,General Medicine,0,,1
+OPD-ZXJHI94T,5,Dermatology,0,,1
+OPD-T641RLTG,5,Dermatology,0,,1
+OPD-5SP3K9H4,5,Dermatology,0,,1
+OPD-XQUE8GQA,3,Pulmonology/Chest & TB,0,,1
+OPD-7KZM6YS8,3,Paediatrics,0,,1
+OPD-12RWWQPU,3,Pulmonology/Chest & TB,0,,1
+OPD-SIBX6YQ6,4,General Surgery,0,,1
+OPD-N402X1W9,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-3EQTJIHV,4,General Medicine,0,,1
+OPD-BUBZE378,4,Paediatrics,0,,1
+OPD-LHM6YIFP,4,General Medicine,0,,1
+OPD-PLEJ5DMH,4,General Medicine,0,,1
+OPD-5W432FAH,5,Dental,0,,1
+OPD-IIX3WG1M,5,ENT,0,,1
+OPD-EM50076Q,4,Psychiatry,0,,1
+OPD-SFJSIB5B,4,General Surgery,0,,1
+OPD-Z2S6NKUF,5,General Medicine,0,,1
+OPD-N6UUV5PD,5,Obstetrics & Gynaecology,0,,1
+OPD-PMORLQ8W,4,General Medicine,0,,1
+OPD-4G4CL3SD,4,Paediatrics,0,,1
+OPD-FJCT1WPG,4,ENT,0,,1
+OPD-GU63PMEO,5,General Medicine,0,,1
+OPD-5W2DU9D8,5,General Medicine,0,,1
+OPD-BAKWYK90,4,General Medicine,0,,1
+OPD-3MWT86CQ,4,General Medicine,0,,1
+OPD-7N167G0M,5,General Medicine,0,,1
+OPD-XA1N842C,5,Ophthalmology,0,,1
+OPD-C8ACD709,5,Paediatrics,0,,1
+OPD-5LN7SWAU,5,Pulmonology/Chest & TB,0,,1
+OPD-336AAWC6,5,General Medicine,0,,1
+OPD-T7P3URYE,5,Dermatology,0,,1
+OPD-4FU2NQ19,4,General Medicine,0,,1
+OPD-YZ1VJ98B,5,General Medicine,0,,1
+OPD-7OPVJFRI,4,Dental,0,,1
+OPD-W04ZGT3N,3,Pulmonology/Chest & TB,0,,1
+OPD-M18U14IL,4,Paediatrics,0,,1
+OPD-TGZSCLZG,4,General Medicine,0,,1
+OPD-3O6IJQOA,5,Ophthalmology,0,,1
+OPD-5JNUKMKE,4,General Surgery,0,,1
+OPD-UK7ZRJ7J,5,Paediatrics,0,,1
+OPD-PV8Z2H21,5,General Medicine,0,,1
+OPD-5EL1HLXC,3,General Medicine,0,,1
+OPD-US66RAXZ,3,General Medicine,0,,1
+OPD-L6WIJ7X3,5,General Medicine,0,,1
+OPD-EPWLJRNO,3,General Surgery,0,,1
+OPD-4WMHTMR3,4,Paediatrics,0,,1
+OPD-93XIH2OG,4,Orthopaedics,0,,1
+OPD-OKICWM02,5,General Medicine,0,,1
+OPD-LJ8JAP3I,3,Cardiology,0,,1
+OPD-SUIMPFAT,4,General Medicine,0,,1
+OPD-SI1ZHVJ0,4,General Surgery,0,,1
+OPD-FSS5ZWFM,4,General Medicine,0,,1
+OPD-63GIL1YZ,4,General Medicine,0,,1
+OPD-F52WTKA3,4,General Medicine,0,,1
+OPD-XWGBMS9B,4,General Surgery,0,,1
+OPD-IHBXV5XX,3,Cardiology,0,,1
+OPD-C8T92C61,5,Obstetrics & Gynaecology,0,,0
+OPD-WHN8R5E8,4,General Medicine,0,,1
+OPD-4UFVXZRL,5,Orthopaedics,0,,1
+OPD-3MXXWEVT,4,Obstetrics & Gynaecology,0,,1
+OPD-A5BYAQZR,4,General Medicine,0,,1
+OPD-IOTU51T2,4,Dental,0,,1
+OPD-48QRDIBL,5,Obstetrics & Gynaecology,0,,1
+OPD-UTHUYFU6,2,Emergency/Casualty,1,RF_CHEST_PAIN_CARDIAC,1
+OPD-HR7LS6AK,5,Ophthalmology,0,,1
+OPD-GP5OTYB9,5,Ophthalmology,0,,1
+OPD-UR6MWK22,5,Obstetrics & Gynaecology,0,,1
+OPD-311WIG9W,4,General Medicine,0,,1
+OPD-7OXKNKUX,4,Orthopaedics,0,,1
+OPD-5D7RE2S9,3,General Surgery,0,,1
+OPD-O26R28IJ,4,General Medicine,0,,1
+OPD-NNTWXV14,4,General Surgery,0,,1
+OPD-RAC54LNL,5,Dermatology,0,,1
+OPD-SDRYU2GV,4,General Medicine,0,,1
+OPD-91CWBCML,4,General Medicine,0,,1
+OPD-4VXMWHBV,1,Emergency/Casualty,1,RF_SEIZURE,1
+OPD-J3CQ3R21,3,General Medicine,0,,1
+OPD-CHL534YL,3,General Medicine,0,,1
+OPD-4KFV53CO,4,General Medicine,0,,1
+OPD-4RIK9FJN,4,General Medicine,0,,1
+OPD-IPRT937S,5,Dermatology,0,,1
+OPD-136G8Q66,3,General Medicine,0,,1
+OPD-4QV0KIHN,5,Paediatrics,0,,1
+OPD-OYECFZ2D,4,General Medicine,0,,1
+OPD-VPOVVV5S,3,General Medicine,0,,1
+OPD-GMAHFO6I,4,General Medicine,0,,1
+OPD-0CZ3RA34,5,Orthopaedics,0,,1
+OPD-Y3MIXC3W,4,Orthopaedics,0,,1
+OPD-B44JQMX2,4,ENT,0,,1
+OPD-52V6URKM,4,General Medicine,0,,1
+OPD-UM9XO2WG,4,General Medicine,0,,1
+OPD-6OPCBPFI,5,Dermatology,0,,1
+OPD-49NW86L9,5,General Medicine,0,,1
+OPD-QVNAWVGN,4,Orthopaedics,0,,1
+OPD-LVQC80J2,4,General Medicine,0,,1
+OPD-2RBWAVMZ,3,General Medicine,0,,1
+OPD-J3DT18LN,4,General Medicine,0,,1
+OPD-63P7Q27B,3,General Medicine,0,,1
+OPD-3OXPFQQK,4,Ophthalmology,0,,1
+OPD-GO7FVFCE,5,General Medicine,0,,1
+OPD-4PMJGAEX,4,General Surgery,0,,1
+OPD-09AYV3J2,4,Pulmonology/Chest & TB,0,,1
+OPD-OINR7G3Y,5,General Medicine,0,,0
+OPD-6CBKFX8E,3,General Surgery,0,,1
+OPD-PRSY7G7X,4,Paediatrics,0,,1
+OPD-2YAM24Y8,4,General Medicine,0,,1
+OPD-J5E83TF4,3,Cardiology,0,,1
+OPD-JLRLILY1,3,General Medicine,0,,1
+OPD-7SWRQE46,4,Orthopaedics,0,,1
+OPD-TN5IN49Z,3,General Medicine,0,,1
+OPD-MGOV6DC3,5,Orthopaedics,0,,1
+OPD-JTNO1IIR,5,General Medicine,0,,1
+OPD-QKTX3LPO,3,General Medicine,0,,1
+OPD-E6KN2UD3,4,General Medicine,0,,1
+OPD-IVWQAIG4,5,Ophthalmology,0,,1
+OPD-J9AP928T,3,Cardiology,0,,1
+OPD-J8GZJIMI,3,General Medicine,0,,1
+OPD-Z0PI1TJ7,5,Obstetrics & Gynaecology,0,,1
+OPD-8PM3BSV4,4,General Medicine,0,,1
+OPD-6MOGTF1R,4,Obstetrics & Gynaecology,0,,1
+OPD-IPU9OC29,3,General Surgery,0,,1
+OPD-B6DMWM6H,4,Paediatrics,0,,1
+OPD-VMCZNLWK,5,Orthopaedics,0,,1
+OPD-RQAY0PLM,2,Emergency/Casualty,1,RF_SCORPION_STING,1
+OPD-CT621HUK,2,Emergency/Casualty,1,RF_CHILD_DANGER_SIGNS;RF_SEIZURE,1
+OPD-6O5ZPO7K,5,General Medicine,0,,1
+OPD-KUA6SQU9,3,General Medicine,0,,1
+OPD-DIQKSJKY,5,General Medicine,0,,1
+OPD-NX15L92Z,4,General Medicine,0,,1
+OPD-4BRA4N4O,5,General Medicine,0,,1
+OPD-41C2K095,4,General Medicine,0,,1
+OPD-VJTCTVJ3,3,Pulmonology/Chest & TB,0,,0
+OPD-QR48W61P,4,ENT,0,,1
+OPD-Z9CZZIZH,5,General Medicine,0,,1
+OPD-IYC2IK9F,5,General Medicine,0,,1
+OPD-HXKOIXZX,5,General Medicine,0,,0
+OPD-K14QX1D7,5,Orthopaedics,0,,1
+OPD-T917RHBU,3,Cardiology,0,,1
+OPD-W9539Q5B,5,ENT,0,,1
+OPD-IPOWH35J,3,General Surgery,0,,1
+OPD-PUVTCMBM,5,Ophthalmology,0,,1
+OPD-2D8LWPIK,4,Paediatrics,0,,1
+OPD-EWG8DMR4,4,ENT,0,,1
+OPD-TECYP7VU,5,Orthopaedics,0,,1
+OPD-Y6QDAKTS,4,Paediatrics,0,,1
+OPD-NYZ9PTAT,5,ENT,0,,1
+OPD-VI1GOXJ0,2,Emergency/Casualty,1,RF_STROKE_SIGNS,1
+OPD-6WMCD8UV,5,General Medicine,0,,1
+OPD-KUFE40FY,5,General Medicine,0,,1
+OPD-RZ2DJ3GW,5,ENT,0,,1
+OPD-I5N9JQG1,5,Paediatrics,0,,1
+OPD-CJLW0E8N,4,General Medicine,0,,1
+OPD-AUPHYUHJ,5,Ophthalmology,0,,1
+OPD-CY00MWCO,5,General Medicine,0,,1
+OPD-54NFMWRQ,5,Dermatology,0,,1
+OPD-N5IN6PSO,4,General Medicine,0,,1
+OPD-7EYRPNYQ,5,General Medicine,0,,1
+OPD-L0WD2VFK,5,Dental,0,,1
+OPD-6D6RVZVO,5,General Medicine,0,,1
+OPD-VIIM7CJT,4,Paediatrics,0,,1
+OPD-JC6BLNUV,4,Paediatrics,0,,1
+OPD-7WP0BO5O,4,General Surgery,0,,1
+OPD-5XHFERZ8,4,General Medicine,0,,1
+OPD-8TR02TEM,4,Paediatrics,0,,1
+OPD-YRO7H582,5,Dermatology,0,,1
+OPD-L40QQ9FF,4,General Medicine,0,,1
+OPD-7BQJWJVZ,4,General Surgery,0,,1
+OPD-I3K1KNFX,3,General Surgery,0,,1
+OPD-8HUPE9L3,4,General Medicine,0,,1
+OPD-7GS9O05D,4,General Surgery,0,,1
+OPD-ZTGLRJQV,5,General Surgery,0,,1
+OPD-HA2T0L8I,5,General Surgery,0,,1
+OPD-0XXH4R91,5,Obstetrics & Gynaecology,0,,1
+OPD-2ZB1Q7IN,4,General Medicine,0,,1
+OPD-D957RDSO,4,General Medicine,0,,1
+OPD-2MI447Z5,5,Paediatrics,0,,1
+OPD-ZZ0ILXYH,4,Orthopaedics,0,,1
+OPD-DEOKNBI5,4,General Medicine,0,,1
+OPD-HRZR469E,4,General Surgery,0,,1
+OPD-8AB9F8A4,5,Dental,0,,1
+OPD-GFFQQBO8,4,General Medicine,0,,1
+OPD-4OIOUANJ,4,General Medicine,0,,1
+OPD-6LA4YAZ8,4,Pulmonology/Chest & TB,0,,1
+OPD-Z81EASWK,4,Dental,0,,1
+OPD-O954B1SR,5,Dental,0,,1
+OPD-PKXE74UX,4,General Medicine,0,,1
+OPD-KVN5FGFN,3,General Surgery,0,,1
+OPD-Z86WPAPC,5,General Medicine,0,,1
+OPD-ZSTCRSOM,4,Orthopaedics,0,,1
+OPD-6J8N73IH,4,General Surgery,0,,1
+OPD-M2TVXL9W,5,Orthopaedics,0,,1
+OPD-DBC8QTBH,5,General Medicine,0,,1
+OPD-RXNJ2YNY,4,General Surgery,0,,1
+OPD-RB5UTQ8N,4,Obstetrics & Gynaecology,0,,1
+OPD-0KOVJQIC,5,Dermatology,0,,1
+OPD-SW3OP58R,4,General Surgery,0,,1
+OPD-8QRK449Y,3,Paediatrics,0,,1
+OPD-CHT8RI4B,4,Paediatrics,0,,1
+OPD-MEHIBXF8,3,General Medicine,0,,1
+OPD-6199227T,5,General Medicine,0,,0
+OPD-RTP4Q8KE,4,Obstetrics & Gynaecology,0,,1
+OPD-TN59J96C,5,General Medicine,0,,1
+OPD-SL040GT1,5,General Medicine,0,,1
+OPD-VGMC481A,4,Paediatrics,0,,1
+OPD-5VP7QLRT,4,Orthopaedics,0,,1
+OPD-CAKLG1H6,5,Pulmonology/Chest & TB,0,,1
+OPD-YEIHR74M,3,General Surgery,0,,1
+OPD-BCFDPBGC,3,General Surgery,0,,1
+OPD-7UNYA9WX,4,General Surgery,0,,1
+OPD-JRAI2JWW,4,General Surgery,0,,1
+OPD-AT8IP2DB,4,Obstetrics & Gynaecology,0,,1
+OPD-TDAS9H93,3,General Surgery,0,,1
+OPD-PXFGGHQ0,5,General Medicine,0,,1
+OPD-QNMQ4P62,4,Psychiatry,0,,1
+OPD-5G7SBISB,4,General Medicine,0,,1
+OPD-M8WVAVTI,4,General Medicine,0,,1
+OPD-PU0EVK39,4,General Medicine,0,,1
+OPD-8Y6F1RI4,4,General Medicine,0,,1
+OPD-CFR0YWC3,4,General Medicine,0,,1
+OPD-T8SXWCQM,4,General Medicine,0,,1
+OPD-8FT40W3J,4,Orthopaedics,0,,1
+OPD-XBZ880KA,3,General Medicine,0,,1
+OPD-HUTC30Y0,5,Dermatology,0,,0
+OPD-UAMQLUXA,5,General Medicine,0,,1
+OPD-KW3DQ2LM,4,Paediatrics,0,,1
+OPD-3BBAKRKM,3,General Medicine,0,,1
+OPD-EK4MTN17,2,Emergency/Casualty,1,RF_SEIZURE;RF_TRAUMA_MAJOR,1
+OPD-IITCB6UR,4,General Medicine,0,,1
+OPD-PPRVMXBC,3,General Surgery,0,,1
+OPD-U4OTM99H,3,Paediatrics,0,,1
+OPD-T1227A09,3,General Medicine,0,,1
+OPD-ST66YI5C,5,Ophthalmology,0,,1
+OPD-5XWKL1IG,4,Obstetrics & Gynaecology,0,,1
+OPD-W991ADKU,3,General Medicine,0,,1
+OPD-K7TTC4KS,3,General Medicine,0,,1
+OPD-0HA2I91W,4,General Medicine,0,,1
+OPD-DIZWQOE8,5,Dental,0,,1
+OPD-HQD1XXH2,5,Ophthalmology,0,,1
+OPD-MMK5XH4I,5,Dental,0,,1
+OPD-JW3WENTO,4,General Medicine,0,,1
+OPD-WQHXYJXF,4,Orthopaedics,0,,1
+OPD-0W5W7LPC,4,General Medicine,0,,1
+OPD-GKNPAE0W,3,General Surgery,0,,1
+OPD-5GF1H8JM,3,Paediatrics,0,,1
+OPD-1HT43B1H,4,Orthopaedics,0,,1
+OPD-MOK42ZES,5,Ophthalmology,0,,1
+OPD-XCNORN1L,3,General Medicine,0,,1
+OPD-3ZDOQV7R,5,Dental,0,,1
+OPD-VD2SLH6S,5,General Medicine,0,,1
+OPD-J1R23SRZ,5,ENT,0,,1
+OPD-83YGTHEQ,3,Pulmonology/Chest & TB,0,,1
+OPD-5LZ6VEA9,5,Paediatrics,0,,1
+OPD-37AE1V99,5,Dermatology,0,,1
+OPD-JIDE1X3C,4,General Medicine,0,,1
+OPD-W6XUKSXP,4,General Medicine,0,,1
+OPD-9RB6NJEN,3,Pulmonology/Chest & TB,0,,1
+OPD-4AI8TXT3,4,ENT,0,,1
+OPD-HB8IYITJ,3,Obstetrics & Gynaecology,0,,1
+OPD-8D9IGAIK,5,Orthopaedics,0,,1
+OPD-A9FX4SNB,4,Paediatrics,0,,1
+OPD-0E8FYT59,5,ENT,0,,1
+OPD-SR8O1MJ0,5,General Medicine,0,,1
+OPD-365GJWZV,1,Emergency/Casualty,1,RF_RESP_DISTRESS,1
+OPD-IYDD09LS,5,Ophthalmology,0,,1
+OPD-SH3YU92B,4,General Medicine,0,,1
+OPD-1HQ51NRY,4,Ophthalmology,0,,1
+OPD-C4PSCWA6,4,General Medicine,0,,1
+OPD-7WXK4KSK,4,General Medicine,0,,1
+OPD-XPLE99DC,4,Paediatrics,0,,1
+OPD-W51MI6QD,4,General Medicine,0,,1
+OPD-V86RBS23,4,General Medicine,0,,1
+OPD-CG357G74,4,General Medicine,0,,1
+OPD-XTJDM6QG,5,Obstetrics & Gynaecology,0,,1
+OPD-CWACSLXD,4,General Medicine,0,,1
+OPD-MLDM5G70,4,Orthopaedics,0,,1
+OPD-1FPN7Z5W,5,Ophthalmology,0,,1
+OPD-8520HCMP,5,Ophthalmology,0,,1
+OPD-S9FIHAYW,4,General Medicine,0,,1

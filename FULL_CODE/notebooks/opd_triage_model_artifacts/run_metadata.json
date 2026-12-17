@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "thresholds": {
+    "emergency": 0.12,
+    "red_flag": 0.4
+  },
+  "split": {
+    "train_final_rows": 19170,
+    "holdout_rows": 2285,
+    "full_rows": 21455
+  },
+  "versions": {
+    "python": "3.12.0",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.7.2",
+    "scipy": "1.18.1",
+    "joblib": "1.5.2"
+  },
+  "sha256": {
+    "notebook_lr_holdout.joblib": "678c1177a244a325c96e502b03e1a3a1b5017f30aea122b2598209e88fda4002",
+    "notebook_lr_full.joblib": "2cbf0449fb96b76abf8de910dd1fd094250272ad697dd94dcb13143055928019"
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "holdout": {
+    "primary_score": 0.866704,
+    "primary_score_range": "[-0.6, 1.0], higher is better",
+    "emergency_recall": 0.905882,
+    "n_true_emergencies": 85,
+    "n_missed_emergencies": 8,
+    "missed_emergency_examples": [
+      "OPD-WCLN97ML",
+      "OPD-BTZITFLC",
+      "OPD-TQCZCHM0",
+      "OPD-TIQZUKP4",
+      "OPD-YK34X4FP",
+      "OPD-7TQHEMC6",
+      "OPD-DRWUF9BB",
+      "OPD-WI92RUOX"
+    ],
+    "normalised_safety_score": 0.866939,
+    "team_cost": 439.5,
+    "reference_cost_all_level4": 3303.0,
+    "mean_cost_per_case": 0.192341,
+    "department_accuracy": 0.967593,
+    "red_flag_micro_f1": 0.686047,
+    "red_flag_precision": 0.808219,
+    "red_flag_recall": 0.59596,
+    "exact_level_accuracy_non_abstained": 0.95,
+    "n_scored": 2285,
+    "n_missing_predictions": 0,
+    "missing_prediction_examples": [],
+    "n_abstain": 125,
+    "n_abstain_on_unassessable": 43,
+    "n_unassessable_in_truth": 43,
+    "n_under_triage_non_emergency": 24,
+    "n_over_triage": 74,
+    "cost_breakdown": {
+      "missed_emergencies": 160.0,
+      "under_triage_non_emergency": 50.0,
+      "over_triage": 111.0,
+      "abstain": 118.5
+    },
+    "confusion_true_by_pred": {
+      "1": {
+        "1": 7,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "ABSTAIN": 0
+      },
+      "2": {
+        "1": 0,
+        "2": 63,
+        "3": 4,
+        "4": 1,
+        "5": 3,
+        "ABSTAIN": 5
+      },
+      "3": {
+        "1": 1,
+        "2": 15,
+        "3": 386,
+        "4": 13,
+        "5": 1,
+        "ABSTAIN": 23
+      },
+      "4": {
+        "1": 4,
+        "2": 10,
+        "3": 24,
+        "4": 935,
+        "5": 10,
+        "ABSTAIN": 53
+      },
+      "5": {
+        "1": 1,
+        "2": 6,
+        "3": 3,
+        "4": 10,
+        "5": 661,
+        "ABSTAIN": 44
+      }
+    },
+    "weights": {
+      "safety": 0.6,
+      "emergency_recall": 0.2,
+      "department_accuracy": 0.1,
+      "red_flag_f1": 0.1
+    },
+    "emergency_precision": 0.6605504587155964,
+    "abstention_rate": 0.05470459518599562,
+    "exact_accuracy_all": 0.8980306345733041,
+    "false_positives": 37,
+    "binary_false_negatives": 13,
+    "true_positives": 72,
+    "strict_recall": 0.8470588235294118,
+    "emergency_f1": 0.7422680412371134
+  },
+  "organisers_baseline": {
+    "primary_score": 0.42795,
+    "primary_score_range": "[-0.6, 1.0], higher is better",
+    "emergency_recall": 0.494118,
+    "n_true_emergencies": 85,
+    "n_missed_emergencies": 43,
+    "missed_emergency_examples": [
+      "OPD-J0G80F28",
+      "OPD-WCLN97ML",
+      "OPD-XHDCOLM5",
+      "OPD-CNGPE9XI",
+      "OPD-ZH4Q6UM5",
+      "OPD-R064IGZ2",
+      "OPD-T1UWQ6RN",
+      "OPD-DWQWRTEU",
+      "OPD-8PNFPU2S",
+      "OPD-YEUK3XI4"
+    ],
+    "normalised_safety_score": 0.382985,
+    "team_cost": 2038.0,
+    "reference_cost_all_level4": 3303.0,
+    "mean_cost_per_case": 0.891904,
+    "department_accuracy": 0.639607,
+    "red_flag_micro_f1": 0.353741,
+    "red_flag_precision": 0.541667,
+    "red_flag_recall": 0.262626,
+    "exact_level_accuracy_non_abstained": 0.626608,
+    "n_scored": 2285,
+    "n_missing_predictions": 0,
+    "missing_prediction_examples": [],
+    "n_abstain": 30,
+    "n_abstain_on_unassessable": 30,
+    "n_unassessable_in_truth": 43,
+    "n_under_triage_non_emergency": 274,
+    "n_over_triage": 523,
+    "cost_breakdown": {
+      "missed_emergencies": 860.0,
+      "under_triage_non_emergency": 590.0,
+      "over_triage": 588.0,
+      "abstain": 0.0
+    },
+    "confusion_true_by_pred": {
+      "1": {
+        "1": 4,
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "5": 0,
+        "ABSTAIN": 0
+      },
+      "2": {
+        "1": 0,
+        "2": 34,
+        "3": 7,
+        "4": 31,
+        "5": 2,
+        "ABSTAIN": 2
+      },
+      "3": {
+        "1": 1,
+        "2": 7,
+        "3": 189,
+        "4": 214,
+        "5": 21,
+        "ABSTAIN": 7
+      },
+      "4": {
+        "1": 4,
+        "2": 3,
+        "3": 17,
+        "4": 963,
+        "5": 39,
+        "ABSTAIN": 10
+      },
+      "5": {
+        "1": 1,
+        "2": 12,
+        "3": 26,
+        "4": 452,
+        "5": 223,
+        "ABSTAIN": 11
+      }
+    },
+    "weights": {
+      "safety": 0.6,
+      "emergency_recall": 0.2,
+      "department_accuracy": 0.1,
+      "red_flag_f1": 0.1
+    },
+    "emergency_precision": 0.5882352941176471,
+    "abstention_rate": 0.01312910284463895,
+    "exact_accuracy_all": 0.6183807439824945,
+    "false_positives": 28,
+    "binary_false_negatives": 45,
+    "true_positives": 40,
+    "strict_recall": 0.47058823529411764,
+    "emergency_f1": 0.5228758169934641
+  },
+  "selection": [
+    {
+      "family": "logistic",
+      "emergency": 0.12,
+      "flag": 0.4,
+      "primary": 0.846254,
+      "missed": 14,
+      "abstention": 0.05141625615763547
+    },
+    {
+      "family": "logistic",
+      "emergency": 0.2,
+      "flag": 0.55,
+      "primary": 0.844712,
+      "missed": 15,
+      "abstention": 0.05141625615763547
+    },
+    {
+      "family": "logistic",
+      "emergency": 0.3,
+      "flag": 0.7,
+      "primary": 0.83899,
+      "missed": 16,
+      "abstention": 0.05141625615763547
+    },
+    {
+      "family": "sgd",
+      "emergency": 0.12,
+      "flag": 0.4,
+      "primary": 0.791367,
+      "missed": 11,
+      "abstention": 0.05141625615763547
+    },
+    {
+      "family": "sgd",
+      "emergency": 0.2,
+      "flag": 0.55,
+      "primary": 0.787723,
+      "missed": 12,
+      "abstention": 0.05141625615763547
+    },
+    {
+      "family": "sgd",
+      "emergency": 0.3,
+      "flag": 0.7,
+      "primary": 0.788632,
+      "missed": 12,
+      "abstention": 0.05141625615763547
+    }
+  ],
+  "selected": {
+    "family": "logistic",
+    "emergency": 0.12,
+    "flag": 0.4,
+    "primary": 0.846254,
+    "missed": 14,
+    "abstention": 0.05141625615763547
+  },
+  "baseline_verification": [
+    {
+      "Metric": "Primary score",
+      "Original": "0.866704",
+      "Notebook": "0.866704",
+      "Delta": 0.0,
+      "Match": "\u2705"
+    },
+    {
+      "Metric": "Emergency precision",
+      "Original": "66.06%",
+      "Notebook": "66.06%",
+      "Delta": -5e-05,
+      "Match": "\u2705"
+    },
+    {
+      "Metric": "Official emergency recall",
+      "Original": "90.59%",
+      "Notebook": "90.59%",
+      "Delta": -1.8e-05,
+      "Match": "\u2705"
+    },
+    {
+      "Metric": "Strict emergency recall",
+      "Original": "84.71%",
+      "Notebook": "84.71%",
+      "Delta": -4.1e-05,
+      "Match": "\u2705"
+    },
+    {
+      "Metric": "Red-flag F1",
+      "Original": "68.60%",
+      "Notebook": "68.60%",
+      "Delta": 4.7e-05,
+      "Match": "\u2705"
+    },
+    {
+      "Metric": "Department accuracy",
+      "Original": "96.76%",
+      "Notebook": "96.76%",
+      "Delta": -7e-06,
+      "Match": "\u2705"
+    },
+    {
+      "Metric": "Triage accuracy (non-abstained)",
+      "Original": "95.00%",
+      "Notebook": "95.00%",
+      "Delta": 0.0,
+      "Match": "\u2705"
+    },
+    {
+      "Metric": "Missed emergencies",
+      "Original": "8",
+      "Notebook": "8",
+      "Delta": 0.0,
+      "Match": "\u2705"
+    },
+    {
+      "Metric": "Safety cost",
+      "Original": "439.5",
+      "Notebook": "439.5",
+      "Delta": 0.0,
+      "Match": "\u2705"
+    }
+  ],
+  "all_baseline_metrics_match": true,
+  "timings": {
+    "train_seconds": {
+      "early_logistic": 124.78198239998892,
+      "early_sgd": 86.7455212000059,
+      "holdout_logistic": 150.30669270001817,
+      "full_logistic": 159.3335461000097
+    },
+    "inference_seconds_holdout": 0.8696835999726318,
+    "baseline_inference_seconds": 1.2876392000471242
+  }
+}
